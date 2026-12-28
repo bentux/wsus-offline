@@ -1,0 +1,5194 @@
+[
+{
+"uid": "2b0b2515-192d-470a-9745-4a3fb7c0203a",
+"title": "Mise à jour de sécurité pour Microsoft XML Core Services 4.0 Service Pack 2 (KB954430)",
+"prods": "Windows 2000, Windows Server 2003, Windows Server 2003, Datacenter Edition, Windows XP, Windows Vista, Windows Server 2008, Windows 7",
+"cls": "Mise à jour de la sécurité",
+"date": "12/07/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/10/msxml4-kb954430-fra_801ac30305d0205b59e58dc21afe7d095ffe795a.exe",
+"gBrDAwXQIFtZ5Y3CGv59CV/+eVo="
+]
+]
+},
+{
+"uid": "27c76c3d-f3dc-4c45-9a87-189f4ab4c52c",
+"title": "Mise à jour de sécurité pour Windows XP Service Pack 3 (KB952069)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "24/11/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/01/windowsxp-windowsmedia-kb952069-v2-x86-fra_7966151067cecb61bb9a109e6d919ab1dfb6e0f6.exe",
+"eWYVEGfOy2G7mhCebZGasd+24PY="
+]
+]
+},
+{
+"uid": "f3d00aa1-7d24-490f-894c-df18f928a7d5",
+"title": "Mise à jour de sécurité pour Windows XP Service Pack 2 (KB972187)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "24/11/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/11/windowsxp-sp2-windowsmedia-kb972187-x86-fra_48f61a20eb6cf5ce6635b9026f5c38814fdda308.exe",
+"SPYaIOts9c5mNbkCb1w4gU/dowg="
+]
+]
+},
+{
+"uid": "8a156488-b91d-4d21-a455-50203968adcb",
+"title": "Mise à jour de sécurité pour Windows XP Service Pack 2 (KB952069)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "24/11/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/01/windowsxp-sp2-windowsmedia-kb952069-v2-x86-fra_ead47435d621fbcdd15cee2dab9e7c83844ca1a6.exe",
+"6tR0NdYh+83RXO4tq558g4RMoaY="
+]
+]
+},
+{
+"uid": "63f50e86-8568-47e6-8c9b-f97d2deb1c0f",
+"title": "Mise à jour de sécurité pour Windows XP Service Pack 3 (KB972187)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "24/11/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/11/windowsxp-windowsmedia-kb972187-x86-fra_47b1e6717796a1e6ffe76499d656d62d3940a2ec.exe",
+"R7HmcXeWoeb/52SZ1lbWLTlAouw="
+]
+]
+},
+{
+"uid": "1406378f-ba2c-40fa-816c-922c846ff5e5",
+"title": "Mise à jour de sécurité pour Windows XP (KB938464)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/03/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB958869)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/02/windowsxp-kb938464-v2-x86-fra_10643d38c23861f311290669dce87ecba325f9a1.exe",
+"EGQ9OMI4YfMRKQZp3Oh+y6Ml+aE="
+]
+]
+},
+{
+"uid": "33a7edf1-2350-4102-8082-9540eff65704",
+"title": "Mise à jour de sécurité pour Windows XP (KB956803)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/01/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2509553)",
+"Mise à jour de sécurité pour Windows XP (KB2503665)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/09/windowsxp-kb956803-x86-fra_f38d5e963a4515a40475743b07c6a99ff2f9979b.exe",
+"841eljpFFaQEdXQ7B8apn/L5l5s="
+]
+]
+},
+{
+"uid": "7fe46519-51f4-4f67-a74f-2de851a1ddb5",
+"title": "Mise à jour de sécurité pour Windows XP (KB956802)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/12/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2876331)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/11/windowsxp-kb956802-x86-fra_1f856e5551d0a98c2c518c02e6818a7c3c8fdf49.exe",
+"H4VuVVHQqYwsUYwC5oGKfDyP30k="
+]
+]
+},
+{
+"uid": "90030620-a692-4641-9166-b7c4aee44b86",
+"title": "Mise à jour de sécurité pour Windows XP (KB954600)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/12/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB974112)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/11/windowsxp-kb954600-x86-fra_cdb68c0de405f74d42d213b65cb338c75e299be6.exe",
+"zbaMDeQF901C0hO2XLM4x14pm+Y="
+]
+]
+},
+{
+"uid": "bc8e1666-737b-415e-a038-fbf842e5bae8",
+"title": "Mise à jour de sécurité pour Windows XP (KB957097)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/11/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB978251)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/11/windowsxp-kb957097-x86-fra_6753af380de706c25293d75139c640585bd71553.exe",
+"Z1OvOA3nBsJSk9dROcZAWFvXFVM="
+]
+]
+},
+{
+"uid": "dbd5738f-4495-4c9c-9428-c6cfc5f1a831",
+"title": "Mise à jour de sécurité pour Microsoft XML Core Services 6.0 Service Pack 2 (KB954459)",
+"prods": "Windows 2000, Windows Server 2003, Windows Server 2003, Datacenter Edition, Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/11/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft XML Core Services 6.0 Service Pack 2 (KB2721693)",
+"Mise à jour de sécurité pour Microsoft XML Core Services 6.0 Service Pack 2 (KB2957482)",
+"Mise à jour de sécurité pour Microsoft XML Core Services 6.0 Service Pack 2 (KB2758696)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/09/msxml6-kb954459-fra-x86_786e2adc7683269bde0c314737e4688000392ca5.exe",
+"eG4q3HaDJpveDDFHN+RogAA5LKU="
+]
+]
+},
+{
+"uid": "d0f0de43-7a3e-4f0c-b300-ae790330e5f8",
+"title": "Mise à jour de sécurité pour Windows XP (KB954459)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/11/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2757638)",
+"Mise à jour de sécurité pour Windows XP (KB2719985)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/09/windowsxp-kb954459-x86-fra_9233a5386e0451cb02fc6322bde911cd87233fec.exe",
+"kjOlOG4EUcsC/GMivekRzYcjP+w="
+]
+]
+},
+{
+"uid": "1a544e1d-4157-43a6-93fa-0283cbe2d93c",
+"title": "Mise à jour de sécurité pour Windows XP (KB955069)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/11/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2719985)",
+"Mise à jour de sécurité pour Windows XP (KB2079403)",
+"Mise à jour de sécurité pour Windows XP Embedded (KB2079403)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/09/windowsxp-kb955069-x86-fra_71e6910029dfd5a8f43fe64b1a3d5c245fdc852a.exe",
+"ceaRACnf1aj0P+ZLGj1cJF/chSo="
+]
+]
+},
+{
+"uid": "9397a21f-246c-453b-ac05-65bf4fc6b68b",
+"title": "Mise à jour de sécurité pour Windows XP (KB958644)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "23/10/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2705219)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/10/windowsxp-kb958644-x86-fra_a412ba33709baf30eb5784d20504cef94fb52cf2.exe",
+"pBK6M3CbrzDrV4TSBQTO+U+1LPI="
+]
+]
+},
+{
+"uid": "8fd536a6-5577-432d-8031-3369530913dc",
+"title": "Mise à jour de sécurité pour Windows XP (KB956841)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/10/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2799494)",
+"Mise à jour de sécurité pour Windows XP (KB2813170)",
+"Mise à jour de sécurité pour Windows XP (KB971486)",
+"Mise à jour de sécurité pour Windows XP (KB2724197)",
+"Mise à jour de sécurité pour Windows XP (KB2859537)",
+"Mise à jour de sécurité pour Windows XP (KB2707511)",
+"Mise à jour de sécurité pour Windows XP (KB2633171)",
+"Mise à jour de sécurité pour Windows XP (KB956572)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2839229)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/09/windowsxp-kb956841-x86-fra_23cd159e01ea1a5f217332698823812aa4ccd623.exe",
+"I80VngHqGl8hczJpiCOBKqTM1iM="
+]
+]
+},
+{
+"uid": "336530d3-9ae4-42df-9606-4fb35d46cefc",
+"title": "Mise à jour de sécurité pour Windows XP (KB957095)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/10/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB958687)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/09/windowsxp-kb957095-x86-fra_8404619f8d908235033903f0382c218988bf9eba.exe",
+"hARhn42QgjUDOQPwOCwhiYi/nro="
+]
+]
+},
+{
+"uid": "54676770-3304-4358-89bd-0c7435901cd6",
+"title": "Mise à jour de sécurité pour Windows XP (KB953155)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/10/2008",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/09/windowsxp-kb953155-x86-fra_d6bbe87f92c77ab5f9f431d2e5eabf5a02b27988.exe",
+"1rvof5LHerX59DHS5eq/WgKyeYg="
+]
+]
+},
+{
+"uid": "650f9fb5-032e-41bb-b31b-4210ac074f8b",
+"title": "Mise à jour de sécurité pour Windows XP (KB954211)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/10/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2639417)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB958690)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/09/windowsxp-kb954211-x86-fra_cfe29adf783c207181cc93c392a33f88cb5df6dd.exe",
+"z+Ka33g8IHGBzJPDkqM/iMtd9t0="
+]
+]
+},
+{
+"uid": "e195380d-e1ce-4db6-ad8e-f7b3884335d0",
+"title": "Mise à jour de sécurité pour Windows XP (KB954154)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "15/09/2008",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/07/windowsmedia11-kb954154-x86-fra_65bf0a3a8a245d44ea9134c4c6e31d7e55b56694.exe",
+"Zb8KOookXUTqkTTExuMdflW1ZpQ="
+]
+]
+},
+{
+"uid": "095886a3-db73-489f-bd02-9499dc289e0e",
+"title": "Mise à jour de sécurité pour Windows Media Encoder Série 9 pour Windows XP (KB954156)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "15/09/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows Media Encoder Série 9 pour Windows XP et Windows Server 2003 (KB2447961)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/08/windowsmedia9-kb954156-x86-fra_1e8471b19e2e53c4e4a2929a4b806f9e2cef6a3a.exe",
+"HoRxsZ4uU8TkopKaS4Bvnizvajo="
+]
+]
+},
+{
+"uid": "d6ae270a-7b81-4d05-b3b0-06dc7a8b8a32",
+"title": "Mise à jour de sécurité pour Windows XP (KB944338)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/08/2008",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/07/windowsxp-kb944338-v2-x86-fra_f47c4fe3f21926d9ae66733427da629da5f714fa.exe",
+"9HxP4/IZJtmuZnM0J9pinaX3FPo="
+]
+]
+},
+{
+"uid": "973e334f-2aba-4de2-b51b-efb975992c1a",
+"title": "Mise à jour de sécurité pour Outlook Express pour Windows XP (KB951066)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/08/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB978542)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/05/windowsxp-kb951066-x86-fra_2b5dd88b1d0a52a47e51086b9bdcfc22ece9676e.exe",
+"K13Yix0KUqR+UQhrm9z8IuzpZ24="
+]
+]
+},
+{
+"uid": "83d1adf5-779d-4016-8c31-549270f67b3f",
+"title": "Mise à jour de sécurité pour Windows XP (KB946648)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/08/2008",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/05/windowsxp-kb946648-x86-fra_a0536cf2ad0aa6eee89dcad24d61b341697adaa3.exe",
+"oFNs8q0Kpu7oncrSTWGzQWl62qM="
+]
+]
+},
+{
+"uid": "e7ec15f8-af04-4745-99e1-2271e868f50c",
+"title": "Mise à jour de sécurité pour Windows XP (KB952954)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/08/2008",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/07/windowsxp-kb952954-x86-fra_1cf3f9bb15f39eb716ad9ba1fbbc1f71598cb879.exe",
+"HPP5uxXznrcWrZuh+7wfcVmMuHk="
+]
+]
+},
+{
+"uid": "6d930ebc-bb1c-4dc5-82f6-c15366af904a",
+"title": "Mise à jour de sécurité pour Windows XP (KB950974)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/08/2008",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/07/windowsxp-kb950974-x86-fra_a018257343518801ce058c53fb74cb6025273246.exe",
+"oBglc0NRiAHOBYxT+3TLYCUnMkY="
+]
+]
+},
+{
+"uid": "d5eadb3b-4fd7-4087-8b9d-4acb2b41210e",
+"title": "Mise à jour de sécurité pour Windows XP (KB951748)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "22/07/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2509553)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/07/windowsxp-kb951748-x86-fra_57c1987ffe4df0fd96d284253105f2e2030e7a52.exe",
+"V8GYf/5N8P2W0oQlMQXy4gMOelI="
+]
+]
+},
+{
+"uid": "27d0a4b7-77c3-48a9-90d3-f67368bb0e37",
+"title": "Mise à jour de sécurité pour Windows XP (KB951698)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "24/06/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2780091)",
+"Mise à jour de sécurité pour Windows XP (KB961373)",
+"Mise à jour de sécurité pour Windows XP (KB2631813)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/05/windowsxp-kb951698-x86-fra_8e7bb34a1dc86bca2ab7902bc491fbf7bde6e18f.exe",
+"jnuzSh3Ia8oqt5ArxJH7973m4Y8="
+]
+]
+},
+{
+"uid": "70d41ff9-0796-4eb6-a699-61c04cb395fe",
+"title": "Mise à jour de sécurité pour Windows XP (KB951376)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "18/06/2008",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/06/windowsxp-kb951376-v2-x86-fra_002eef16106ba0cbcef234150e75c2e67ead14a6.exe",
+"AC7vFhBroMvO8jQVDnXC5n6tFKY="
+]
+]
+},
+{
+"uid": "278bb66c-ce54-40fb-a5a2-ae55804c3917",
+"title": "Mise à jour de sécurité pour Windows XP (KB950762)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/06/2008",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/05/windowsxp-kb950762-x86-fra_98630e0c97ea8f4558f3d45c32597cbfe34d9eeb.exe",
+"mGMODJfqj0VY89RcMll8v+NNnus="
+]
+]
+},
+{
+"uid": "745a8931-6227-43c9-b8a3-d1a24a8bd293",
+"title": "Mise à jour de sécurité pour Windows XP (KB949269)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/06/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2801109)",
+"Mise à jour de sécurité pour Windows XP (KB2626416)",
+"Mise à jour de sécurité pour Windows XP (KB2933528)",
+"Mise à jour de sécurité pour Windows XP (KB970437)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/05/windowsxp-kb949269-x86-fra_4f0e1af9be499edc9fd2f161c8c00a759304440a.exe",
+"Tw4a+b5Jntyf0vFhyMAKdZMERAo="
+]
+]
+},
+{
+"uid": "8d5db530-e31e-4a9d-8a91-f48a641197dc",
+"title": "Mise à jour de sécurité pour Windows XP (KB950749)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/05/2008",
+"sup_by": [
+"Windows XP Service Pack 3 (KB936929)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/04/windowsxp-kb950749-x86-fra_169cf8e8784c059cc219afe59342d8da1b02c535.exe",
+"Fpz46HhMBZzCGa/lk0LY2hsCxTU="
+]
+]
+},
+{
+"uid": "3a8102b2-f3a1-4fbf-adc6-d9dc7eda3884",
+"title": "Mise à jour de sécurité pour Windows XP (KB941693)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/04/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB954211)",
+"Windows XP Service Pack 3 (KB936929)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/04/windowsxp-kb941693-x86-fra_83e1702b3b96b9989e11cac8f09e692d16ccb3be.exe",
+"g+FwKzuWuZieEcrI8J5pLRbMs74="
+]
+]
+},
+{
+"uid": "bad16250-6c29-4662-9813-f7a090c8ff7a",
+"title": "Mise à jour de sécurité pour Windows XP (KB948590)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/04/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2876331)",
+"Mise à jour de sécurité pour Windows XP (KB956802)",
+"Windows XP Service Pack 3 (KB936929)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/03/windowsxp-kb948590-x86-fra_c8657178f54fda190490fdd4291f9916b8417353.exe",
+"yGVxePVP2hkEkP3UKR+ZFrhBc1M="
+]
+]
+},
+{
+"uid": "fc7cf642-48f1-41c0-a2fb-e322035c3df5",
+"title": "Mise à jour de sécurité pour Windows XP (KB945553)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/04/2008",
+"sup_by": [
+"Windows XP Service Pack 3 (KB936929)",
+"Mise à jour de sécurité pour Windows XP (KB2509553)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/03/windowsxp-kb945553-x86-fra_d22ea92cd1c1870ea0003e86a19bff450c8d0476.exe",
+"0i6pLNHBhw6gAD6GoZv/RQyNBHY="
+]
+]
+},
+{
+"uid": "37481e11-868d-4ea5-9837-495dbdfd4bfa",
+"title": "Mise à jour de sécurité pour Windows XP (KB943055)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/02/2008",
+"sup_by": [
+"Windows XP Service Pack 3 (KB936929)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/01/windowsxp-kb943055-x86-fra_118c456ab043bcd3e77fc648642e129461cccccc.exe",
+"EYxFarBDvNPnf8ZIZC4SlGHMzMw="
+]
+]
+},
+{
+"uid": "bffe7980-d881-444e-876f-c836a8795b85",
+"title": "Mise à jour de sécurité pour Windows XP (KB942830)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/02/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2124261)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/01/windowsxp-kb942830-x86-fra_f4e66af3e99b7e7911d43583e1d9d54abd4108f0.exe",
+"9OZq8+mbfnkR1DWD4dnVSr1BCPA="
+]
+]
+},
+{
+"uid": "383b0108-d3e2-4f2a-9e32-7b7b599bb0f7",
+"title": "Mise à jour de sécurité pour Windows XP (KB942831)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/02/2008",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/01/windowsxp-kb942831-x86-fra_56dd76e18578e511485560f6f5e400fcc0ea4d51.exe",
+"Vt124YV45RFIVWD29eQA/MDqTVE="
+]
+]
+},
+{
+"uid": "242e37c7-1814-43d9-83e2-1e23767eadec",
+"title": "Mise à jour de sécurité pour Windows XP (KB931374)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/02/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB949269)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/01/windowsxp-kb931374-x86-fra_7a93d8047f8f4d0813662f204d1a4b48e8dc87cc.exe",
+"epPYBH+PTQgTZi8gTRpLSOjch8w="
+]
+]
+},
+{
+"uid": "8010e4a8-883f-4efc-83ce-4ff06d7383ba",
+"title": "Mise à jour de sécurité pour Windows XP (KB946026)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/02/2008",
+"sup_by": [
+"Windows XP Service Pack 3 (KB936929)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/01/windowsxp-kb946026-x86-fra_ab4b7c06833a38f5df36c42f82a7c7436f574896.exe",
+"q0t8BoM6OPXfNsQvgqfHQ29XSJY="
+]
+]
+},
+{
+"uid": "8fe0ba46-0abb-453b-b59d-24c43caa3ac8",
+"title": "Mise à jour de sécurité pour Windows XP (KB943485)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/01/2008",
+"sup_by": [
+"Windows XP Service Pack 3 (KB936929)",
+"Mise à jour de sécurité pour Windows XP (KB956572)",
+"Mise à jour de sécurité pour Windows XP (KB2478960)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/v3-19990518/cabpool/windowsxp-kb943485-x86-fra_c9b515baa10e76a9706cb9e4a3655168a3ea0883.exe",
+"ybUVuqEOdqlwbLnko2VRaKPqCIM="
+]
+]
+},
+{
+"uid": "8f1b2dbe-53a2-45c4-83c8-ccc093f28f5c",
+"title": "Mise à jour de sécurité pour Windows XP (KB941644)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/01/2008",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB951748)",
+"Windows XP Service Pack 3 (KB936929)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2007/12/windowsxp-kb941644-x86-fra_48052975d0b704eb5ec9163ed1417b007a8686a7.exe",
+"SAUpddC3BOteyRY+0UF7AHqGhqc="
+]
+]
+},
+{
+"uid": "a72e5a3c-38cc-4976-8e17-92d9d043bedf",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 Service Pack 1 pour Windows 2000, Windows XP, Windows Vista, Windows Server 2008, Windows 7 et Windows Server 2008 R2 (KB953297)",
+"prods": "Windows XP, Windows 2000, Windows XP x64 Edition, Windows Server 2008, Windows Vista",
+"cls": "Mise à jour de la sécurité",
+"date": "22/06/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 pour Windows 2000 et Windows XP (KB979906)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 pour Windows Vista et Windows Server 2008 (KB979906)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/10/patchregcleanup-x64_23207500448026b2c7c85a4dae9e529c4c322b97.exe",
+"IyB1AESAJrLHyFpNrp5SnEwyK5c="
+],
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/08/ndp1.1sp1-kb953297-x86_dbf23e456103c38626e03720df75c780d9bc48af.exe",
+"2/I+RWEDw4Ym4Dcg33XHgNm8SK8="
+],
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/10/patchregcleanup-x86_1ecf2f685e8aff2679a6942092ac3607144d7390.exe",
+"Hs8vaF6K/yZ5ppQgkqw2BxRNc5A="
+]
+]
+},
+{
+"uid": "9900b4c6-0071-4e02-962e-f6f6b849eaf0",
+"title": "Mise à jour de sécurité pour Windows XP (KB974318)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/12/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/11/windowsxp-kb974318-x86-fra_4ad25a0f507802c4f4ee4b0e7094381ec24daf78.exe",
+"StJaD1B4AsT07ksOcJQ4HsJNr3g="
+]
+]
+},
+{
+"uid": "436fe556-a35d-4ad5-96e9-dddc4fa6055d",
+"title": "Mise à jour de sécurité pour Windows XP (KB973904)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/12/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/11/windowsxp-kb973904-x86-fra_47e1a0e456db598cbcfa9c30767ddfb8b94cbd06.exe",
+"R+Gg5FbbWYy8+pwwdn3fuLlMvQY="
+]
+]
+},
+{
+"uid": "5a26ec4a-d997-4fb1-81d9-02e1c46a80d7",
+"title": "Mise à jour de sécurité pour Windows XP (KB974392)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/12/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/11/windowsxp-kb974392-x86-fra_0786f059b5a7f458a22b356f38302a67874ed313.exe",
+"B4bwWbWn9FiiKzVvODAqZ4dO0xM="
+]
+]
+},
+{
+"uid": "76d7ff1d-e4c0-4ef9-9f1c-ef1a7ac44e46",
+"title": "Mise à jour de sécurité pour Windows XP (KB973039)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/11/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2626416)",
+"Mise à jour de sécurité pour Windows XP (KB2933528)",
+"Mise à jour de sécurité pour Windows XP (KB2801109)",
+"Mise à jour de sécurité pour Windows XP (KB982000)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/10/windowsxp-kb973039-x86-fra_79f03a22110a697c43f46a8a721ef531344ba8ca.exe",
+"efA6IhEKaXxD9GqKch71MTRLqMo="
+]
+]
+},
+{
+"uid": "54173d00-6670-4e5c-a601-70ae316aa295",
+"title": "Mise à jour de sécurité pour Windows XP (KB969947)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/11/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2639417)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB979559)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/10/windowsxp-kb969947-x86-fra_e1db69f86bfc90e7aded1ff53bd0a900de797561.exe",
+"4dtp+Gv8kOet7R/1O9CpAN55dWE="
+]
+]
+},
+{
+"uid": "d60e6980-5288-4575-bde2-d6a593db9ac1",
+"title": "Mise à jour de sécurité pour Windows XP (KB974571)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/10/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/09/windowsxp-kb974571-x86-fra_d982c563ad114bc8eae6a9d062db2ec0fd90ae1e.exe",
+"2YLFY60RS8jq5qnQYtsuwP2Qrh4="
+]
+]
+},
+{
+"uid": "25896e2f-7bb9-444d-9ff7-840ffd6929c7",
+"title": "Mise à jour de sécurité pour Windows XP (KB971486)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/10/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2799494)",
+"Mise à jour de sécurité pour Windows XP (KB977165)",
+"Mise à jour de sécurité pour Windows XP (KB2813170)",
+"Mise à jour de sécurité pour Windows XP (KB2724197)",
+"Mise à jour de sécurité pour Windows XP (KB2859537)",
+"Mise à jour de sécurité pour Windows XP (KB2633171)",
+"Mise à jour de sécurité pour Windows XP (KB2707511)",
+"Mise à jour de sécurité pour Windows XP (KB2839229)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/09/windowsxp-kb971486-x86-fra_40e1ded1dc45030333145111dfec79abacc17f06.exe",
+"QOHe0dxFAwMzFFER3+x5q6zBfwY="
+]
+]
+},
+{
+"uid": "9cbf63a7-7708-4762-a131-7cd71efec96c",
+"title": "Mise à jour de sécurité pour le Module d'exécution de format Windows Media 9, 9.5 et 11 pour Windows XP SP 3 (KB954155)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/10/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/09/windowsxp-windowsmedia-kb954155-x86-fra_9964fe12c75d8930f23fc1813f1b73e66973ea26.exe",
+"mWT+EsddiTDyP8GBPxtz5mlz6iY="
+]
+]
+},
+{
+"uid": "a7021c99-1c0d-4ca5-bc65-a60a04cf3d79",
+"title": "Mise à jour de sécurité pour Windows XP (KB974112)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/10/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/09/windowsxp-kb974112-x86-fra_d6198af9ac029e9f00ea8df49205e6472c0c5f50.exe",
+"1hmK+awCnp8A6o30kgXmRywMX1A="
+]
+]
+},
+{
+"uid": "4936d0d8-67ba-4451-9400-bf5d32e2abc4",
+"title": "Mise à jour de sécurité pour Windows 2000, Windows XP et Windows 2003 (KB969878)",
+"prods": "Windows 2000, Windows Server 2003, Windows Server 2003, Datacenter Edition, Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/10/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/09/windowsmedia9-kb969878-x86-fra_c9747782e5e289a19c4f829705f46747b2c8f977.exe",
+"yXR3guXiiaGcT4KXBfRnR7LI+Xc="
+]
+]
+},
+{
+"uid": "f98256e0-c539-480f-a942-b30e38b3a697",
+"title": "Mise à jour de sécurité pour Windows XP (KB958869)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/10/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2412687)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/09/windowsxp-kb958869-x86-fra_5770a0ff5255e07920326113cfc77ac207e67020.exe",
+"V3Cg/1JV4HkgMmETz8d6wgfmcCA="
+]
+]
+},
+{
+"uid": "36905f06-3e47-43f4-8b2e-0ac892f01767",
+"title": "Mise à jour de sécurité pour Windows XP (KB975467)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/10/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/09/windowsxp-kb975467-x86-fra_887c3c52a52c9001fddc80544970a9cb53a21bcf.exe",
+"iHw8UqUskAH93IBUSXCpy1OiG88="
+]
+]
+},
+{
+"uid": "5cf65ed9-975c-4b52-aff7-7671e68dd230",
+"title": "Mise à jour de sécurité pour le Module d'exécution de format Windows Media 9, 9.5 et 11 pour Windows XP SP 2 (KB954155)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/10/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/09/windowsxp-sp2-windowsmedia-kb954155-x86-fra_4656e35204918b59b760bc16035fe67a560ecb59.exe",
+"RlbjUgSRi1m3YLwWA1/melYOy1k="
+]
+]
+},
+{
+"uid": "5db307ec-8f76-4992-b023-f6e8c609a3f0",
+"title": "Mise à jour de sécurité pour Windows XP (KB975254)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/10/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/09/windowsxp-kb975254-x86-fra_500ddffd1e9c256a0db25cd017f2537a8dc24b5f.exe",
+"UA3f/R6cJWoNslzQF/JTeo3CS18="
+]
+]
+},
+{
+"uid": "cbe22d85-cbb3-447e-804f-1835072057c2",
+"title": "Mise à jour de sécurité pour Windows XP (KB975025)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/10/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/09/windowsxp-kb975025-x86-fra_73744a65cc62737cb29cf19e58f873d6d21e9004.exe",
+"c3RKZcxic3yynPGeWPhz1tIekAQ="
+]
+]
+},
+{
+"uid": "d6d1cb0c-8200-4f5b-8711-7cf95d5550dd",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB953295)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/10/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2698035)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2572066)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2604042)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/08/ndp1.0sp3-kb953295-x86-ocm-fra_41647c5493e63d55a6b9e52d0029ffce962f9761.exe",
+"QWR8VJPmPVWmueUtACn/zpYvl2E="
+]
+]
+},
+{
+"uid": "7c54b2c5-32e5-467f-b098-26424f4b9932",
+"title": "Mise à jour de sécurité pour Windows XP (KB969059)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/10/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/09/windowsxp-kb969059-x86-fra_86776dc8183750bbc6a8dba093c68b89eb35c57e.exe",
+"hndtyBg3ULvGqNugk8aLies1xX4="
+]
+]
+},
+{
+"uid": "a80cc834-22bb-4c2e-9dc1-d75efa6af23a",
+"title": "Mise à jour de sécurité pour Windows XP (KB973768)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/09/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/08/windowsxpmediacenter2005-kb973768-fra_a07670c3f770239f82bb9c82fb51c91bfe1c6462.exe",
+"oHZww/dwI5+Cu5yC+1HJG/4cZGI="
+]
+]
+},
+{
+"uid": "38d40594-4a82-41ec-a26a-3297f3940276",
+"title": "Mise à jour de sécurité pour Windows XP (KB956844)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/09/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-kb956844-x86-fra_1b6604c5090a3deae04a59e3165def1512da71df.exe",
+"G2YExQkKPergSlnjFl3vFRLacd8="
+]
+]
+},
+{
+"uid": "d7fbcc23-1c7f-48a7-824f-8a2a40e6c22d",
+"title": "Mise à jour de sécurité pour Jscript 5.8 pour Windows XP (KB971961)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/09/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2510531)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/08/ie8-windowsxp-kb971961-x86-fra_b0bfd746108e38460d1c9c8f8f4b4a57e659d611.exe",
+"sL/XRhCOOEYNHJyPj0tKV+ZZ1hE="
+]
+]
+},
+{
+"uid": "b0ba1b3a-7135-41d3-b1d1-36cad828342f",
+"title": "Mise à jour de sécurité pour Jscript 5.6 pour Windows XP (KB971961)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/09/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/08/windowsxp-kb971961-js56-x86-fra_6684f7e80dde91f74fca7207065b41c2a58f91af.exe",
+"ZoT36A3ekfdPynIHBltBwqWPka8="
+]
+]
+},
+{
+"uid": "d7089405-0438-4724-882f-6a67d15ba537",
+"title": "Mise à jour de sécurité pour Jscript 5.7 pour Windows XP (KB971961)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/09/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2510581)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/08/windowsxp-kb971961-js57-x86-fra_6999a34e90f9905c7555a9a32a6dc68ac9b47f18.exe",
+"aZmjTpD5kFx1VamjKm3Gism0fxg="
+]
+]
+},
+{
+"uid": "94b5c0c3-8cc0-4b16-a3b5-8f148507da6e",
+"title": "Mise à jour de sécurité pour le Module d'exécution de format Windows Media 9, 9.5 et 11 pour Windows XP SP 3 (KB968816)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/09/2009",
+"sup_by": [
+"Mise à jour de sécurité pour le Module d'exécution de format Windows Media 9, 9.5 et 11 pour Windows XP SP3 (KB978695)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/08/windowsxp-windowsmedia-kb968816-x86-fra_f2c840cec19af04389c1a2f82b3857c6626d2e12.exe",
+"8shAzsGa8EOJwaL4KzhXxmJtLhI="
+]
+]
+},
+{
+"uid": "4a5fc28e-6a13-454f-b4cf-3612c4eb854d",
+"title": "Mise à jour de sécurité pour le Module d'exécution de format Windows Media 9, 9.5 et 11 pour Windows XP SP 2 (KB968816)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/09/2009",
+"sup_by": [
+"Mise à jour de sécurité pour le Module d'exécution de format Windows Media 9, 9.5 et 11 pour Windows XP SP2 (KB978695)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/08/windowsxp-sp2-windowsmedia-kb968816-x86-fra_f61aba09d8c38bab681890d5323ab0c57043d345.exe",
+"9hq6CdjDi6toGJDVMjqwxXBD00U="
+]
+]
+},
+{
+"uid": "0897c3bc-5df1-4db5-9977-0565e2c8dc57",
+"title": "Mise à jour de sécurité pour Windows XP (KB961371)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "25/08/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB972270)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/08/windowsxp-kb961371-v2-x86-fra_730e5df1ec743b138094c18475ed480339c90c26.exe",
+"cw5d8ex0OxOAlMGEde1IAznJDCY="
+]
+]
+},
+{
+"uid": "528fab21-71c5-4cc5-923d-ffd710095da4",
+"title": "Mise à jour de sécurité pour Windows XP (KB971032)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-kb971032-x86-fra_4ae124316abf87e30639b26f2579320dac02c834.exe",
+"SuEkMWq/h+MGObJvJXkyDawCyDQ="
+]
+]
+},
+{
+"uid": "03100286-5495-49b2-a4b0-795a73936c35",
+"title": "Mise à jour de sécurité pour Windows XP (KB973869)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-kb973869-x86-fra_67ba8d8e5f8724abc9b6946589ca069a68c05c72.exe",
+"Z7qNjl+HJKvJtpRlicoGmmjAXHI="
+]
+]
+},
+{
+"uid": "8a146caf-f475-45e0-a8c4-0b02dbf6abc5",
+"title": "Mise à jour de sécurité pour Windows XP (KB971657)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-kb971657-x86-fra_48bf43f8085a51c2ef4d13db2ce445a1f2b5f951.exe",
+"SL9D+AhaUcLvTRPbLORFofK1+VE="
+]
+]
+},
+{
+"uid": "91057659-9baa-4781-8041-73660cc0b805",
+"title": "Mise à jour de sécurité pour Windows XP (KB973354)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB978542)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-kb973354-x86-fra_5b9546fa947d34305594b6aaa5a0addd2307fb03.exe",
+"W5VG+pR9NDBVlLaqpaCt3SMH+wM="
+]
+]
+},
+{
+"uid": "f9080a2c-1d0e-464f-b9ad-cbd2c005bc26",
+"title": "Mise à jour de sécurité pour Windows XP (KB958470)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-kb958470-x86-fra_e0cf47ed787dbe0ba086a06c3203b603adaac3cc.exe",
+"4M9H7Xh9vgughqBsMgO2A62qw8w="
+]
+]
+},
+{
+"uid": "9bf01484-3c26-4b16-b846-54a057162f12",
+"title": "Mise à jour pour Windows XP Service Pack 2 (KB973540)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-sp2-windowsmedia-kb973540-x86-fra_bb5fdab35ff49c2723da514f3d6b2a9fd632872f.exe",
+"u1/as1/0nCcj2lFPPWsqn9Yyhy8="
+]
+]
+},
+{
+"uid": "ee69b39f-4dee-4bd9-8ff2-d01b082e2c4a",
+"title": "Mise à jour de sécurité pour Windows XP (KB956744)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2813345)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-kb956744-x86-fra_7210934d6bc1a2c15dface32597da12eda15dc56.exe",
+"chCTTWvBosFd+s4yWX2hLtoV3FY="
+]
+]
+},
+{
+"uid": "966fd806-bcaf-4311-aacd-166db47d169a",
+"title": "Mise à jour de sécurité pour Windows XP (KB958469)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2483618)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-kb958469-x86-fra_075f1a072f66bb2e29665e0be8dae5c8fab00c16.exe",
+"B18aBy9muy4pZl4L6NrlyPqwDBY="
+]
+]
+},
+{
+"uid": "fc7c3752-4c17-473c-8bff-75eed375fd61",
+"title": "Mise à jour pour Windows XP Service Pack 3 (KB973540)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-windowsmedia-kb973540-x86-fra_b81617387f881da2409ed4d94dec80b5b2a60937.exe",
+"uBYXOH+IHaJAntTZTeyAtbKmCTc="
+]
+]
+},
+{
+"uid": "78fa2878-c352-42d3-8724-9cf0ceceb6a0",
+"title": "Mise à jour de sécurité pour Windows XP (KB973507)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-kb973507-x86-fra_4659a34e1b1c894f7d735ff964be88bfc35e95a8.exe",
+"RlmjThsciU99c1/5ZL6Iv8Nelag="
+]
+]
+},
+{
+"uid": "f2fd5fa8-ed91-46d1-8d1a-944dc783244c",
+"title": "Mise à jour de sécurité pour Windows XP (KB971557)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB977914)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-kb971557-x86-fra_a96573349c02dcd52d339785eaba3f269b5e0499.exe",
+"qWVzNJwC3NUtM5eF6ro/JpteBJk="
+]
+]
+},
+{
+"uid": "ec1f4a29-8828-4fbe-b101-5a89321d8e7f",
+"title": "Mise à jour de sécurité pour Windows XP (KB973815)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/08/windowsxp-kb973815-x86-fra_a8295ed09f2ad24e804ec347e26057a0939ed6a1.exe",
+"qCle0J8q0k6ATsNH4mBXoJOe1qE="
+]
+]
+},
+{
+"uid": "7a3d3ef0-b671-4e63-8a49-b13a200ca003",
+"title": "Mise à jour de sécurité pour Windows XP (KB960859)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/08/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/07/windowsxp-kb960859-x86-fra_8486688e8290ce8eeff58b09dada9c53d278f191.exe",
+"hIZojoKQzo7v9YsJ2tqcU9J48ZE="
+]
+]
+},
+{
+"uid": "4e41018c-72e6-4f63-9f05-ac088f1352f8",
+"title": "Mise à jour de sécurité pour Windows XP (KB971633)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/07/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2780091)",
+"Mise à jour de sécurité pour Windows XP (KB2631813)",
+"Mise à jour de sécurité pour Windows XP (KB975560)",
+"Mise à jour de sécurité pour Windows XP (KB975562)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/06/windowsxp-kb971633-x86-fra_aef012d149e6df4883db49acee1b846b33961171.exe",
+"rvAS0Unm30iD20ms7huEazOWEXE="
+]
+]
+},
+{
+"uid": "969d5f26-8b9a-418d-a8c4-dc6912faec43",
+"title": "Mise à jour de sécurité pour Windows XP (KB968537)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/06/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2639417)",
+"Mise à jour de sécurité pour Windows XP (KB969947)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/05/windowsxp-kb968537-x86-fra_bf86de7ce70a5ceaa2844b735e0ebeb587a08032.exe",
+"v4befOcKXOqihEtzXg6+tYeggDI="
+]
+]
+},
+{
+"uid": "aa1c786f-e985-46e7-a5c7-7b289a4d2ae5",
+"title": "Mise à jour de sécurité pour Windows XP (KB963093)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/06/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/06/windowsserver2003.windowsxp-kb963093-x86-enu_c53606bca846117e1cebe7dd9a37251cb84aa41d.exe",
+"xTYGvKhGEX4c6+fdmjclHLhKpB0="
+]
+]
+},
+{
+"uid": "cb4be294-25d2-4de6-8896-66b1e776ac25",
+"title": "Mise à jour de sécurité pour Windows XP (KB970437)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/06/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2801109)",
+"Mise à jour de sécurité pour Windows XP (KB973039)",
+"Mise à jour de sécurité pour Windows XP (KB2933528)",
+"Mise à jour de sécurité pour Windows XP (KB2626416)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/05/windowsxp-kb970437-x86-fra_372346bb27f38b564f50c0e9fd950df335668cec.exe",
+"NyNGuyfzi1ZPUMDp/ZUN8zVmjOw="
+]
+]
+},
+{
+"uid": "723b4632-b686-45b3-8aa5-6e638e598657",
+"title": "Mise à jour de sécurité pour Windows XP (KB970238)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/06/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2898715)",
+"Mise à jour de sécurité pour Windows XP (KB2849470)",
+"Mise à jour de sécurité pour Windows XP (KB982802)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/05/windowsxp-kb970238-x86-fra_e049394ddddacfa54b3c777c8210681df1c73582.exe",
+"4Ek5Td3az6VLPHd8ghBoHfHHNYI="
+]
+]
+},
+{
+"uid": "0d841d92-dcfd-42d0-99cc-da46abbfb86c",
+"title": "Mise à jour de sécurité pour Windows XP (KB961501)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/06/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2712808)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/05/windowsxp-kb961501-x86-fra_239b3355ca065cf75df04d6a19fd1571380f8885.exe",
+"I5szVcoGXPdd8E1qGf0VcTgPiIU="
+]
+]
+},
+{
+"uid": "fa6938c9-6bd4-4b76-9fe4-b75e542cfef0",
+"title": "Mise à jour de sécurité pour Windows XP (KB970483)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/06/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/06/windowsxp-kb970483-x86-fra_b126ff10979a8a2b312d861635b4274855b6915b.exe",
+"sSb/EJeaiisxLYYWNbQnSFW2kVs="
+]
+]
+},
+{
+"uid": "0f9c03f7-d1e1-4d8f-9b66-8b1c7d30421f",
+"title": "Mise à jour de sécurité pour Windows XP (KB959426)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/04/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/03/windowsxp-kb959426-x86-fra_00ae77f6913605380bde32a387fa0898e1d14aa4.exe",
+"AK539pE2BTgL3jKjh/oImOHRSqQ="
+]
+]
+},
+{
+"uid": "1d78d4f2-f09a-49dc-ac5b-f3079e83ad18",
+"title": "Mise à jour de sécurité pour Windows XP (KB961373)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/04/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB971633)",
+"Mise à jour de sécurité pour Windows XP (KB2631813)",
+"Mise à jour de sécurité pour Windows XP (KB2780091)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/03/windowsxp-kb961373-x86-fra_92f4f1c92ece2df2e2da656bb20d9d656303495e.exe",
+"kvTxyS7OLfLi2mVrsg2dZWMDSV4="
+]
+]
+},
+{
+"uid": "310a4c08-593d-41a3-bb57-83b386d773b5",
+"title": "Mise à jour de sécurité pour Windows XP (KB923561)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/04/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/04/windowsxp-kb923561-x86-fra_ab1a2bc76f20dda42f424de3c9e0e3dbb839aa50.exe",
+"qxorx28g3aQvQk3jyeDj27g5qlA="
+]
+]
+},
+{
+"uid": "c4640a2a-b0e1-4f85-befa-300ab95699eb",
+"title": "Mise à jour de sécurité pour Windows XP (KB960803)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/04/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/03/windowsxp-kb960803-x86-fra_b037ae1f31b7da3970a0bdf0f98bf3615a03fe61.exe",
+"sDeuHzG32jlwoL3w+YvzYVoD/mE="
+]
+]
+},
+{
+"uid": "0f4fb382-5878-48c5-b7a4-c70f8eb0d7c6",
+"title": "Mise à jour de sécurité pour Windows XP (KB952004)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/04/2009",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/11/windowsxp-kb952004-x86-fra_4ca9736b24d3fc7f50acc3ec0474c8dadae1373d.exe",
+"TKlzayTT/H9QrMPsBHTI2trhNz0="
+]
+]
+},
+{
+"uid": "aa4e2b4c-a778-4eca-a743-30310967613e",
+"title": "Mise à jour de sécurité pour Windows XP (KB958690)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/03/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2639417)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB968537)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/02/windowsxp-kb958690-x86-fra_85bd3adbb1c6417b451dd762e19da40faeb5c590.exe",
+"hb0627HGQXtFHddi4Z2kD661xZA="
+]
+]
+},
+{
+"uid": "f1e485a6-8b18-4d1a-b1b2-08856e3a9b70",
+"title": "Mise à jour de sécurité pour Windows XP (KB960225)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/03/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2655992)",
+"Mise à jour de sécurité pour Windows XP Embedded (KB980436)",
+"Mise à jour de sécurité pour Windows XP (KB980436)",
+"Mise à jour de sécurité pour Windows XP (KB2585542)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/01/windowsxp-kb960225-x86-fra_e175dda026fefd85ec5a052b3d122974001bba58.exe",
+"4XXdoCb+/YXsWgUrPRIpdAAbulg="
+]
+]
+},
+{
+"uid": "0975455f-d040-4eec-9013-81d19bf3dd0a",
+"title": "Mise à jour de sécurité pour Windows XP (KB958687)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/01/2009",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB971468)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2008/12/windowsxp-kb958687-x86-fra_1d7aa6081ec1fddf9b25ffe521e124fa8b03c650.exe",
+"HXqmCB7B/d+bJf/lIeEk+osDxlA="
+]
+]
+},
+{
+"uid": "a793c5c7-026a-4e38-b200-88f7d50b74ff",
+"title": "Mise à jour de sécurité pour Windows XP (KB2296199)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/12/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2485376)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/11/windowsxp-kb2296199-x86-fra_357f0568487323cd6ab6a45122333d27dd5641e5.exe",
+"NX8FaEhzI81qtqRRIjM9J91WQeU="
+]
+]
+},
+{
+"uid": "320bf490-cbb3-4a80-95cc-a81ca6e02e43",
+"title": "Mise à jour de sécurité pour Windows XP (KB2079403)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/12/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2719985)",
+"Mise à jour de sécurité pour Windows XP (KB2916036)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/07/windowsxp-kb2079403-x86-fra_f3592eefe93fff45be980ab39686f24990aef03b.exe",
+"81ku7+k//0W+mAqzlobySZCu8Ds="
+]
+]
+},
+{
+"uid": "22cee25c-b126-4a1a-b6cb-1cd12d0729db",
+"title": "Mise à jour de sécurité pour Windows XP (KB2436673)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/12/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2639417)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2479628)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2567053)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/11/windowsxp-kb2436673-x86-fra_ddbaf7eee752d45f1ba43fea5d973011cf0785df.exe",
+"3br37udS1F8bpD/qXZcwEc8Hhd8="
+]
+]
+},
+{
+"uid": "6b3874c5-08ae-4c9d-804e-376e6a0cb96c",
+"title": "Mise à jour de sécurité pour Windows XP (KB2443105)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/12/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/11/windowsxp-kb2443105-x86-fra_2cce70e03cfb99286ea146656a0f9a6cca3e7014.exe",
+"LM5w4Dz7mShuoUZlag+abMo+cBQ="
+]
+]
+},
+{
+"uid": "8af57bb7-8e73-400d-96fb-fd18c7c6984e",
+"title": "Mise à jour de sécurité pour Windows XP (KB2440591)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/12/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2914368)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/11/windowsxp-kb2440591-x86-fra_103515e2f1d09253b1f4ab2391d9e398c6551a1a.exe",
+"EDUV4vHQklOx9KsjkdnjmMZVGho="
+]
+]
+},
+{
+"uid": "ba040c00-b7d6-4ec5-a29b-2d2eab504bc8",
+"title": "Mise à jour de sécurité pour Windows XP (KB2423089)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/12/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/11/windowsxp-kb2423089-x86-fra_92ffccc6f420949bd65f6311a8dda71ce7c9f5db.exe",
+"kv/MxvQglJvWX2MRqN2nHOfJ9ds="
+]
+]
+},
+{
+"uid": "9d4681d5-46fa-4250-bedc-480ac7bce3aa",
+"title": "Mise à jour de sécurité pour Windows XP (KB2296011)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/10/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/09/windowsxp-kb2296011-x86-fra_8b764b838f04d6dd3bc56d3c3870e16a25fc5eeb.exe",
+"i3ZLg48E1t07xW08OHDhaiX8Xus="
+]
+]
+},
+{
+"uid": "b3c689c7-bf78-455c-abc1-2fc61183d887",
+"title": "Mise à jour de sécurité pour Windows XP (KB2378111)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/10/2010",
+"sup_by": [
+"Mise à jour de sécurité pour WEPOS et POSReady 2009 (KB3033890)",
+"Mise à jour de sécurité pour WEPOS et POSReady 2009 (KB3033890)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/09/windowsxp-windowsmedia-kb2378111-x86-fra_25c88b67725dc90e338f1df16b064e25bd786bb2.exe",
+"JciLZ3JdyQ4zjx3xawZOJb14a7I="
+]
+]
+},
+{
+"uid": "374e0100-caa7-41bc-90a6-dfbac8d1ea5e",
+"title": "Mise à jour de sécurité pour Windows XP (KB2360937)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/10/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2849470)",
+"Mise à jour de sécurité pour Windows XP (KB2898715)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/09/windowsxp-kb2360937-x86-fra_6961cc4327dbf8521088a75683c4b71ae8690a37.exe",
+"aWHMQyfb+FIQiKdWg8S3GuhpCjc="
+]
+]
+},
+{
+"uid": "744f6689-e1f0-4c98-9b24-f1cd334cc166",
+"title": "Mise à jour de sécurité pour Windows XP (KB979687)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/10/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/09/windowsxp-kb979687-x86-fra_1e531d32f6d7caeab2e0d873172190812ed0e99c.exe",
+"HlMdMvbXyuqy4NhzFyGQgS7Q6Zw="
+]
+]
+},
+{
+"uid": "773039f4-ba65-43f8-b293-61f40ebd7a52",
+"title": "Mise à jour de sécurité pour Windows XP (KB2387149)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/10/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/09/windowsxp-kb2387149-x86-fra_0b268aab355ed01c8c0f26ba094d20b139dc4f21.exe",
+"CyaKqzVe0ByMDya6CU0gsTncTyE="
+]
+]
+},
+{
+"uid": "c0924832-5d00-4fb5-b82e-89c96b3160a3",
+"title": "Mise à jour de sécurité pour Windows XP (KB981957)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/10/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2436673)",
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2639417)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2567053)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/09/windowsxp-kb981957-x86-fra_a50a85dd600b2bd56a07cf0f0cc49c1f851cde34.exe",
+"pQqF3WALK9VqB88PDMScH4Uc3jQ="
+]
+]
+},
+{
+"uid": "b5d981cc-0153-4b42-bce1-2401f266ba1c",
+"title": "Mise à jour de sécurité pour Windows XP (KB975558)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/10/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/08/windowsxp-windowsmedia-kb975558-x86-fra_858324baa6e922bd6109b6e016ef68ea8afd7066.exe",
+"hYMkuqbpIr1hCbbgFu9o6or9cGY="
+]
+]
+},
+{
+"uid": "1cb25f22-5de5-4b6b-b1d8-de2368ccf84f",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2416447)",
+"prods": "Windows Server 2008, Windows XP, Windows Vista",
+"cls": "Mise à jour de la sécurité",
+"date": "12/10/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2572067)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2656353)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/05/msipatchregfix-x86_9d8e583e06ff2d6d90ac813ae04920f48649535d.exe",
+"nY5YPgb/LW2QrIE64Ekg9IZJU10="
+],
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/09/ndp1.1sp1-kb2416447-x86_dbcfdff0a6b77cbfdc4ba009e2940bfad5e94e85.exe",
+"28/f8Ka3fL/cS6AJ4pQL+tXpToU="
+]
+]
+},
+{
+"uid": "611b36f3-ad07-4872-bb34-c51b338e70c8",
+"title": "Mise à jour de sécurité pour Windows XP (KB2279986)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/10/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2296199)",
+"Mise à jour de sécurité pour Windows XP (KB2753842)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/09/windowsxp-kb2279986-x86-fra_46c1ba52f0a7d50458b726d264e3f13e5b549364.exe",
+"RsG6UvCn1QRYtybSZOPxPltUk2Q="
+]
+]
+},
+{
+"uid": "54d3bbb1-b9e5-45fa-bc98-7f70d6ad6afd",
+"title": "Mise à jour de sécurité pour Windows XP (KB982132)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/10/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/09/windowsxp-kb982132-x86-fra_61dd0ce599e824b202923f3015dc3fb335a79b9e.exe",
+"Yd0M5ZnoJLICkj8wFdw/szWnm54="
+]
+]
+},
+{
+"uid": "9df34487-9eae-4b63-9ac3-cda8a56d8e14",
+"title": "Mise à jour de sécurité pour Windows XP (KB2121546)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/09/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2820917)",
+"Mise à jour de sécurité pour Windows XP (KB2507938)",
+"Mise à jour de sécurité pour Windows XP (KB2646524)",
+"Mise à jour de sécurité pour Windows XP (KB2567680)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/08/windowsxp-kb2121546-x86-fra_3378ce3dd94895c0003a9ded7e28d2c8207bec62.exe",
+"M3jOPdlIlcAAOp3tfijSyCB77GI="
+]
+]
+},
+{
+"uid": "8fd7425d-9d17-4fad-bdc0-f820befdbd53",
+"title": "Mise à jour de sécurité pour Windows XP (KB981322)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/09/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2850869)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/08/windowsxp-kb981322-x86-fra_0f488d1c22235983c86f523dea6e764ec229aacc.exe",
+"D0iNHCIjWYPIb1I96m52TsIpqsw="
+]
+]
+},
+{
+"uid": "9ebc8b94-ef1d-4065-a4c9-d40dd950cbc8",
+"title": "Mise à jour de sécurité pour Windows XP (KB2347290)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/09/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/08/windowsxp-kb2347290-x86-fra_6e30167ab439fc9a851d0c18646bf533deef0f20.exe",
+"bjAWerQ5/JqFHQwYZGv1M97vDyA="
+]
+]
+},
+{
+"uid": "b603a9f7-9da5-4838-8562-b7b6d628ddf1",
+"title": "Mise à jour de sécurité pour Windows XP (KB2124261)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/09/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/08/windowsxp-kb2124261-x86-fra_5f71d3cdab13fc6b55963382e776983f691fca98.exe",
+"X3HTzasT/GtVljOC53aYP2kfypg="
+]
+]
+},
+{
+"uid": "e61fe21d-3939-4567-bd38-98a52ccf3f52",
+"title": "Mise à jour de sécurité pour Windows XP (KB982000)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/09/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2801109)",
+"Mise à jour de sécurité pour Windows XP (KB2616310)",
+"Mise à jour de sécurité pour Windows XP (KB2933528)",
+"Mise à jour de sécurité pour Windows XP (KB2626416)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/07/windowsxp-kb982000-x86-fra_63e78b165f78c33a12b0ec284190c8b81971cad3.exe",
+"Y+eLFl94wzoSsOwoQZDIuBlxytM="
+]
+]
+},
+{
+"uid": "53bfb1db-1705-4b0e-a79c-23929b1ac7a6",
+"title": "Mise à jour de sécurité pour Windows XP (KB2259922)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/09/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2485663)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/08/windowsxp-kb2259922-x86-fra_6b232360f624652d778b3dd49927e4c26031bb1e.exe",
+"ayMjYPYkZS13iz3UmSfkwmAxux4="
+]
+]
+},
+{
+"uid": "e8e7fc83-cb9e-4cf9-b68f-b233ea953e1f",
+"title": "Mise à jour de sécurité pour Windows XP (KB982802)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/09/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2849470)",
+"Mise à jour de sécurité pour Windows XP (KB2360937)",
+"Mise à jour de sécurité pour Windows XP (KB2898715)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/08/windowsxp-kb982802-x86-fra_728edcbad903592e0d622a58ce61ac70c4781ed6.exe",
+"co7cutkDWS4NYipYzmGscMR4HtY="
+]
+]
+},
+{
+"uid": "b2e68b5e-5049-4a68-a755-fd2fcf1c7925",
+"title": "Mise à jour de sécurité pour Windows XP (KB2290570)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/09/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/08/windowsxp-kb2290570-x86-fra_b53fd6f33cbf6a83568a03bffdfd1bf3f3b345e7.exe",
+"tT/W8zy/aoNWigO//f0b8/OzRec="
+]
+]
+},
+{
+"uid": "872236cf-bcdd-413c-aa70-f1ef4de58294",
+"title": "Mise à jour de sécurité pour Windows XP (KB2115168)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/08/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/07/windowsxp-kb2115168-x86-fra_eaa602e948f9858eb6b863eaf908a25ae399eddf.exe",
+"6qYC6Uj5hY62uGPq+QiiWuOZ7d8="
+]
+]
+},
+{
+"uid": "ac8f2b64-089c-4eea-87b4-5d381fba496e",
+"title": "Mise à jour de sécurité pour Windows XP (KB980436)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/08/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2585542)",
+"Mise à jour de sécurité pour Windows XP (KB2655992)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/07/windowsxp-kb980436-x86-fra_634ae7908e177629ea9f2db37e286608d30b0428.exe",
+"Y0rnkI4Xdinqny2zfihmCNMLBCg="
+]
+]
+},
+{
+"uid": "30256b92-6a28-4a9c-848f-b1aba7bfd7cb",
+"title": "Mise à jour de sécurité pour Windows XP (KB981852)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/08/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2799494)",
+"Mise à jour de sécurité pour Windows XP (KB2813170)",
+"Mise à jour de sécurité pour Windows XP (KB2724197)",
+"Mise à jour de sécurité pour Windows XP (KB2393802)",
+"Mise à jour de sécurité pour Windows XP (KB2859537)",
+"Mise à jour de sécurité pour Windows XP (KB2707511)",
+"Mise à jour de sécurité pour Windows XP (KB2633171)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2839229)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/07/windowsxp-kb981852-x86-fra_6e2eec45b14e88376f972ac8a3f227d3a2fc96b2.exe",
+"bi7sRbFOiDdvlyrIo/In06L8lrI="
+]
+]
+},
+{
+"uid": "485c9e2c-0df1-4f96-a1c6-14d81f4c4153",
+"title": "Mise à jour de sécurité pour Windows XP (KB981997)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/08/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/07/windowsxp-kb981997-x86-fra_fc3b2f7252aedaa95a1bd6c2f7a153266f976afe.exe",
+"/DsvclKu2qlaG9bC96FTJm+Xav4="
+]
+]
+},
+{
+"uid": "5511b5e8-75f8-4da2-86bf-d9c532bbf31c",
+"title": "Mise à jour de sécurité pour Windows XP (KB982214)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/08/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2508429)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/07/windowsxp-kb982214-x86-fra_af8d8a184fae9c1b227963c0d981ca02cca49d03.exe",
+"r42KGE+unBsieWPA2YHKAsyknQM="
+]
+]
+},
+{
+"uid": "2343c073-562e-46db-80ca-9fe0221d4767",
+"title": "Mise à jour de sécurité pour Windows XP (KB2160329)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/08/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2639417)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB981957)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2567053)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/07/windowsxp-kb2160329-x86-fra_831b325b07b02574cc99d554746b173240fa0d0f.exe",
+"gxsyWwewJXTMmdVUdGsXMkD6DQ8="
+]
+]
+},
+{
+"uid": "d59b870e-908c-4364-9764-13e859e01c56",
+"title": "Mise à jour de sécurité pour Windows XP (KB982665)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/08/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/07/windowsxp-kb982665-x86-fra_b83e71907fb440c0502ed5219783ea2e744f9bf4.exe",
+"uD5xkH+0QMBQLtUhl4PqLnRPm/Q="
+]
+]
+},
+{
+"uid": "8dcb7132-ccc5-4620-9d8d-331b0701eb2f",
+"title": "Mise à jour de sécurité pour Windows XP (KB2286198)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "02/08/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2691442)",
+"Mise à jour de sécurité pour Windows XP (KB2483185)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/07/windowsxp-kb2286198-x86-fra_4d885f1f22d460778c3cf5d8cede8c12c22351b7.exe",
+"TYhfHyLUYHeMPPXYzt6MEsIjUbc="
+]
+]
+},
+{
+"uid": "18072bd1-84d7-4cef-a069-808512a8a76d",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 pour Windows 2000 et Windows XP (KB979906)",
+"prods": "Windows 2000, Windows XP, Windows XP x64 Edition",
+"cls": "Mise à jour de la sécurité",
+"date": "13/07/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Server 2003, Windows Vista et Windows Server 2008 pour les systèmes x64 (KB2416447)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2416447)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/04/ndp1.1sp1-kb979906-x86_642ace45800ffefd77231150a07a2bdfe170732c.exe",
+"ZCrORYAP/v13IxFQoHor3+Fwcyw="
+]
+]
+},
+{
+"uid": "c86b1cc2-268b-48a6-b2f9-0a6dca0116cb",
+"title": "Mise à jour de sécurité pour Windows XP (KB2229593)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/07/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/06/windowsxp-kb2229593-x86-fra_df9d16a089b4d431ff79d9b4d814aeb5fd86f1cc.exe",
+"350WoIm01DH/edm02BSutf2G8cw="
+]
+]
+},
+{
+"uid": "9df20bf5-89fc-4e37-b769-27267442b5f0",
+"title": "Mise à jour de sécurité pour Windows XP (KB976323)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/07/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/03/windowsxp-kb976323-x86-fra_42a631687787eec17685ce9c9e85356ca38466e4.exe",
+"QqYxaHeH7sF2hc6cnoU1bKOEZuQ="
+]
+]
+},
+{
+"uid": "82ca6ad8-cdd1-4161-8341-a607ca984b84",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 SP3 pour Windows XP Tablet PC et Media Center (KB979904)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/06/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/04/ndp1.0sp3-kb979904-x86-ocm-fra_15a0616d3f390c734530479e91ad7d6cb4a25f12.exe",
+"FaBhbT85DHNFMEeeka19bLSiXxI="
+]
+]
+},
+{
+"uid": "23491afe-537e-4684-9d10-895516d6fae7",
+"title": "Mise à jour de sécurité pour Windows XP (KB980218)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/06/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2279986)",
+"Mise à jour de sécurité pour Windows XP (KB2753842)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/05/windowsxp-kb980218-x86-fra_c6aa90f4c37bff7f6d7c2b3bac4bf56f3c9a7250.exe",
+"xqqQ9MN7/39tfCs7rEv1bzyaclA="
+]
+]
+},
+{
+"uid": "ba41845b-5933-4cd4-a6f6-f7cc54b1f49f",
+"title": "Mise à jour de sécurité pour le Module d'exécution de format Windows Media 9, 9.5 et 11 pour Windows XP SP3 (KB978695)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/06/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/05/windowsxp-windowsmedia-kb978695-x86-fra_71338575ec468299ceae0f5d60e8f70f26bad5dc.exe",
+"cTOFdexGgpnOrg9dYOj3Dya61dw="
+]
+]
+},
+{
+"uid": "8297442d-d927-4c23-b12f-720667c3e698",
+"title": "Mise à jour de sécurité pour le Module d'exécution de format Windows Media 9, 9.5 et 11 pour Windows XP SP2 (KB978695)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/06/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/05/windowsxp-sp2-windowsmedia-kb978695-x86-fra_ace25174a224de34c837b4bc2076ab1a7c5338d4.exe",
+"rOJRdKIk3jTIN7S8IHarGnxTONQ="
+]
+]
+},
+{
+"uid": "1634aa26-c764-43a2-a910-6795a71c14c0",
+"title": "Mise à jour de sécurité pour Windows XP (KB975562)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/06/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2780091)",
+"Mise à jour de sécurité pour Windows XP (KB2631813)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/05/windowsxp-kb975562-x86-fra_dbb6c9bd9e23f672a6527bb03ca0dd0965fcf1b0.exe",
+"27bJvZ4j9nKmUnuwPKDdCWX88bA="
+]
+]
+},
+{
+"uid": "f84fbe62-1e2f-4ed6-9afc-d89a58e2f85c",
+"title": "Mise à jour de sécurité pour Windows XP (KB979559)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/06/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP Embedded (KB2160329)",
+"Mise à jour de sécurité pour Windows XP (KB2160329)",
+"Mise à jour de sécurité pour Windows XP (KB2639417)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/05/windowsxp-kb979559-x86-fra_b373b0cec1050d3c5224e400a8c9706aac5b4787.exe",
+"s3OwzsEFDTxSJOQAqMlwaqxbR4c="
+]
+]
+},
+{
+"uid": "dac23c2d-c92d-4301-a516-c0f407abfe7e",
+"title": "Mise à jour de sécurité pour Windows XP (KB979482)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/06/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/05/windowsxp-kb979482-x86-fra_0029a51943fd2cb54ecd7a604bb2c532e6b2c80d.exe",
+"ACmlGUP9LLVOzXpgS7LFMuayyA0="
+]
+]
+},
+{
+"uid": "a7686a33-7aef-4ec6-a399-0aa0c45aaa21",
+"title": "Mise à jour de sécurité pour Windows XP (KB978542)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/05/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/04/windowsxp-kb978542-x86-fra_7876ce5f6e33b7c0d18c954838baa3b37cddbdc1.exe",
+"eHbOX24zt8DRjJVIOLqjs3zdvcE="
+]
+]
+},
+{
+"uid": "2d7e06c5-3d12-4a9d-a9b5-6a7cb05a2798",
+"title": "Mise à jour de sécurité pour Windows XP (KB981349)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/04/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2909212)",
+"Mise à jour de sécurité pour Windows XP (KB2510581)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/03/windowsxp-kb981349-x86-fra_96db2abb81719b4e4ffb98f1bbaad01ecd478dab.exe",
+"ltsqu4Fxm05P+5jxu6rQHs1Hjas="
+]
+]
+},
+{
+"uid": "cef35dd3-298d-4d2a-ae6a-5d9fe7a6a1d6",
+"title": "Mise à jour de sécurité pour Windows XP (KB980232)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/04/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2511455)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/03/windowsxp-kb980232-x86-fra_3948b87c959d48f7b44bc2f3f78cab3e794b581f.exe",
+"OUi4fJWdSPe0S8Lz94yrPnlLWB8="
+]
+]
+},
+{
+"uid": "93e009d0-f319-4e23-8017-47cbf15cd1c6",
+"title": "Mise à jour de sécurité pour le Lecteur Windows Media 9 pour Windows XP SP3 (KB979402)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/04/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2378111)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/03/windowsxp-windowsmedia-kb979402-x86-fra_beeee7fe0c134653992154fdad0bb8842fa64de8.exe",
+"vu7n/gwTRlOZIVT9rQu4hC+mTeg="
+]
+]
+},
+{
+"uid": "f45f3c72-427b-4889-a627-836244bf1ce1",
+"title": "Mise à jour de sécurité pour Windows XP (KB977816)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/04/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/03/windowsxp-kb977816-x86-fra_136b56a526869af6aaf3b9b676190c5d5df35895.exe",
+"E2tWpSaGmvaq87m2dhkMXV3zWJU="
+]
+]
+},
+{
+"uid": "81d0af30-0b70-48c1-afc8-1ecda517d66e",
+"title": "Mise à jour de sécurité pour Windows XP (KB979309)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/04/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/03/windowsxp-kb979309-x86-fra_6d262848eab348911d630c9a1a366bf95d81b8e7.exe",
+"bSYoSOqzSJEdYwyaGjZr+V2BuOc="
+]
+]
+},
+{
+"uid": "23576bd1-28e5-4e8e-a4dd-71cfe5efd831",
+"title": "Mise à jour de sécurité pour Windows XP (KB981350)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/04/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/03/windowsxp-kb981350-x86-fra_2bb8342b2d5b10d078987d3bda1846f44e1859be.exe",
+"K7g0Ky1bENB4mH072hhG9E4YWb4="
+]
+]
+},
+{
+"uid": "40cd391c-b6ba-4cb9-9788-ccaa50e7eda4",
+"title": "Mise à jour de sécurité pour le Lecteur Windows Media 9 pour Windows XP SP2 (KB979402)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/04/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/03/windowsxp-sp2-windowsmedia-kb979402-x86-fra_5934720c209d867bcbc376ae435b0d45dd2b10cf.exe",
+"WTRyDCCdhnvLw3auQ1sNRd0rEM8="
+]
+]
+},
+{
+"uid": "219bf365-1eff-4c9b-83f1-c173c713501b",
+"title": "Mise à jour de sécurité pour Windows XP (KB978601)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/04/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2653956)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/03/windowsxp-kb979309-x86-fra_6d262848eab348911d630c9a1a366bf95d81b8e7.exe",
+"bSYoSOqzSJEdYwyaGjZr+V2BuOc="
+],
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/03/windowsxp-kb978601-x86-fra_42a39e2b122456e081843060ff7634b90e254c78.exe",
+"QqOeKxIkVuCBhDBg/3Y0uQ4lTHg="
+]
+]
+},
+{
+"uid": "4a3d6442-9d72-4fd4-88de-246bd46e9e82",
+"title": "Mise à jour de sécurité pour Windows XP (KB981332)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/04/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2510531)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/03/ie8-windowsxp-kb981332-x86-fra_d009a6d5946e9c9880558c104d1b2f36f5d2f8da.exe",
+"0Amm1ZRunJiAVYwQTRsvNvXS+No="
+]
+]
+},
+{
+"uid": "b0eb6be9-8c12-492b-9115-a565c7b4be5a",
+"title": "Mise à jour de sécurité pour Windows XP (KB979683)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/04/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP Embedded (KB981852)",
+"Mise à jour de sécurité pour Windows XP (KB2633171)",
+"Mise à jour de sécurité pour Windows XP (KB981852)",
+"Mise à jour de sécurité pour Windows XP (KB2813170)",
+"Mise à jour de sécurité pour Windows XP (KB2724197)",
+"Mise à jour de sécurité pour Windows XP (KB2799494)",
+"Mise à jour de sécurité pour Windows XP (KB2707511)",
+"Mise à jour de sécurité pour Windows XP (KB2859537)",
+"Mise à jour de sécurité pour Windows XP (KB2839229)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/03/windowsxp-kb979683-x86-fra_6a804b1fc4d618ac1a0b632211b222faf84da954.exe",
+"aoBLH8TWGKwaC2MiEbIi+vhNqVQ="
+]
+]
+},
+{
+"uid": "31e37c89-7c4a-4ce0-85d1-28a8e947cb5f",
+"title": "Mise à jour de sécurité pour Windows XP (KB975561)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/03/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB981997)",
+"Mise à jour de sécurité pour Windows XP Embedded (KB981997)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/02/windowsxp-kb975561-x86-fra_a2a94b32e440c7334543b776f10dcdc0c553e6b1.exe",
+"oqlLMuRAxzNFQ7d28Q3NwMVT5rE="
+]
+]
+},
+{
+"uid": "2dab10ae-1996-475f-939a-2f462562b7fe",
+"title": "Mise à jour de sécurité pour Windows XP (KB977165)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "02/03/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2799494)",
+"Mise à jour de sécurité pour Windows XP (KB2724197)",
+"Mise à jour de sécurité pour Windows XP (KB2813170)",
+"Mise à jour de sécurité pour Windows XP (KB979683)",
+"Mise à jour de sécurité pour Windows XP (KB2707511)",
+"Mise à jour de sécurité pour Windows XP (KB2633171)",
+"Mise à jour de sécurité pour Windows XP (KB2859537)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2839229)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/02/windowsxp-kb977165-v2-x86-fra_823774097184ea34c5155fbf0200cbae16c577ac.exe",
+"gjd0CXGE6jTFFV+/AgDLrhbFd6w="
+]
+]
+},
+{
+"uid": "6e6ceab8-b219-45e6-aab7-c7ed62cb58fa",
+"title": "Mise à jour de sécurité pour Windows XP (KB975713)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/02/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/01/windowsxp-kb975713-x86-fra_2fcb1b8e194cda2cf0c102051a48f4090d500bf2.exe",
+"L8sbjhlM2izwwQIFGkj0CQ1QC/I="
+]
+]
+},
+{
+"uid": "9b13d7bb-287c-4341-9473-e1f99f5f2fda",
+"title": "Mise à jour de sécurité pour Windows XP (KB978037)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/02/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2620712)",
+"Mise à jour de sécurité pour Windows XP (KB2476687)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/01/windowsxp-kb978037-x86-fra_8d4f465f8725d25beab7775d7121f0562965e5b0.exe",
+"jU9GX4cl0lvqt3ddcSHwVill5bA="
+]
+]
+},
+{
+"uid": "d1c8d47b-7407-48be-87c8-d9e1050b4557",
+"title": "Mise à jour de sécurité pour Windows XP (KB975560)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/02/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/01/windowsxp-kb975560-x86-fra_6f7e2b9532460d438ea555ea963bea0cabcb5c22.exe",
+"b34rlTJGDUOOpVXqljvqDKvLXCI="
+]
+]
+},
+{
+"uid": "6932473c-33eb-49f1-87dc-bad76ff2f7c5",
+"title": "Mise à jour de sécurité pour Windows XP (KB977914)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/02/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/01/windowsxp-kb977914-x86-fra_a8144d88ee7393b8ba9a73a0047e0f67c3d28719.exe",
+"qBRNiO5zk7i6mnOgBH4PZ8PShxk="
+]
+]
+},
+{
+"uid": "91901188-a380-4d7b-abe5-102bc9953404",
+"title": "Mise à jour de sécurité pour Windows XP (KB978251)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/02/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB980232)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/12/windowsxp-kb978251-x86-fra_36492e7dc07dc2f9bbc67cabe38984dd62c9c02b.exe",
+"NkkufcB9wvm7xnyr44mE3WLJwCs="
+]
+]
+},
+{
+"uid": "561d99ec-5266-46ef-9bc5-fa1627cc1aad",
+"title": "Mise à jour de sécurité pour Windows XP (KB971468)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/02/2010",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP Embedded (KB982214)",
+"Mise à jour de sécurité pour Windows XP (KB982214)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/01/windowsxp-kb971468-x86-fra_fe139e6dcfb04001471a1792f146d5eb73d9e541.exe",
+"/hOebc+wQAFHGheS8UbV63PZ5UE="
+]
+]
+},
+{
+"uid": "6d9cca2c-21f8-4bb1-a05e-70a934060de3",
+"title": "Mise à jour de sécurité pour Windows XP (KB978706)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/02/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/01/windowsxp-kb978706-x86-fra_7d0d8599c5d7272c7a0338673876cc3d8f143e7b.exe",
+"fQ2FmcXXJyx6AzhnOHbMPY8UPns="
+]
+]
+},
+{
+"uid": "3598cca3-3e11-4314-b46a-6f2c3ffac421",
+"title": "Mise à jour de sécurité pour Windows XP (KB972270)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/01/2010",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2009/11/windowsxp-kb972270-x86-fra_35a23117cc752666970bdb9531a7bc48dc5660c4.exe",
+"NaIxF8x1JmaXC9uVMae8SNxWYMQ="
+]
+]
+},
+{
+"uid": "c493a58e-90b7-4615-8135-1320482ac5a1",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2656353)",
+"prods": "Windows XP, Windows Server 2008, Windows Vista",
+"cls": "Mise à jour de la sécurité",
+"date": "29/12/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2698023)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2742597)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/msipatchregfix-x86_1148a3e14d3578e280a4d73bc3310825295f380e.exe",
+"EUij4U01eOKApNc7wzEIJSlfOA4="
+],
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/12/ndp1.1sp1-kb2656353-x86_3196d77b689e5d019e8a4f6e9048fd78650823de.exe",
+"MZbXe2ieXQGeik9ukEj9eGUII94="
+]
+]
+},
+{
+"uid": "0467418f-bf76-46ab-8403-998525763eb9",
+"title": "Mise à jour de sécurité pour Windows XP (KB2624667)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/12/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2876217)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxp-kb2624667-x86-fra_f4a21aac65b11f683421b7a0606943c35c9dba75.exe",
+"9KIarGWxH2g0IbegYGlDw1ydunU="
+]
+]
+},
+{
+"uid": "9c6fa628-83d6-4968-964d-1042cc09d647",
+"title": "Mise à jour de sécurité cumulative pour les bits d'arrêt ActiveX pour Windows XP (KB2618451)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/12/2011",
+"sup_by": [
+"Mise à jour de sécurité cumulative pour les bits d'arrêt ActiveX pour Windows XP (KB2900986)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxp-kb2618451-x86-fra_fe3a851f46d8a42ef24279a8a0eb06f3fd16b27e.exe",
+"/jqFH0bYpC7yQnmooOsG8/0Wsn4="
+]
+]
+},
+{
+"uid": "3127fae8-92c0-4dd2-8ea6-31ca1eb28ee7",
+"title": "Mise à jour de sécurité pour le correctif cumulatif n°2 pour Windows XP Édition Media Center 2005, Édition X86 (KB2619340)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/12/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxpmediacenter2005-kb2619340-fra_53077cdcbb8c2bc62f69f7e68874c67bda2010a0.exe",
+"Uwd83LuMK8YvaffmiHTGe9ogEKA="
+]
+]
+},
+{
+"uid": "ff1d0808-8bb8-47ea-90c4-f7e806f7bde0",
+"title": "Mise à jour de sécurité pour Windows XP (KB2620712)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/12/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxp-kb2620712-x86-fra_4c1830ef9edff030258f704651ff7d20f1045f99.exe",
+"TBgw757f8DAlj3BGUf99IPEEX5k="
+]
+]
+},
+{
+"uid": "c8488e02-e2a8-4ec7-afb9-b367960ea529",
+"title": "Mise à jour de sécurité pour Windows XP (KB2633171)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/12/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2813170)",
+"Mise à jour de sécurité pour Windows XP (KB2724197)",
+"Mise à jour de sécurité pour Windows XP (KB2799494)",
+"Mise à jour de sécurité pour Windows XP (KB2859537)",
+"Mise à jour de sécurité pour Windows XP (KB2707511)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2839229)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxp-kb2633171-x86-fra_06dff5429417b5dd610a051d46adbac3aa21c94a.exe",
+"Bt/1QpQXtd1hCgUdRq26w6ohyUo="
+]
+]
+},
+{
+"uid": "ee0ce476-27e4-4d23-8be0-952fb4d81765",
+"title": "Mise à jour de sécurité pour Windows XP (KB2626416)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/12/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2801109)",
+"Mise à jour de sécurité pour Windows XP (KB2933528)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxp-kb2626416-x86-fra_69fad447d71ae3e5b6dec3304e2a0049328f98b3.exe",
+"afrUR9ca4+W23sMwTioASTKPmLM="
+]
+]
+},
+{
+"uid": "280840bd-b36e-431a-8911-905ed3996f2f",
+"title": "Mise à jour de sécurité pour Windows XP (KB2639417)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/12/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxp-kb2639417-x86-fra_b4001027d0c867566300f2d78ca3b541d722cdb4.exe",
+"tAAQJ9DIZ1ZjAPLXjKO1QdcizbQ="
+]
+]
+},
+{
+"uid": "283225e2-418c-4ffe-98a9-a8b05cce74d3",
+"title": "Mise à jour de sécurité pour Windows XP (KB2544893)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/11/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/10/windowsxp-kb2544893-v2-x86-fra_6d13f787c767be627e61b4acbc8af60de23078b6.exe",
+"bRP3h8dnvmJ+YbSsvIr2DeIweLY="
+]
+]
+},
+{
+"uid": "c1fc4fa9-c530-4c75-a7e5-20a65b421be0",
+"title": "Mise à jour de sécurité pour Windows XP (KB2616310)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/11/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2626416)",
+"Mise à jour de sécurité pour Windows XP (KB2933528)",
+"Mise à jour de sécurité pour Windows XP (KB2801109)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/10/windowsxp-kb2616310-x86-fra_af0a6b0478e5ac06d86499c023103424f29d6de3.exe",
+"rwprBHjlrAbYZJnAIxA0JPKdbeM="
+]
+]
+},
+{
+"uid": "54c1917d-f21b-47f7-b683-29dae314345e",
+"title": "Mise à jour de sécurité pour Windows XP (KB2592799)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/10/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/09/windowsxp-kb2592799-x86-fra_d30ffedf75460f4cfc03a04a6b7380913c7ece12.exe",
+"0w/+33VGD0z8A6BKa3OAkTx+zhI="
+]
+]
+},
+{
+"uid": "bdf4d8e9-c1a2-4b0e-8703-0d00a09bf57e",
+"title": "Mise à jour de sécurité pour Windows XP (KB2564958)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/10/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/09/windows-fr-fr-kb2564958_542a9a2adc8fd7a40aa6deb756f156da1562b767.exe",
+"VCqaKtyP16QKpt63VvFW2hVit2c="
+]
+]
+},
+{
+"uid": "42cc2b00-9e20-42f7-b76f-88168ee1d91d",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2572067)",
+"prods": "Windows Server 2008, Windows XP, Windows Vista",
+"cls": "Mise à jour de la sécurité",
+"date": "11/10/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2656353)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2698023)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/01/msipatchregfix-x86_205e4dab26db6e7522b87929efc4e211e6f12a3e.exe",
+"IF5NqybbbnUiuHkp78TiEebxKj4="
+],
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/09/ndp1.1sp1-kb2572067-x86_940152402a4a8a9bb7befb47c574cbc8c4a42981.exe",
+"lAFSQCpKipu3vvtHxXTLyMSkKYE="
+]
+]
+},
+{
+"uid": "e2a82880-0a77-43dc-874c-ebb121388469",
+"title": "Mise à jour de sécurité pour Windows XP (KB2567053)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/10/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2639417)",
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/09/windowsxp-kb2567053-x86-fra_8bdf5119aecc4885d3cbd6b8d581793fbf9464d3.exe",
+"i99RGa7MSIXTy9a41YF5P7+UZNM="
+]
+]
+},
+{
+"uid": "297b1c12-ded4-427c-a100-85d678151cb9",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2572066)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/10/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2604042)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2742607)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2698035)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2833951)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/09/ndp1.0sp3-kb2572066-x86-ocm-fra_c731a039afafc6f4f35196c52c3c06765637ba5b.exe",
+"xzGgOa+vxvTzUZbFLDwGdlY3uls="
+]
+]
+},
+{
+"uid": "fd8b7365-bc78-48e5-96c0-53682b94a607",
+"title": "Mise à jour de sécurité pour Windows XP (KB2570947)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/09/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/08/windowsxp-kb2570947-x86-fra_46d81f78d6a5d1c2190c24b322e675f93fb9f57c.exe",
+"RtgfeNal0cIZDCSzIuZ1+T+59Xw="
+]
+]
+},
+{
+"uid": "a65a95ea-8da5-4961-be35-ff11252f5430",
+"title": "Mise à jour de sécurité pour Windows XP (KB2567680)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/08/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2820917)",
+"Mise à jour de sécurité pour Windows XP (KB2646524)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/07/windowsxp-kb2567680-x86-fra_32f023e52efe5a90c13fc375ed958818a24675f7.exe",
+"MvAj5S7+WpDBP8N17ZWIGKJGdfc="
+]
+]
+},
+{
+"uid": "1c1b45db-023e-4600-837a-8cc30dc80e74",
+"title": "Mise à jour de sécurité pour Windows XP (KB2536276)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/08/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/07/windowsxp-kb2536276-v2-x86-fra_9ffadc0cd78ffce265dc943556787708039f68cc.exe",
+"n/rcDNeP/OJl3JQ1Vnh3CAOfaMw="
+]
+]
+},
+{
+"uid": "5feaa407-3d5b-4bda-abc9-33cd58b5ac15",
+"title": "Mise à jour de sécurité pour Windows XP (KB2566454)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/08/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/07/windowsxp-kb2566454-x86-fra_7a4cde623fcad462d843464a14c483740b0847b9.exe",
+"ekzeYj/K1GLYQ0ZKFMSDdAsIR7k="
+]
+]
+},
+{
+"uid": "801aeb09-b016-4d38-81f9-d09ef526d93f",
+"title": "Mise à jour de sécurité pour Microsoft Chart Controls pour Microsoft .NET Framework 3.5 Service Pack 1 (KB2500170)",
+"prods": "Windows Server 2003, Windows Server 2008, Windows XP, Windows Vista, Windows Server 2003, Datacenter Edition, Windows Server 2008 R2, Windows 7, Windows XP x64 Edition",
+"cls": "Mise à jour de la sécurité",
+"date": "09/08/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/07/mschart_kb2500170_f93011c4baaa9df62d56314e64416dd7f63ea983.exe",
+"+TARxLqqnfYtVjFOZEFt1/Y+qYM="
+]
+]
+},
+{
+"uid": "bc650c75-d11a-4b8e-9cb8-b505335a5d95",
+"title": "Mise à jour de sécurité pour Windows XP (KB2570222)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/08/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2723135)",
+"Mise à jour de sécurité pour Windows XP (KB2685939)",
+"Mise à jour de sécurité pour Windows XP (KB2621440)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/07/windowsxp-kb2570222-x86-fra_dbc55bcdb11f9642f1288e8d1092207ac5d39a34.exe",
+"28VbzbEflkLxKI6NEJIgesXTmjQ="
+]
+]
+},
+{
+"uid": "7d4b060c-ed37-4fcd-8ed5-c51fd25ac661",
+"title": "Mise à jour de sécurité pour Windows XP (KB2555917)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/07/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2639417)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2567053)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/06/windowsxp-kb2555917-x86-fra_cde94ed25a0e36d8b933407744c8faec588498b8.exe",
+"zelO0loONti5M0B3RMj67FiEmLg="
+]
+]
+},
+{
+"uid": "395bf4a4-6c71-423d-a445-f9fa4003ed68",
+"title": "Mise à jour de sécurité pour Windows XP (KB2507938)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/07/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/05/windowsxp-kb2507938-x86-fra_9583aa7f2cca90c4b99d5ccb8e4c6b7fecf5870a.exe",
+"lYOqfyzKkMS5nVzLjkxrf+z1hwo="
+]
+]
+},
+{
+"uid": "edcc7a72-ffa0-4753-b59a-976044bbb012",
+"title": "Mise à jour de sécurité pour Windows XP (KB2535512)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/06/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/05/windowsxp-kb2535512-x86-fra_f834ad29b7a9d6f1fe47a11d3a4ec8dd22c73908.exe",
+"+DStKbep1vH+R6EdOk7I3SLHOQg="
+]
+]
+},
+{
+"uid": "86a6839e-c1ef-46e6-81c4-98d7d4f34de6",
+"title": "Mise à jour de sécurité pour Windows XP (KB2476490)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/06/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2802968)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/05/windowsxp-kb2476490-x86-fra_c0a5b5bb9ecb6b683ee07e9b26ec7bb373ddc85a.exe",
+"wKW1u57La2g+4H6bJux7s3PdyFo="
+]
+]
+},
+{
+"uid": "2ccc6396-4369-473d-a07f-0cfa0082aae3",
+"title": "Mise à jour de sécurité pour Windows XP (KB2503665)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/06/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2592799)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/05/windowsxp-kb2503665-x86-fra_2dcc7abc824ca509f35127f19a05fa6303539fb7.exe",
+"Lcx6vIJMpQnzUSfxmgX6YwNTn7c="
+]
+]
+},
+{
+"uid": "d53dc918-bae4-4b71-8f2e-bc4e5749b387",
+"title": "Mise à jour de sécurité pour Windows XP (KB2509553)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/03/windowsxp-kb2509553-x86-fra_14f0ac8c16f3ef4b153ea760cbe366e6b9513fee.exe",
+"FPCsjBbz70sVPqdgy+Nm5rlRP+4="
+]
+]
+},
+{
+"uid": "69144be1-4676-4138-ba47-4b951d94ead6",
+"title": "Mise à jour de sécurité pour Windows XP (KB2491683)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/03/windowsxp-kb2491683-x86-fra_2de9e2e764226277fa0042eb4128f5562eff024e.exe",
+"Leni52QiYnf6AELrQSj1Vi7/Ak4="
+]
+]
+},
+{
+"uid": "b3608f97-20ab-423f-a30f-b6d67828519f",
+"title": "Mise à jour de sécurité pour Windows XP (KB2506223)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2639417)",
+"Mise à jour de sécurité pour Windows XP (KB2555917)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2567053)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/03/windowsxp-kb2506223-x86-fra_a91ee364514c3e98e71e52a44b232a7a9d2c0374.exe",
+"qR7jZFFMPpjnHlKkSyMqep0sA3Q="
+]
+]
+},
+{
+"uid": "3011a768-79b1-4b8b-8a7b-1af351e45da3",
+"title": "Mise à jour de sécurité pour Windows XP (KB2412687)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2659262)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/11/windowsxp-kb2412687-x86-fra_d407c25f80664a0652a7460b110d2462dd04067d.exe",
+"1AfCX4BmSgZSp0YLEQ0kYt0EBn0="
+]
+]
+},
+{
+"uid": "a6708b58-acfa-4d44-b7c2-87aa935c6575",
+"title": "Mise à jour de sécurité pour Windows XP (KB2507618)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2753842)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/03/windowsxp-kb2507618-x86-fra_4042ef2d20d09791b80fe013b664225275018f18.exe",
+"QELvLSDQl5G4D+ATtmQiUnUBjxg="
+]
+]
+},
+{
+"uid": "1abf0665-dea5-45f5-8ee5-69288dcb107a",
+"title": "Mise à jour de sécurité cumulative pour les bits d'arrêt ActiveX pour Windows XP (KB2508272)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [
+"Mise à jour de sécurité cumulative pour les bits d'arrêt ActiveX pour Windows XP (KB2618451)",
+"Mise à jour de sécurité cumulative pour les bits d'arrêt ActiveX pour Windows XP (KB2900986)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/03/windowsxp-kb2508272-x86-fra_a19dd4cf1b6f5417bed212fddcb12ca12ed909a2.exe",
+"oZ3UzxtvVBe+0hL93LEsoS7ZCaI="
+]
+]
+},
+{
+"uid": "cba77c60-0519-410c-a704-f3841e4fb861",
+"title": "Mise à jour de sécurité pour Windows XP (KB2503658)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2544893)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/03/windowsxp-kb2503658-x86-fra_ae882520f9083783cca10f9225a640ff12dbafdc.exe",
+"roglIPkIN4PMoQ+SJaZA/xLbr9w="
+]
+]
+},
+{
+"uid": "9898794f-3fa6-4f67-b9cf-5f35eb92bf8a",
+"title": "Mise à jour de sécurité pour Windows XP (KB2508429)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/03/windowsxp-kb2508429-x86-fra_e7dc41154dca470c3441bed05490f7e038102c4e.exe",
+"59xBFU3KRww0Qb7QVJD34DgQLE4="
+]
+]
+},
+{
+"uid": "825e1d4a-ed86-4ecd-91a8-0f5f2933cf50",
+"title": "Mise à jour de sécurité pour Windows XP (KB2511455)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2536276)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/03/windowsxp-kb2511455-x86-fra_640db44fd12b6f4d46d97a2f22d07a6195ceba69.exe",
+"ZA20T9Erb01G2XovItB6YZXOumk="
+]
+]
+},
+{
+"uid": "f2c6b0b8-f2cf-4f6c-8d64-6a21b9ca86d2",
+"title": "Mise à jour de sécurité pour Windows XP (KB2485663)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/01/windowsxp-kb2485663-x86-fra_b8ec3e47cf4ea719cbe315f3c23c7df381fdc36e.exe",
+"uOw+R89OpxnL4xXzwjx984H9w24="
+]
+]
+},
+{
+"uid": "bdf0a8a0-792a-45c9-8617-99bb6f245405",
+"title": "Mise à jour de sécurité pour Windows XP (KB2510581)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/03/windowsxp-kb2510581-x86-fra_02280f7ef56e688eded5195ed5c77c1a8a0f3623.exe",
+"AigPfvVuaI7e1Rle1cd8GooPNiM="
+]
+]
+},
+{
+"uid": "97d72642-12bf-4148-a9b4-2896c5b36064",
+"title": "Mise à jour de sécurité pour Windows XP (KB2506212)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/03/windowsxp-kb2506212-x86-fra_6dd03e0e7bfdcf4755babd7cf3c6be928e912815.exe",
+"bdA+Dnv9z0dVur1888a+ko6RKBU="
+]
+]
+},
+{
+"uid": "c03fa114-b2d4-4ea9-9f5f-107cb6d0fb8e",
+"title": "Mise à jour de sécurité pour Windows XP (KB2510531)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/04/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/03/ie8-windowsxp-kb2510531-x86-fra_e139c8dd85b0b5e02228fffa0f5f2ea1db70b3d4.exe",
+"4TnI3YWwteAiKP/6D18uodtws9Q="
+]
+]
+},
+{
+"uid": "53689e59-d28a-4fb4-8cda-e32c9d753b13",
+"title": "Mise à jour de sécurité pour le correctif cumulatif n°2 pour Windows XP Édition Media Center 2005, Édition X86 (KB2502898)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/03/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/02/windowsxpmediacenter2005-kb2502898-fra_6e2f378df6ae99991de589bdd406dd60f45a3f1d.exe",
+"bi83jfaumZkd5Ym91AbdYPRaPx0="
+]
+]
+},
+{
+"uid": "436c10de-9ce8-4ff8-891c-3b52ad59d45f",
+"title": "Mise à jour de sécurité pour Windows XP (KB2483618)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/03/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/02/windowsxp-kb2483618-x86-fra_00b3d972319f0a4757dfb206e5b27ff802bbc305.exe",
+"ALPZcjGfCkdX37IG5bJ/+AK7wwU="
+]
+]
+},
+{
+"uid": "f307ffeb-f424-4a79-8bc3-d472be542dec",
+"title": "Mise à jour de sécurité pour Windows XP (KB2479943)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/03/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/02/windowsxp-kb2479943-x86-fra_e56dbc143da69e37c8576b81bf2607023a89c5dd.exe",
+"5W28FD2mnjfIV2uBvyYHAjqJxd0="
+]
+]
+},
+{
+"uid": "6df148e9-fdcf-4d5d-a535-25eb15d16788",
+"title": "Mise à jour de sécurité pour Windows XP (KB2483614)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/03/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2813347)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/02/windowsxp-kb2483614-x86-fra_64df864649d8c0928005cb10ad0e289c462a836b.exe",
+"ZN+GRknYwJKABcsQrQ4onEYqg2s="
+]
+]
+},
+{
+"uid": "7205e9bb-a127-485e-b1bf-fc96fa872aa4",
+"title": "Mise à jour de sécurité pour Windows XP (KB2481109)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/03/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/02/windowsxp-kb2481109-x86-fra_6ad1e76456a148e2a25fbf11af4b9b11cb3dd9f3.exe",
+"atHnZFahSOKiX78Rr0ubEcs92fM="
+]
+]
+},
+{
+"uid": "d8c022e4-97cf-42b1-b793-f65643cff653",
+"title": "Mise à jour de sécurité pour Windows XP (KB2478971)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/02/2011",
+"sup_by": [
+"Mise à jour de sécurité pour WES09 et POSReady 2009 (KB3161561)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/01/windowsxp-kb2478971-x86-fra_5527a6870cd2910a69bc33a5bb05620c1001743d.exe",
+"VSemhwzSkQppvDOluwViDBABdD0="
+]
+]
+},
+{
+"uid": "085d3558-9bf6-47cc-89df-05b540decebc",
+"title": "Mise à jour de sécurité pour Windows XP (KB2476687)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/02/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2507938)",
+"Mise à jour de sécurité pour Windows XP (KB2620712)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/01/windowsxp-kb2476687-x86-fra_653b1d491771b55b51f2ceeb7a516b3eb9109fa6.exe",
+"ZTsdSRdxtVtR8s7relFrPrkQn6Y="
+]
+]
+},
+{
+"uid": "6e076709-14c1-4b3d-8294-d9080ea59848",
+"title": "Mise à jour de sécurité pour Windows XP (KB2393802)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/02/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/01/windowsxp-kb2393802-x86-fra_4cd46d329fadf46f93a5016c5800804045bfd65a.exe",
+"TNRtMp+t9G+TpQFsWACAQEW/1lo="
+]
+]
+},
+{
+"uid": "d19adf09-1c56-4f85-830f-e14037c39633",
+"title": "Mise à jour de sécurité pour Windows XP (KB2478960)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/02/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/01/windowsxp-kb2478960-x86-fra_187bb1b339546433e7552d98a5e79d5d262ae56f.exe",
+"GHuxszlUZDPnVS2YpeedXSYq5W8="
+]
+]
+},
+{
+"uid": "23917592-b4fe-4398-b963-7d5303aeddd2",
+"title": "Mise à jour de sécurité pour Windows XP (KB2483185)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/02/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/01/windowsxp-kb2483185-x86-fra_e933e23bfc4ad414bdc12f09260aee708d0a3b6a.exe",
+"6TPiO/xK1BS9wS8JJgrucI0KO2o="
+]
+]
+},
+{
+"uid": "e4f708a4-0387-489e-b02c-ea15ecb8b09f",
+"title": "Mise à jour de sécurité pour Windows XP (KB2479628)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/02/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2639417)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2660465)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2506223)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2567053)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/01/windowsxp-kb2479628-x86-fra_04af09ec4035d56e689147364bef9388d0015d9b.exe",
+"BK8J7EA11W5okUc2S++TiNABXZs="
+]
+]
+},
+{
+"uid": "f3fadecc-05f8-4326-9ede-224bb07a7184",
+"title": "Mise à jour de sécurité pour Windows XP (KB2485376)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/02/2011",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2507618)",
+"Mise à jour de sécurité pour Windows XP (KB2753842)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/01/windowsxp-kb2485376-x86-fra_a1599c2d1a6363776970d740eaf411145e6e780b.exe",
+"oVmcLRpjY3dpcNdA6vQRFF5ueAs="
+]
+]
+},
+{
+"uid": "f284dc51-5659-4534-a1c7-6b9dbfe9453a",
+"title": "Mise à jour de sécurité pour Windows XP (KB2419632)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/01/2011",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2010/12/windowsxp-kb2419632-x86-fra_266a545a362ea36243f63b59982a57e73906c577.exe",
+"JmpUWjYuo2JD9jtZmCpX5zkGxXc="
+]
+]
+},
+{
+"uid": "e540d61d-c04b-483a-81bc-fdaf6130674a",
+"title": "Mise à jour de sécurité pour Windows XP (KB2761226)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/11/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/10/windowsxp-kb2761226-x86-fra_07fa8c4cbf9dcd1975037ef988c63fd6aeebef50.exe",
+"B/qMTL+dzRl1A375iMY/1q7r71A="
+]
+]
+},
+{
+"uid": "e716e52e-46ef-4225-a312-c6ffaa1dd8df",
+"title": "Mise à jour de sécurité pour Windows XP (KB2727528)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/11/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/10/windowsxp-kb2727528-x86-fra_7db54f78e617491013cc7039d13ff84604cc932d.exe",
+"fbVPeOYXSRATzHA50T/4RgTMky0="
+]
+]
+},
+{
+"uid": "90417bab-30ee-4e69-ba34-f6b11cb1db5b",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2698023)",
+"prods": "Windows XP, Windows Server 2008, Windows Vista",
+"cls": "Mise à jour de la sécurité",
+"date": "13/11/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2742597)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2833941)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/10/msipatchregfix-x86_94a84b80b8b45a1ac53a0e5d085513da0f099655.exe",
+"lKhLgLi0WhrFOg5dCFUT2g8JllU="
+],
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/10/ndp1.1sp1-kb2698023-x86_e9133d6e1037b004d673a6d403c2c597287fd847.exe",
+"6RM9bhA3sATWc6bUA8LFlyh/2Ec="
+]
+]
+},
+{
+"uid": "f8b9fcfc-f46d-4762-824d-635af2c8876e",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2698035)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/11/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2742607)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2833951)",
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2904878)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/10/ndp1.0sp3-kb2698035-x86-ocm-fra_c4955ccfae948dde9d4f070bdbfeef368c20c904.exe",
+"xJVcz66Ujd6dTwcL2/7vNowgyQQ="
+]
+]
+},
+{
+"uid": "b3a7222c-310e-44b5-9242-c2b378e76f26",
+"title": "Mise à jour de sécurité pour Windows XP (KB2723135)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/10/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/09/windowsxp-kb2723135-v2-x86-fra_9d1f1096273972a4b0eca541f6f0bdbdb2207fc4.exe",
+"nR8Qlic5cqSw7KVB9vC9vbIgf8Q="
+]
+]
+},
+{
+"uid": "4de0aec2-9083-4e4a-9027-b7fba054e082",
+"title": "Mise à jour de sécurité pour Windows XP (KB2724197)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/10/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2799494)",
+"Mise à jour de sécurité pour Windows XP (KB2813170)",
+"Mise à jour de sécurité pour Windows XP (KB2859537)",
+"Mise à jour de sécurité pour Windows XP (KB2839229)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/09/windowsxp-kb2724197-x86-fra_c56966a02c326f8695c3e69c110a262f38b079b2.exe",
+"xWlmoCwyb4aVw+acEQomLziwebI="
+]
+]
+},
+{
+"uid": "cbd62893-a511-4a6a-8124-985921e16e76",
+"title": "Mise à jour de sécurité pour Windows XP (KB2731847)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/10/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/09/windowsxp-kb2731847-v2-x86-fra_4ca76354fcfb0561498b3dec4c703cdcf3923b17.exe",
+"TKdjVPz7BWFJiz3sTHA83POSOxc="
+]
+]
+},
+{
+"uid": "759f0039-ef07-4c2d-bf6f-daf5e084ddf8",
+"title": "Mise à jour de sécurité pour Microsoft XML Core Services 4.0 Service Pack 3 (KB2721691)",
+"prods": "Windows Server 2003, Windows Server 2003, Datacenter Edition, Windows XP, Windows 7, Windows Vista, Windows Server 2008, Windows 8",
+"cls": "Mise à jour de la sécurité",
+"date": "09/10/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft XML Core Services 4.0 Service Pack 3 (KB2758694)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/06/msxml4-kb2721691-fra_93dbab9a47af97947a2d610360ddfe12304015a1.exe",
+"k9urmkevl5R6LWEDYN3+EjBAFaE="
+],
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/06/msxml4-kb2721691-fra_93dbab9a47af97947a2d610360ddfe12304015a1.exe",
+"k9urmkevl5R6LWEDYN3+EjBAFaE="
+]
+]
+},
+{
+"uid": "aeb95635-30b8-4316-ac16-f4be037320a4",
+"title": "Mise à jour de sécurité pour Windows XP (KB2705219)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/10/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/09/windowsxp-kb2705219-v2-x86-fra_ef80f21b5bfb3d655ebe6e2e409d42b7c33dab46.exe",
+"74DyG1v7PWVevm4uQJ1Ct8M9q0Y="
+]
+]
+},
+{
+"uid": "a506f3f3-d548-4093-8870-e2cb364d02f6",
+"title": "Mise à jour de sécurité pour Windows XP (KB2712808)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "29/08/2012",
+"sup_by": [
+"Mise à jour de sécurité pour WES09 et POSReady 2009 (KB3170455)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/07/windowsxp-kb2712808-x86-fra_f2e8bb6761b56e1fc824706864d7c7df8c9857ee.exe",
+"8ui7Z2G1bh/IJHBoZNfH34yYV+4="
+]
+]
+},
+{
+"uid": "e6498a38-1dd0-424a-90c6-0d56cc3fb733",
+"title": "Mise à jour de sécurité pour Windows XP (KB2698365)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "29/08/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/06/windowsxp-kb2698365-x86-fra_639b97a54741aee89eff8bdc18431f2bc296f886.exe",
+"Y5uXpUdBruie/4vcGEMfK8KW+IY="
+]
+]
+},
+{
+"uid": "7ee75883-5e4a-4778-bc14-e86f2203d8b7",
+"title": "Mise à jour de sécurité pour Windows XP (KB2719985)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "29/08/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/06/windowsxp-kb2719985-x86-fra_5c3e607a2d401ee2563ce12e53e91326e54dc2a4.exe",
+"XD5gei1AHuJWPOEuU+kTJuVNwqQ="
+]
+]
+},
+{
+"uid": "d6cc42c5-0d6d-405d-aeff-eb9a84630d94",
+"title": "Mise à jour de sécurité pour Windows XP (KB2655992)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "29/08/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/06/windowsxp-kb2655992-x86-fra_0a5d8417f5db6cb0050e28414e83fe9e7df92543.exe",
+"Cl2EF/XbbLAFDihBToP+nn35JUM="
+]
+]
+},
+{
+"uid": "1ee91bd4-17dd-4e6e-9f1b-5acbf49c269b",
+"title": "Mise à jour de sécurité pour Windows XP (KB2691442)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "29/08/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/06/windowsxp-kb2691442-x86-fra_4f035a064cf71dc1b9d106e108c36b59242d01e7.exe",
+"TwNaBkz3HcG50QbhCMNrWSQtAec="
+]
+]
+},
+{
+"uid": "20a0bdcc-c93b-4ad2-b9fa-5671f966c702",
+"title": "Mise à jour de sécurité pour Windows XP (KB2718523)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "29/08/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/06/windowsxp-kb2718523-x86-fra_32d65661cfbe2fee1f9a4922c0472d282d76ffb2.exe",
+"MtZWYc++L+4fmkkiwEctKC12/7I="
+]
+]
+},
+{
+"uid": "78d6bd61-50c5-43d3-ace6-1cd82c8e4a6b",
+"title": "Mise à jour de sécurité pour Windows XP (KB2685939)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "29/08/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2723135)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/05/windowsxp-kb2685939-x86-fra_dd58a547d2f2ee8763fb2fb6fb04934ce4bd7e29.exe",
+"3VilR9Ly7odj+y+2+wSTTOS9fik="
+]
+]
+},
+{
+"uid": "80406810-461e-402f-bc3d-cad8d2ff59b0",
+"title": "Mise à jour de sécurité pour Windows XP (KB2709162)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "29/08/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/05/windowsxp-kb2709162-x86-fra_fbf8e8a7c31bdb27213a2975c6c4020d0b315464.exe",
+"+/jop8Mb2ychOil1xsQCDQsxVGQ="
+]
+]
+},
+{
+"uid": "cd673aec-ec15-4c38-8825-c345bf078bbe",
+"title": "Mise à jour de sécurité pour Windows XP (KB2707511)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "29/08/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2813170)",
+"Mise à jour de sécurité pour Windows XP (KB2839229)",
+"Mise à jour de sécurité pour Windows XP (KB2799494)",
+"Mise à jour de sécurité pour Windows XP (KB2724197)",
+"Mise à jour de sécurité pour Windows XP (KB2859537)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/05/windowsxp-kb2707511-x86-fra_e230050257fa27f6bc2393d9a6834ff6c0a6f0c8.exe",
+"4jAFAlf6J/a8I5PZpoNP9sCm8Mg="
+]
+]
+},
+{
+"uid": "56772ea7-0ba7-4b55-90a3-9fbd624c37f7",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2656378)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "29/08/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2742607)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/05/ndp1.0sp3-kb2656378-x86-ocm-fra_deb04740b48ccce832fef61861f818e73b90a194.exe",
+"3rBHQLSMzOgy/vYYYfgY5zuQoZQ="
+]
+]
+},
+{
+"uid": "659d6719-4745-4602-aaaf-96bab33930a6",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2656370)",
+"prods": "Windows XP, Windows Server 2008, Windows Vista",
+"cls": "Mise à jour de la sécurité",
+"date": "29/08/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2742597)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/msipatchregfix-x86_1148a3e14d3578e280a4d73bc3310825295f380e.exe",
+"EUij4U01eOKApNc7wzEIJSlfOA4="
+],
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/05/ndp1.1sp1-kb2656370-x86_7ca74eead640ccac14da81b487618089b3b488cd.exe",
+"fKdO6tZAzKwU2oG0h2GAibO0iM0="
+]
+]
+},
+{
+"uid": "77643db3-5759-497a-82ac-60f111f6f43b",
+"title": "Mise à jour de sécurité pour Windows XP (KB2686509)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "29/08/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/04/windowsxp-kb2686509-x86-fra_2ffa0dd365ebf5f3d28c60c111e5ac547749effb.exe",
+"L/oN02Xr9fPSjGDBEeWsVHdJ7/s="
+]
+]
+},
+{
+"uid": "5b3bd7eb-50de-491f-8685-0bf527f52af5",
+"title": "Mise à jour de sécurité pour Windows XP (KB2659262)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/05/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/03/windowsxp-kb2659262-x86-fra_4340b20f587536cf2f59944aa688d42e2da3b50d.exe",
+"Q0CyD1h1Ns8vWZRKpojULi2jtQ0="
+]
+]
+},
+{
+"uid": "38cd43f9-fa69-4ef1-9c65-cc24968d1e8f",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2604042)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/05/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2742607)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/03/ndp1.0sp3-kb2604042-x86-ocm-fra_689c05cdbf708e2584c631c91bfbb0ce9700bde8.exe",
+"aJwFzb9wjiWExjHJG/uwzpcAveg="
+]
+]
+},
+{
+"uid": "8a5a7015-b776-4586-854b-65cf08586996",
+"title": "Mise à jour de sécurité pour Windows XP (KB2660649)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/05/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/03/windowsxp-kb2660649-x86-fra_154ddca52ebdd12a67b8bb5cdaf01c4fd09934c9.exe",
+"FU3cpS690SpnuLtc2vAcT9CZNMk="
+]
+]
+},
+{
+"uid": "f53b1817-e327-438b-afb8-0cd5a0f95cb2",
+"title": "Mise à jour de sécurité pour Windows XP (KB2676562)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/05/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/04/windowsxp-kb2676562-x86-fra_a1534f836f5dd88bf97334daf61ff17915ed8941.exe",
+"oVNPg29d2Iv5czTa9h/xeRXtiUE="
+]
+]
+},
+{
+"uid": "76534b4d-ffe9-4c53-9ebc-51ca929eb636",
+"title": "Mise à jour de sécurité pour Windows XP (KB2653956)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "23/04/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/03/windowsxp-kb2653956-x86-fra_d7329abe4f8518bff988af38839d2d9ef4cf7586.exe",
+"1zKavk+FGL/5iK84g50tnvTPdYY="
+]
+]
+},
+{
+"uid": "6616ac60-d0df-4e7e-afc8-99e7f201a638",
+"title": "Mise à jour de sécurité pour Windows XP (KB2621440)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/03/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2723135)",
+"Mise à jour de sécurité pour Windows XP (KB2685939)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/02/windowsxp-kb2621440-x86-fra_34fc2965d2f2b3b03ce3fcf07b36ab7fd86dc5fe.exe",
+"NPwpZdLys7A84/zwezarf9htxf4="
+]
+]
+},
+{
+"uid": "bbc8fbf4-3a3c-42c7-b4b4-335aec10b6f8",
+"title": "Mise à jour de sécurité pour Windows XP (KB2641653)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/03/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/02/windowsxp-kb2641653-x86-fra_337a0577b3530eaef104b3ae7696165de16e714a.exe",
+"M3oFd7NTDq7xBLOudpYWXeFucUo="
+]
+]
+},
+{
+"uid": "bdeafdb3-03f6-4333-bd33-f5492f9c6d87",
+"title": "Mise à jour de sécurité pour Windows XP (KB2660465)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/02/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2778344)",
+"Mise à jour de sécurité pour Windows XP (KB2718523)",
+"Mise à jour de sécurité pour Windows XP (KB2808735)",
+"Mise à jour de sécurité pour Windows XP (KB2709162)",
+"Mise à jour de sécurité pour Windows XP (KB2731847)",
+"Mise à jour de sécurité pour Windows XP (KB2641653)",
+"Mise à jour de sécurité pour Windows XP (KB2761226)",
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2676562)",
+"Mise à jour de sécurité pour Windows XP (KB2779030)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/01/windowsxp-kb2660465-x86-fra_8216e0c9c7fb18f3d2a3780ce4a9a8b2de764dc6.exe",
+"ghbgycf7GPPSo3gM5Kmost52TcY="
+]
+]
+},
+{
+"uid": "f0b50507-6c86-41d6-9350-6a8af21f76c7",
+"title": "Mise à jour de sécurité pour Windows XP (KB2661637)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/02/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/01/windowsxp-kb2661637-x86-fra_8e4a7750367b6ba9d6118de61db3e146e3e02708.exe",
+"jkp3UDZ7a6nWEY3mHbPhRuPgJwg="
+]
+]
+},
+{
+"uid": "56b2ce05-c7b8-4c02-8093-833ffb1166ea",
+"title": "Mise à jour de sécurité pour Windows XP (KB2584146)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/01/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxp-kb2584146-x86-fra_881a53107317f560855a6a8f54bfe6e3054547e2.exe",
+"iBpTEHMX9WCFWmqPVL/m4wVFR+I="
+]
+]
+},
+{
+"uid": "13302bb8-e02d-4453-87dc-c2350c4a8a56",
+"title": "Mise à jour de sécurité pour Windows XP (KB2598479)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/01/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxp-kb2598479-x86-fra_53b30306576f2ed5854c4dac86e08a629a8e0705.exe",
+"U7MDBldvLtWFTE2shuCKYpqOBwU="
+]
+]
+},
+{
+"uid": "5ed104d6-bcbd-42df-bea3-9d79c1f67516",
+"title": "Mise à jour de sécurité pour Windows XP (KB2631813)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/01/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxp-kb2631813-x86-fra_8d40cf67f59972e285dcef944bb1bd87cbfde552.exe",
+"jUDPZ/WZcuKF3O+US7G9h8v95VI="
+]
+]
+},
+{
+"uid": "23150d57-a0ff-4c45-a480-ddbeb7f6399f",
+"title": "Mise à jour de sécurité pour Windows XP (KB2603381)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/01/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxp-kb2603381-x86-fra_d5c9c44bb71a8ddb159aa64ed18d651d917de5f6.exe",
+"1cnES7cajdsVmqZO0Y1lHZF95fY="
+]
+]
+},
+{
+"uid": "5e427503-2925-49fe-a647-78d5274c4c15",
+"title": "Mise à jour de sécurité pour le correctif cumulatif n°2 pour Windows XP Édition Media Center 2005, Édition X86 (KB2628259)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/01/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxpmediacenter2005-kb2628259-fra_31c460c50731d5f5db6cfb9f4d614b1b7f596534.exe",
+"McRgxQcx1fXbbPufTWFLG39ZZTQ="
+]
+]
+},
+{
+"uid": "8eb601da-8d17-4d77-a55d-be51170be640",
+"title": "Mise à jour de sécurité pour Windows XP (KB2646524)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/01/2012",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2820917)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/12/windowsxp-kb2646524-x86-fra_380cc9b61eea941248c2c2d404518844bd811cab.exe",
+"OAzJth7qlBJIwsLUBFGIRL2BHKs="
+]
+]
+},
+{
+"uid": "c3bc5bd8-1c54-4e12-806b-6c78dbe6333a",
+"title": "Mise à jour de sécurité pour Windows XP (KB2585542)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/01/2012",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2011/11/windowsxp-kb2585542-x86-fra_4cdf66f47d380ed21ccb3c5a22a70c2f5f37f023.exe",
+"TN9m9H04DtIcyzxaIqcML1838CM="
+]
+]
+},
+{
+"uid": "55d65855-3a2e-43b6-9685-dbc5efa4ce5e",
+"title": "Mise à jour de sécurité pour Windows XP (KB2893294)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/12/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2013/11/windowsxp-kb2893294-x86-fra_37dd8b8bc7706f8f263719eac2d7351c589fedad.exe",
+"N92Li8dwb48mNxnqwtc1HFif7a0="
+]
+]
+},
+{
+"uid": "75e8e538-2fe9-4114-8f20-c1b39021585c",
+"title": "Mise à jour de sécurité pour Windows XP (KB2892075)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/12/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2013/11/windowsxp-kb2892075-x86-fra_2c283b5f6d05800d0d0f20c6272aa36db1f39d25.exe",
+"LCg7X20FgA0NDyDGJyqjbbHznSU="
+]
+]
+},
+{
+"uid": "0c1a263e-c4f6-46fc-aec5-6672b536b415",
+"title": "Mise à jour de sécurité pour Windows XP (KB2893984)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/12/2013",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/11/windowsxp-kb2893984-x86-fra_0262b082a84b95ca22ec95949068ae46090b9273.exe",
+"AmKwgqhLlcoi7JWUkGiuRgkLknM="
+]
+]
+},
+{
+"uid": "b198e7ba-d73d-43b0-8a4a-7cac55b9517f",
+"title": "Mise à jour de sécurité pour Windows XP (KB2898715)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/12/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/11/windowsxp-kb2898715-x86-fra_b448187549763a5952d43ef5f43efae496847d9e.exe",
+"tEgYdUl2OllS1D719D765JaEfZ4="
+]
+]
+},
+{
+"uid": "9f7339d1-cb7b-48de-864f-e309e07bd45c",
+"title": "Mise à jour de sécurité cumulative pour les bits d'arrêt ActiveX pour Windows XP (KB2900986)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/11/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2013/11/windowsxp-kb2900986-x86-fra_b6b05983ca0d5647a514f2801f660a377ab95cd3.exe",
+"trBZg8oNVkelFPKAH2YKN3q5XNM="
+]
+]
+},
+{
+"uid": "8211c9fd-d1bd-4e1c-a4f7-4ba40c4fb07c",
+"title": "Mise à jour de sécurité pour Windows XP (KB2868626)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/11/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2013/10/windowsxp-kb2868626-x86-fra_a4a180aefd4bcdd316c48064e4f6af0afcb0b831.exe",
+"pKGArv1LzdMWxIBk5PavCvywuDE="
+]
+]
+},
+{
+"uid": "094f4e6a-c00d-44e0-b734-dc30dc99e7f8",
+"title": "Mise à jour de sécurité pour Windows XP (KB2876331)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/11/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/10/windowsxp-kb2876331-x86-fra_a946e4a4108508a342570bc2556b476d78957bf8.exe",
+"qUbkpBCFCKNCVwvCVWtHbXiVe/g="
+]
+]
+},
+{
+"uid": "bcedf9ca-0fdd-4304-872e-a58c4380d5aa",
+"title": "Mise à jour de sécurité pour Windows XP (KB2847311)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/10/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/09/windowsxp-kb2847311-x86-fra_6c793a7bafe7c29128071ffedd71844d72daa2bc.exe",
+"bHk6e6/nwpEoBx/+3XGETXLaorw="
+]
+]
+},
+{
+"uid": "150b9e6d-c759-485f-be36-881bbac407ba",
+"title": "Mise à jour de sécurité cumulative pour Internet Explorer 7 pour Windows XP (KB2879017)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/10/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/09/ie7-windowsxp-kb2879017-x86-fra_0ba2d47a3687352ac9fa0ad9764ec237646ba793.exe",
+"C6LUejaHNSrJ+grZdk7CN2Rrp5M="
+]
+]
+},
+{
+"uid": "afde3eb0-1773-4bbb-9f31-977dc19bcaca",
+"title": "Mise à jour de sécurité pour Windows XP (KB2862335)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/10/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/09/windowsxp-kb2862335-x86-fra_e8216c0a93e7d2a66fe8f5569716a0061c7b5967.exe",
+"6CFsCpPn0qZv6PVWlxagBhx7WWc="
+]
+]
+},
+{
+"uid": "a13ead5b-d2fe-482d-8bbd-a85fc2e19e99",
+"title": "Mise à jour de sécurité pour Windows XP (KB2868038)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/10/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/07/windowsxp-kb2868038-x86-fra_f164d28e6f3a42eac3687c2e9dddcfd33a0eeabe.exe",
+"8WTSjm86QurDaHwund3P0zoO6r4="
+]
+]
+},
+{
+"uid": "de86d345-0377-4c70-a00d-cf9778e0e6a7",
+"title": "Mise à jour de sécurité cumulative pour Internet Explorer 6 pour Windows XP (KB2879017)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/10/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/09/windowsxp-kb2879017-x86-fra_41725c048481cb755fc5af1160d0fedc4a9450df.exe",
+"QXJcBISBy3Vfxa8RYND+3EqUUN8="
+]
+]
+},
+{
+"uid": "55040924-38b1-49fb-b93e-95293da6b2d5",
+"title": "Mise à jour de sécurité pour Windows XP (KB2862330)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/10/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/09/windowsxp-kb2862330-x86-fra_b561d615a0282f714e005abbf7c4ba2077e94846.exe",
+"tWHWFaAoL3FOAFq798S6IHfpSEY="
+]
+]
+},
+{
+"uid": "e82a6c5c-60a2-495d-befe-51e9c80522b6",
+"title": "Mise à jour de sécurité pour Windows XP (KB2884256)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/10/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/09/windowsxp-kb2884256-x86-fra_41a7825be89bd1c44fa259eda8ff080588e17253.exe",
+"QaeCW+ib0cRPolntqP8IBYjhclM="
+]
+]
+},
+{
+"uid": "1b0ae626-9d4a-4973-924a-34ee0e338908",
+"title": "Mise à jour de sécurité pour Windows XP (KB2883150)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/10/2013",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2893984)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/09/windowsxp-kb2883150-x86-fra_870c3890d35e708205d8f732a0ebbd4b8c1c97a5.exe",
+"hww4kNNecIIF2PcyoOu9S4wcl6U="
+]
+]
+},
+{
+"uid": "2c300c86-c8ed-4ef0-a117-7e495efe6726",
+"title": "Mise à jour de sécurité pour Windows XP (KB2864063)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/09/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/08/windowsxp-kb2864063-x86-fra_1f46a63d370ee00860d52ed3c3dcab7d1be32e63.exe",
+"H0amPTcO4Ahg1S7Tw9yrfRvjLmM="
+]
+]
+},
+{
+"uid": "b33eb699-47a7-413e-8177-f3fd761bb601",
+"title": "Mise à jour de sécurité pour Windows XP (KB2876315)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/09/2013",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2883150)",
+"Mise à jour de sécurité pour Windows XP (KB2893984)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/08/windowsxp-kb2876315-x86-fra_18007d777976f6cdcfe489fb153347a6681baac4.exe",
+"GAB9d3l29s3P5In7FTNHpmgbqsQ="
+]
+]
+},
+{
+"uid": "48cb2c94-8cd5-4714-b115-5777de1df6cb",
+"title": "Mise à jour de sécurité pour Windows XP (KB2876217)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "10/09/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/08/windowsxp-kb2876217-x86-fra_1718c04223bf62160bc570c4909f52fa42f790c6.exe",
+"FxjAQiO/YhYLxXDEkJ9S+kL3kMY="
+]
+]
+},
+{
+"uid": "e3cd0b41-543c-462f-ada6-d924d69d600b",
+"title": "Mise à jour de sécurité pour le Module d'exécution de format Windows Media 9.5 pour Windows XP (KB2834903)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "27/08/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/08/windowsxp-windowsmedia-kb2834903-v2-x86-fra_a254dfa104b6af1408e4c95393080c4cc9242db1.exe",
+"olTfoQS2rxQI5MlTkwgMTMkkLbE="
+]
+]
+},
+{
+"uid": "8223a8c0-75a0-47ff-aa49-85d3a658fe4f",
+"title": "Mise à jour de sécurité pour le Module d'exécution de format Windows Media 9.5 pour Windows XP (KB2834902)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "27/08/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/08/windowsxp-windowsmedia-kb2834902-v2-x86-fra_7d226d7b1dd23b5070933a7032b9487e3337a895.exe",
+"fSJtex3SO1BwkzpwMrlIfjM3qJU="
+]
+]
+},
+{
+"uid": "20b99741-d095-4755-99a7-88928a8429ed",
+"title": "Mise à jour de sécurité pour le Module d'exécution de format Windows Media 9 pour Windows XP (KB2803821)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "27/08/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/08/windowsxp-windowsmedia-kb2803821-v2-x86-fra_53942b9b47bedcb6ac0655dbfabfc53cf38a7e12.exe",
+"U5Qrm0e+3LasBlXb+r/FPPOKfhI="
+]
+]
+},
+{
+"uid": "5936ad70-105f-4d54-ba7f-f0a162e3f39f",
+"title": "Mise à jour de sécurité pour le Module d'exécution de format Windows Media 9.5 pour Windows XP (KB2834905)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "27/08/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/08/windowsxp-windowsmedia-kb2834905-v2-x86-fra_10feebbdec31ddd147fcbc83779e3543f1caa064.exe",
+"EP7rvewx3dFH/LyDd541Q/HKoGQ="
+]
+]
+},
+{
+"uid": "bc4341a4-0f48-4716-8a03-f87ee8c341e9",
+"title": "Mise à jour de sécurité pour le Module d'exécution de format Windows Media 11 pour Windows XP (KB2834904)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "27/08/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/08/windowsxp-windowsmedia-kb2834904-v2-x86-fra_766f4fb5d80e29217f9ed2824ebe0d0cce3c19e1.exe",
+"dm9PtdgOKSF/ntKCTr4NDM48GeE="
+]
+]
+},
+{
+"uid": "d9f04167-025b-478b-b92d-7dde44aff136",
+"title": "Mise à jour de sécurité pour Windows XP (KB2859537)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/08/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/07/windowsxp-kb2859537-x86-fra_09790146ff30ce9660e3abddd810de369733977b.exe",
+"CXkBRv8wzpZg46vd2BDeNpczl3s="
+]
+]
+},
+{
+"uid": "a1e7646f-37b1-4681-b842-6bec5d542ba9",
+"title": "Mise à jour de sécurité pour Windows XP (KB2850869)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/08/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/07/windowsxp-kb2850869-x86-fra_e4bd83eab491936fe7ed715b0f8f782b89a40c08.exe",
+"5L2D6rSRk2/n7XFbD494K4mkDAg="
+]
+]
+},
+{
+"uid": "0fd35735-82e1-4006-87b7-1a3e596d0f8d",
+"title": "Mise à jour de sécurité pour Windows XP (KB2849470)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/08/2013",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2898715)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2013/06/windowsxp-kb2849470-x86-fra_d87b123c0836f5292fe0fdf7d83e1999d2769024.exe",
+"2HsSPAg29Skv4P332D4ZmdJ2kCQ="
+]
+]
+},
+{
+"uid": "d93e45a2-4352-4a14-bad9-8a107bf01c07",
+"title": "Mise à jour de sécurité pour Windows XP (KB2845187)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/07/2013",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2929961)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/06/windowsxp-kb2845187-x86-fra_f8dda0ce20072686058f7cece72904f126983945.exe",
+"+N2gziAHJoYFj3zs5ykE8SaYOUU="
+]
+]
+},
+{
+"uid": "635ba28d-c7b5-4734-ba9e-1f5cd8be7d3f",
+"title": "Mise à jour de sécurité pour Windows XP (KB2845142)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/07/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/06/windowsxp-windowsmedia-kb2845142-x86-fra_33890b4b732e68c3f7c808014e935100c9eaef11.exe",
+"M4kLS3MuaMP3yAgBTpNRAMnq7xE="
+]
+]
+},
+{
+"uid": "306966ed-6f1a-4aab-8fa2-ef1aaf8c8df0",
+"title": "Mise à jour de sécurité pour Windows XP (KB2835364)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/07/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/05/windowsxp-kb2835364-x86-fra_591c15f65b5f26d49ae9fcdf4a7bc3b05b6a035e.exe",
+"WRwV9ltfJtSa6fzfSnvDsFtqA14="
+]
+]
+},
+{
+"uid": "343e12e8-8772-4a72-9982-570122e959db",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.1 SP1 sous Windows XP, Windows Vista et Windows Server 2008 x86 (KB2833941)",
+"prods": "Windows XP, Windows Server 2008, Windows Vista",
+"cls": "Mise à jour de la sécurité",
+"date": "09/07/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2012/10/msipatchregfix-x86_94a84b80b8b45a1ac53a0e5d085513da0f099655.exe",
+"lKhLgLi0WhrFOg5dCFUT2g8JllU="
+],
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/05/ndp1.1sp1-kb2833941-x86_bb00e871d14625ce5324ccdf7ad36ca9016bcaec.exe",
+"uwDocdFGJc5TJMzfetNsqQFryuw="
+]
+]
+},
+{
+"uid": "0d49a9da-6dc0-48d1-b5d6-121b296a2144",
+"title": "Mise à jour de sécurité pour Windows XP (KB2850851)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/07/2013",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2893984)",
+"Mise à jour de sécurité pour Windows XP (KB2883150)",
+"Mise à jour de sécurité pour Windows XP (KB2876315)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2013/06/windowsxp-kb2850851-x86-fra_53a247eed071373e4e1098b8aa09901ce3c5f400.exe",
+"U6JH7tBxNz5OEJi4qgmQHOPF9AA="
+]
+]
+},
+{
+"uid": "1f9507e2-8522-405b-98d4-3f6956c979d7",
+"title": "Mise à jour de sécurité pour Windows XP (KB2834886)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/07/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2013/05/windowsxp-kb2834886-x86-fra_f9f8d24ad9243867536a5540c6f5e7e730045196.exe",
+"+fjSStkkOGdTalVAxvXn5zAEUZY="
+]
+]
+},
+{
+"uid": "3afb991b-a311-44b9-8f89-0fbfe53f3fa5",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2833951)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/07/2013",
+"sup_by": [
+"Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2904878)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2013/05/ndp1.0sp3-kb2833951-x86-ocm-fra_ec5fbaa0311e783d1f3c6ed8fd9def52fcb166e3.exe",
+"7F+6oDEeeD0fPG7Y/Z3vUvyxZuM="
+]
+]
+},
+{
+"uid": "f2826b69-40c5-4029-b47d-d280509f1a34",
+"title": "Mise à jour de sécurité pour Windows XP (KB2813347)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "25/06/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/06/windowsxp-kb2813347-v2-x86-fra_5e854a17963a813fd58ecf45450215c9c087f8ff.exe",
+"XoVKF5Y6gT/Vjs9FRQIVycCH+P8="
+]
+]
+},
+{
+"uid": "e6842a6a-7940-4be7-acff-06c332fa1e8e",
+"title": "Mise à jour de sécurité pour Windows XP (KB2839229)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "18/06/2013",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2859537)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2013/05/windowsxp-kb2839229-x86-fra_a6852a69e5b0af0121474ebb57b155118a0e1a56.exe",
+"poUqaeWwrwEhR067V7FVEYoOGlY="
+]
+]
+},
+{
+"uid": "ed4d0312-2b50-45ab-8da0-204af883b3ac",
+"title": "Mise à jour de sécurité pour Windows XP (KB2829361)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/05/2013",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2883150)",
+"Mise à jour de sécurité pour Windows XP (KB2893984)",
+"Mise à jour de sécurité pour Windows XP (KB2850851)",
+"Mise à jour de sécurité pour Windows XP (KB2876315)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2013/04/windowsxp-kb2829361-x86-fra_18e96d766a2283eb060c7866202ab34a18ad23b5.exe",
+"GOltdmoig+sGDHhmICqzShitI7U="
+]
+]
+},
+{
+"uid": "8cab871b-6c86-4091-a9c7-8ce1392f34f0",
+"title": "Mise à jour de sécurité pour Windows XP (KB2813345)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/04/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2013/03/windowsxp-kb2813345-x86-fra_cf5ecae0ec3898efbb72050f06388f03b17e72ca.exe",
+"z17K4Ow4mO+7cgUPBjiPA7F+cso="
+]
+]
+},
+{
+"uid": "6ab11213-f955-4e48-b166-3d8cb5c50fb3",
+"title": "Mise à jour de sécurité pour Windows XP (KB2813170)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/04/2013",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2859537)",
+"Mise à jour de sécurité pour Windows XP (KB2839229)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2013/03/windowsxp-kb2813170-x86-fra_2570f41093815aeafb362c5fec2f82913f39aefa.exe",
+"JXD0EJOBWur7Nixf7C+CkT85rvo="
+]
+]
+},
+{
+"uid": "a4fb7163-85fa-473a-82f9-37cf48e73240",
+"title": "Mise à jour de sécurité pour Windows XP (KB2808735)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/04/2013",
+"sup_by": [
+"Mise à jour de sécurité pour Windows XP (KB2829361)",
+"Mise à jour de sécurité pour Windows XP (KB2930275)"
+],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2013/03/windowsxp-kb2808735-x86-fra_e84e7d38017c45a38949b0daa7164b1c23f3fe78.exe",
+"6E59OAF8RaOJSbDapxZLHCPz/ng="
+]
+]
+},
+{
+"uid": "f1a66b59-3f3f-4562-b546-23e383f2ac15",
+"title": "Mise à jour de sécurité pour Windows XP (KB2820917)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/04/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2013/03/windowsxp-kb2820917-x86-fra_c4a7c7862a209915b75d5cc35ed8c78663068e67.exe",
+"xKfHhiogmRW3XVzDXtjHhmMGjmc="
+]
+]
+},
+{
+"uid": "7c376429-d221-46a8-a1f8-f805ddd60d8d",
+"title": "Mise à jour de sécurité pour Windows XP (KB2801109)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "09/04/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2013/03/windowsxp-kb2801109-x86-fra_84c92f388310a457bf5dd24d4bf854b512cc3238.exe",
+"hMkvOIMQpFe/XdJNS/hUtRLMMjg="
+]
+]
+},
+{
+"uid": "94379166-f4d7-425f-90e0-53c9dc20d9cb",
+"title": "Mise à jour de sécurité pour Windows XP (KB2807986)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "12/03/2013",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/msdownload/update/software/secu/2013/02/windowsxp-kb2807986-x86-fra_e70ceecec7de6d8396b38dd99b1aa99b693d796d.exe",
+"5wzuzsfebYOWs43Zmxqpm2k9eW0="
+]
+]
+},
+{
+"uid": "2c8a94fa-4412-4ac7-b4b7-69ecc74019cb",
+"title": "Mise à jour de sécurité pour Windows XP (KB2922229)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "08/04/2014",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2014/03/windowsxp-kb2922229-x86-fra_38eec4daec23c08c205e997a6934c1c9a7a1001c.exe",
+"OO7E2uwjwIwgXpl6aTTByaehABw="
+]
+]
+},
+{
+"uid": "fe81ecb6-6b64-450b-a2a6-f3bf4b124556",
+"title": "Mise à jour de sécurité pour Windows XP (KB2929961)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/03/2014",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2014/02/windowsxp-kb2929961-x86-fra_d0428eee5f18a50faf9c07d10883dfb07a381218.exe",
+"0EKO7l8YpQ+vnAfRCIPfsHo4Ehg="
+]
+]
+},
+{
+"uid": "f4971089-6267-4e29-8c7b-2515659dfec7",
+"title": "Mise à jour de sécurité pour Windows XP (KB2930275)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/03/2014",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2014/02/windowsxp-kb2930275-x86-fra_73d058bedbe23204b8cf1f297e2a64ea3dd056f2.exe",
+"c9BYvtviMgS4zx8pfipk6j3QVvI="
+]
+]
+},
+{
+"uid": "1770f108-c4d7-4869-acd2-4b649415c3c3",
+"title": "Mise à jour de sécurité pour Windows XP (KB2933528)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/03/2014",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2014/02/windowsxp-kb2933528-x86-fra_6ec930ca172b91e253965c3a07a4966da62796e4.exe",
+"bskwyhcrkeJTllw6B6SWbaYnluQ="
+]
+]
+},
+{
+"uid": "6d8164aa-8fed-40c2-88dc-42754aec32e7",
+"title": "Mise à jour de sécurité pour Windows XP (KB2909212)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/02/2014",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2014/01/windowsxp-kb2909212-x86-fra_91685ebb78f03d4dba9193ebd153123d73edea01.exe",
+"kWheu3jwPU26kZPr0VMSPXPt6gE="
+]
+]
+},
+{
+"uid": "cc962824-f0ec-4710-bb53-6c04b471b7a7",
+"title": "Mise à jour de sécurité pour Microsoft .NET Framework version 1.0 Service Pack 3 pour Windows XP Tablet PC et Media Center (KB2904878)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/02/2014",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2013/12/ndp1.0sp3-kb2904878-x86-ocm-fra_5b43519f41987cf18d8dbaab968e3e004cdb8112.exe",
+"W0NRn0GYfPGNjbqrlo4+AEzbgRI="
+]
+]
+},
+{
+"uid": "d9e6e3e6-3b75-41b7-a93e-59d0a0d128a9",
+"title": "Mise à jour de sécurité pour Windows XP (KB2916036)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "11/02/2014",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2014/01/windowsxp-kb2916036-x86-fra_de806608e795a688b02d3766245c4b89ead35b46.exe",
+"3oBmCOeVpoiwLTdmJFxLierTW0Y="
+]
+]
+},
+{
+"uid": "6f264806-588d-4bd0-853d-fe92d7e98ae2",
+"title": "Mise à jour de sécurité pour Windows XP (KB2914368)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/01/2014",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2013/12/windowsxp-kb2914368-x86-fra_deb5e04f8438d106363329260bbdbe58766b5e5e.exe",
+"3rXgT4Q40QY2MykmC72+WHZrXl4="
+]
+]
+},
+{
+"uid": "733f4cf3-da72-4e1d-b4e4-ffe0b15ae3e6",
+"title": "Mise à jour de sécurité pour Windows XP SP3 (KB4500331)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "14/05/2019",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/csa/csa/secu/2019/04/windowsxp-kb4500331-x86-custom-fra_39cefedfb0a2a989dcca10c15b8d1f1f770d0768.exe",
+"Oc7+37CiqYncyhDBW40fH3cNB2g="
+]
+]
+},
+{
+"uid": "9e189800-f354-4dc8-8170-7bd0ad7ca09a",
+"title": "Mise à jour de sécurité pour Windows XP SP3 (KB4012598) - Support personnalisé",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "30/05/2017",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/csa/csa/secu/2017/02/windowsxp-kb4012598-x86-custom-fra_eb47689656c58ab374521babb9bdca07304d87f5.exe",
+"60dollbFirN0Uhurub3KBzBNh/U="
+]
+]
+},
+{
+"uid": "3b57a1e7-0ab1-42cf-b9f3-219763e8a914",
+"title": "Mise à jour de sécurité pour Windows XP Service Pack 3 (KB4012583)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/06/2017",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/c/csa/csa/secu/2017/02/windowsxp-kb4012583-x86-custom-fra_417eb413dca6b7a26e93f715850d53df90a9b123.exe",
+"QX60E9ymt6Juk/cVhQ1T35CpsSM="
+]
+]
+},
+{
+"uid": "afe2ff90-6180-4162-8ecf-09199c941c32",
+"title": "Mise à jour de sécurité pour Windows XP Service Pack 3 (KB3197835)",
+"prods": "Windows XP",
+"cls": "Mise à jour de la sécurité",
+"date": "13/06/2017",
+"sup_by": [],
+"msrc": "",
+"files": [
+[
+"https://catalog.s.download.windowsupdate.com/d/csa/csa/secu/2016/10/windowsxp-kb3197835-x86-custom-fra_bbed3b29b3c1d610f8a02e97ddb9d4a847f59177.exe",
+"u+07KbPB1hD4oC6X3bnUqEf1kXc="
+]
+]
+}
+]
