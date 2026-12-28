@@ -34,7 +34,7 @@ os;arch;ordre;kb;url;sha1;description
 - `ordre` fixe l'ordre d'installation, en commençant par les Service Packs.
 - `sha1` contient 40 caractères hexadécimaux. Une ligne invalide est ignorée.
 
-La version 1.0.0 contient 189 entrées : 167 pour XP, 11 pour Windows 7 32 bits et 11 pour Windows 7 64 bits. Le programme en accepte 512 au maximum (`items` dans `main.c`).
+La liste contient 189 entrées : 167 pour XP, 11 pour Windows 7 32 bits et 11 pour Windows 7 64 bits. Le programme en accepte 512 au maximum (`items` dans `main.c`).
 
 ## Téléchargement
 

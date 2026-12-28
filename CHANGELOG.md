@@ -1,6 +1,6 @@
 # Notes de version
 
-## Non publié
+## 1.0.1 (28/12/2026)
 
 - Correction : une mise à jour refusée comme « non applicable » n'est plus notée comme traitée. La version 1.0.0 pouvait annoncer « déjà à jour » alors qu'il en manquait.
 - Le suivi des postes repart de zéro : les mises à jour déjà installées peuvent être relancées une fois.
