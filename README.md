@@ -7,7 +7,8 @@ Outil en un seul fichier qui télécharge les mises à jour de Windows XP (fran�
 1. Copiez `wsusoff.exe` sur une clé USB.
 2. Sur un poste connecté, lancez-le et choisissez **1. Télécharger**, puis le système voulu.
 3. Sur le poste à mettre à jour, lancez-le depuis la clé en administrateur et choisissez **2. Installer**.
-4. Acceptez les redémarrages proposés et laissez la clé branchée : l'installation reprend à l'ouverture de session.
+4. Si un Service Pack échoue, l'outil s'arrête : corrigez la cause, puis relancez-le.
+5. Acceptez les redémarrages proposés et laissez la clé branchée : l'installation reprend à l'ouverture de session.
 
 Télécharger l'ensemble demande environ 4 Go. Les fichiers sont rangés à côté de l'outil, dans `mises-a-jour\`, et le suivi de chaque poste dans `journal\`.
 

@@ -1,6 +1,6 @@
-# Builds the Windows XP (French, x86) manifest from the catalog details fetched in xp_detail.json.
+# Builds the Windows XP (French, x86) manifest from the catalog details in data/xp_detail.json.
 import json,re,base64,datetime,cat
-d=json.load(open('xp_detail.json'))
+d=json.load(open('data/xp_detail.json',encoding='utf-8'))
 NA=re.compile(r'x64|Embedded|XPe|POSReady|WES09|Itanium|Server 2003|Vista|Windows 7|Server 2008',re.I)
 FR=re.compile(r'-fra[_.-]|fr-fr|x86fr|-fr[_.]',re.I)
 OTHER_LANG=re.compile(r'-(enu|deu|esn|ita|jpn|kor|chs|cht|ara|csy|dan|ell|fin|heb|hun|nld|nor|plk|ptb|ptg|rus|sve|trk)[_.]',re.I)

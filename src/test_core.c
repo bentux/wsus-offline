@@ -40,7 +40,7 @@ int main(void) {
     assert(result_kind(0) == R_OK);
     assert(result_kind(3010) == R_REBOOT && result_kind(1641) == R_REBOOT);
     assert(result_kind(0x240006) == R_SKIP);      /* WU_S_ALREADY_INSTALLED (wusa) */
-    assert(result_kind(0x80240017UL) == R_SKIP);  /* WU_E_NOT_APPLICABLE (wusa) */
+    assert(result_kind(0x80240017UL) == R_NA);    /* WU_E_NOT_APPLICABLE (wusa): must be offered again next time */
     assert(result_kind(2359302) == R_SKIP);       /* same as 0x240006 in decimal */
     assert(result_kind(1) == R_FAIL && result_kind(0x80070005UL) == R_FAIL);
 
@@ -48,6 +48,8 @@ int main(void) {
     char l5[] = "XP;x86;1000;KB942831;https://h/windowsxp-kb942831-x86-fra_56.exe;56dd76e18578e511485560f6f5e400fcc0ea4c11;x";
     struct item hf = mk(l5);
     assert(!needs_reboot_now(&hf));
+    assert(is_service_pack(&sp2) && is_service_pack(&sp3) && is_service_pack(&w7sp));
+    assert(!is_service_pack(&cr) && !is_service_pack(&hf));
 
     assert(in_list("a.exe\r\nb.msu\n", "b.msu") && in_list("a.exe\n", "a.exe"));
     assert(!in_list("aa.exe\n", "a.exe") && !in_list("a.exe.bak\n", "a.exe") && !in_list("", "a.exe"));

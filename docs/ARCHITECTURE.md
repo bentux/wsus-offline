@@ -54,26 +54,26 @@ La version 1.0.0 contient 189 entrées : 167 pour XP, 11 pour Windows 7 32 bits 
 |---|---|
 | `0` | Installée |
 | `3010`, `1641` | Installée, redémarrage requis |
-| `0x240006`, `0x80240017` | Déjà présente ou non applicable |
-| Autre | Échec, noté dans le journal ; l'installation continue |
+| `0x240006` | Déjà présente |
+| `0x80240017` | Non applicable pour l'instant : proposée de nouveau au prochain lancement |
+| Autre | Échec, noté dans le journal ; l'installation continue, sauf après un Service Pack |
 
 `needs_reboot_now` liste les mises à jour après lesquelles il faut redémarrer avant de continuer : Service Packs, certaines piles de maintenance, prise en charge de SHA-2, cumul de 2016 et .NET 4.8.
 
 ### Suivi par poste
 
 - `journal\<poste>.log` : messages horodatés.
-- `journal\<poste>.ok` : fichiers traités, non relancés ensuite. Supprimez-le pour tout rejouer.
+- `journal\<poste>.fait` : fichiers installés ou déjà présents, non relancés ensuite. Supprimez-le pour tout rejouer. Les fichiers `.ok` de la version 1.0.0 sont ignorés, car ils pouvaient contenir des mises à jour non installées.
 
 ## Compiler
 
 Il faut `gcc`, `python3` et `i686-w64-mingw32-gcc`, par exemple sous Linux ou WSL.
 
 ```sh
-cp manifest.csv src/
 sh src/build.sh
 ```
 
-Le script lance les tests, puis crée `src/wsusoff.exe`. La copie est nécessaire, car `build.sh` cherche `manifest.csv` dans `src/`.
+Le script lance les tests, puis crée `src/wsusoff.exe`.
 
 ## Mettre à jour la liste
 
@@ -81,11 +81,11 @@ Depuis la racine du projet, avec un accès à Internet :
 
 ```sh
 python3 build7.py > win7.csv
-(cd data && PYTHONPATH=.. python3 ../buildxp.py) > xp.csv
+python3 buildxp.py > xp.csv
 cat win7.csv xp.csv > manifest.csv
 ```
 
-`buildxp.py` lit `xp_detail.json` dans le dossier courant, d'où le passage par `data`. Le script qui a produit ce fichier n'est pas dans le dépôt.
+Le script qui a produit `data/xp_detail.json` n'est pas dans le dépôt.
 
 Relisez les différences avant de compiler : les empreintes du manifeste décident de ce que l'outil acceptera d'exécuter.
 

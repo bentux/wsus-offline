@@ -74,7 +74,8 @@ static void setup_paths(void) {
     _snwprintf(logdir, MAX_PATH, L"%ls\\journal", base);
     if (!GetComputerNameW(comp, &n)) wcscpy(comp, L"poste");
     _snwprintf(logpath, MAX_PATH, L"%ls\\%ls.log", logdir, comp);
-    _snwprintf(donepath, MAX_PATH, L"%ls\\%ls.ok", logdir, comp);
+    /* not ".ok": version 1.0.0 also listed updates there that were not installed */
+    _snwprintf(donepath, MAX_PATH, L"%ls\\%ls.fait", logdir, comp);
     CreateDirectoryW(filesdir, NULL);
     CreateDirectoryW(logdir, NULL);
 }
@@ -169,6 +170,7 @@ static void download(const char *only) {
         else { fail++; say(1, "  ÉCHEC : %s (réseau ou empreinte incorrecte)\n", name); }
     }
     InternetCloseHandle(net);
+    if (!ok && !fail) { say(0, "Système inconnu : %s. Utilisez XP, 7, 7-x86 ou 7-x64.\n", only); return; }
     say(1, "\nTéléchargement terminé : %d fichier(s) prêt(s), %d échec(s).\n", ok, fail);
 }
 
@@ -279,7 +281,7 @@ static void install(void) {
     if (bad) { say(1, "\n%d fichier(s) manquant(s) ou invalide(s) : relancez le téléchargement.\n", bad); free(done); return; }
     if (!todo) { say(1, "Ce poste est déjà à jour.\n"); free(done); return; }
 
-    int reboot = 0, n = 0, fails = 0;
+    int reboot = 0, n = 0, fails = 0, na = 0;
     for (int i = 0; i < nitems; i++) {
         struct item *it = &items[i];
         const char *name = file_name(it->url);
@@ -291,16 +293,19 @@ static void install(void) {
         if (lock == INVALID_HANDLE_VALUE) { say(1, "fichier modifié depuis la vérification, arrêt.\n"); break; }
         unsigned long code = install_one(it, p);
         CloseHandle(lock);
-        switch (result_kind(code)) {
+        int kind = result_kind(code);
+        switch (kind) {
         case R_OK: say(1, "installée\n"); mark_done(name); break;
-        case R_SKIP: say(1, "déjà présente ou non applicable\n"); mark_done(name); break;
+        case R_SKIP: say(1, "déjà présente\n"); mark_done(name); break;
+        case R_NA: na++; say(1, "non applicable pour l'instant\n"); break;
         case R_REBOOT: say(1, "installée, redémarrage requis\n"); mark_done(name); reboot = 1; break;
         default: fails++; say(1, "échec ou non applicable (code 0x%08lX)\n", code); break;
         }
+        if (kind == R_FAIL && is_service_pack(it)) { say(1, "Le Service Pack est indispensable aux mises à jour suivantes, arrêt.\n"); break; }
         if (reboot && needs_reboot_now(it)) { free(done); ask_reboot(); }
     }
     free(done);
-    say(1, "\nInstallation terminée : %d échec(s) (détail dans le dossier journal).\n", fails);
+    say(1, "\nInstallation terminée : %d échec(s), %d non applicable(s) (détail dans le dossier journal).\n", fails, na);
     if (reboot) ask_reboot();
 }
 
@@ -310,7 +315,7 @@ int wmain(int argc, wchar_t **argv) {
     load_manifest();
     if (argc > 1) {
         mode = !_wcsicmp(argv[1], L"installer") ? 'i' : !_wcsicmp(argv[1], L"telecharger") ? 't' : 0;
-        if (argc > 2) WideCharToMultiByte(CP_ACP, 0, argv[2], -1, only, sizeof only, NULL, NULL);
+        if (argc > 2) WideCharToMultiByte(CP_ACP, 0, argv[2], -1, only, sizeof only - 1, NULL, NULL);
     }
     if (!mode) {
         say(0, "Mises à jour hors ligne Windows XP / Windows 7 (%d fichiers au catalogue)\n\n"

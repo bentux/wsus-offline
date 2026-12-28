@@ -1,5 +1,13 @@
 # Notes de version
 
+## Non publié
+
+- Correction : une mise à jour refusée comme « non applicable » n'est plus notée comme traitée. La version 1.0.0 pouvait annoncer « déjà à jour » alors qu'il en manquait.
+- Le suivi des postes repart de zéro : les mises à jour déjà installées peuvent être relancées une fois.
+- L'installation s'arrête si un Service Pack échoue.
+- Un nom de système inconnu en ligne de commande affiche les valeurs possibles.
+- La compilation et `buildxp.py` fonctionnent depuis le dépôt, sans copie manuelle.
+
 ## 1.0.0 (19/12/2026)
 
 Première version de WsusOffline, pour mettre à jour des postes Windows XP et Windows 7 sans Internet.

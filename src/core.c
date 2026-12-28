@@ -55,9 +55,14 @@ int result_kind(unsigned long code) {
     switch (code) {
     case 0: return R_OK;
     case 3010: case 1641: return R_REBOOT;
-    case 0x240006UL: case 0x80240017UL: return R_SKIP;  /* already installed / not applicable */
+    case 0x240006UL: return R_SKIP;    /* already installed */
+    case 0x80240017UL: return R_NA;    /* not applicable now, but may be once a missing prerequisite is installed */
     default: return R_FAIL;
     }
+}
+
+int is_service_pack(const struct item *it) {
+    return !strcmp(it->kb, "KB835935") || !strcmp(it->kb, "KB936929") || !strcmp(it->kb, "KB976932");
 }
 
 int needs_reboot_now(const struct item *it) {
