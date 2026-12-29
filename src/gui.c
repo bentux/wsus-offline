@@ -1,5 +1,6 @@
 /* The window: same choices as the command line, plus the display language and the list of updates to download.
-   Plain Win32 controls only, so it runs on Windows XP RTM. The work runs in one worker thread (main.c). */
+   Standard Win32 controls with their own drawing, so it looks the same from Windows XP RTM to Windows 7.
+   The work runs in one worker thread (main.c). */
 #define WINVER 0x0501
 #define _WIN32_WINNT 0x0501
 #define _WIN32_IE 0x0600
@@ -10,19 +11,38 @@
 #include <string.h>
 #include "app.h"
 
-#define NAVY   RGB(0x1E, 0x3A, 0x5F)
+#define NAVY   RGB(0x1E, 0x3A, 0x5F)   /* sidebar */
+#define NAVY2  RGB(0x2E, 0x4D, 0x76)   /* sidebar: current page, hover */
+#define SKY    RGB(0xC7, 0xD5, 0xE8)   /* text on the sidebar */
+#define BLUE   RGB(0x25, 0x63, 0xEB)
+#define BLUE2  RGB(0x1D, 0x4E, 0xD8)
+#define PALE   RGB(0xE8, 0xEF, 0xFD)
 #define PAPER  RGB(0xF8, 0xFA, 0xFC)
+#define WHITE  RGB(0xFF, 0xFF, 0xFF)
 #define INK    RGB(0x0F, 0x17, 0x2A)
-#define PALE   RGB(0xE4, 0xE7, 0xEB)
+#define MUTED  RGB(0x47, 0x55, 0x69)
+#define GRAY   RGB(0x64, 0x74, 0x8B)
+#define LINE   RGB(0xCB, 0xD5, 0xE1)
+#define TRACK  RGB(0xE2, 0xE8, 0xF0)
+#define GREEN  RGB(0x04, 0x78, 0x57)
+#define RED    RGB(0xB9, 0x1C, 0x1C)
 
-enum { ID_LANGLBL = 100, ID_LANG, ID_DL, ID_INST, ID_SYSLBL, ID_SYS, ID_ALL, ID_NONE, ID_COUNT, ID_LIST,
-       ID_HELP, ID_LOG, ID_STATUS, ID_BAR, ID_GO, ID_STOP };
+/* in tab order; ID_SET0 is followed by one button per system */
+enum { ID_DL = 100, ID_INST, ID_FR, ID_EN, ID_TITLE, ID_SUB, ID_SET0, ID_SETN = ID_SET0 + 4, ID_ALL, ID_NONE, ID_COUNT, ID_LIST,
+       ID_LOG, ID_STATUS, ID_PCT, ID_BAR, ID_STOP, ID_GO, ID_END };
 enum { WM_SAY = WM_APP, WM_ASK, WM_ITEM, WM_PROGRESS, WM_ELEVATE, WM_DONE };
 
 HWND gui;
-static HFONT font, bigfont;
-static HBRUSH navy, paper;
-static int dpi = 96, barpos, busy, closing, filling, installing;   /* installing = the Install view is shown */
+static HFONT font, boldfont, bigfont;
+static HBRUSH paper, white;
+static HICON logo;
+static WNDPROC button_base, list_base;
+static HWND hot;                                    /* button under the mouse */
+static RECT card;                                   /* white area around the list or the log */
+static int dpi = 96, busy, closing, filling;
+static int agreed;                                  /* first installation only: resumed without the missing updates */
+static int installing, set;                         /* the Install page is shown; system shown on the Download page */
+static int barpos, barnow, barmax;                  /* finished steps, same plus the current one, total */
 static char ticked[MAXITEMS], status[MAXITEMS], percent[MAXITEMS];
 /* same choices, in the same order, as the menu of version 1.1.0; NULL = everything */
 static const char *const SETS[] = {"XP-x86", "XP-EN-x86", "7-x86", "7-x64", NULL};
@@ -49,32 +69,195 @@ int gui_elevate(void) { return gui && SendMessageW(gui, WM_ELEVATE, 0, 0); }
 
 static DWORD WINAPI worker(void *unused) {
     (void)unused;
-    if (installing) install(); else download();
+    int first = agreed;
+    agreed = 0;
+    if (installing) install(first); else download();
     PostMessageW(gui, WM_DONE, 0, 0);
     return 0;
 }
 
+/* ---------- drawing ---------- */
+static void fill(HDC dc, const RECT *r, COLORREF c) {
+    SetBkColor(dc, c);
+    ExtTextOutW(dc, 0, 0, ETO_OPAQUE, r, NULL, 0, NULL);
+}
+/* GDI has no smooth edges: shapes are drawn 4 times larger in memory, then reduced */
+#define BIG 4
+static HDC big_begin(HDC dc, const RECT *r, COLORREF back) {
+    RECT all = {0, 0, (r->right - r->left) * BIG, (r->bottom - r->top) * BIG};
+    HDC m = CreateCompatibleDC(dc);
+    SaveDC(m);
+    SelectObject(m, CreateCompatibleBitmap(dc, all.right, all.bottom));
+    fill(m, &all, back);
+    return m;
+}
+static void big_end(HDC dc, const RECT *r, HDC m) {
+    int w = r->right - r->left, h = r->bottom - r->top;
+    HGDIOBJ b = GetCurrentObject(m, OBJ_BITMAP);
+    SetStretchBltMode(dc, HALFTONE);
+    SetBrushOrgEx(dc, 0, 0, NULL);
+    StretchBlt(dc, r->left, r->top, w, h, m, 0, 0, w * BIG, h * BIG, SRCCOPY);
+    RestoreDC(m, -1);
+    DeleteObject(b);
+    DeleteDC(m);
+}
+/* px10 = width in tenths of a pixel at 96 dpi */
+static HPEN pen(int px10, COLORREF c) {
+    LOGBRUSH b = {BS_SOLID, c, 0};
+    return ExtCreatePen(PS_GEOMETRIC | PS_SOLID | PS_ENDCAP_ROUND | PS_JOIN_ROUND, S(px10 * BIG) / 10, &b, 0, NULL);
+}
+/* rounded box as large as r, minus inset; body = NULL for the outline alone */
+static void box(HDC m, const RECT *r, int inset, int radius, const COLORREF *body, COLORREF edge, int px10) {
+    HPEN p = pen(px10, edge);
+    HBRUSH b = body ? CreateSolidBrush(*body) : NULL;
+    int d = S(inset * BIG) + S(px10 * BIG) / 20, round = S(radius * 2 * BIG);
+    SaveDC(m);
+    SelectObject(m, p);
+    SelectObject(m, b ? (HGDIOBJ)b : GetStockObject(NULL_BRUSH));
+    RoundRect(m, d, d, (r->right - r->left) * BIG - d, (r->bottom - r->top) * BIG - d, round, round);
+    RestoreDC(m, -1);
+    DeleteObject(p);
+    if (b) DeleteObject(b);
+}
+/* line through n points given on a 24 x 24 grid, drawn 20 pixels wide from x, y */
+static void stroke(HDC m, int x, int y, const POINT *pt, int n, COLORREF c, int px10) {
+    POINT p[8];
+    HPEN k = pen(px10, c);
+    SaveDC(m);
+    SelectObject(m, k);
+    for (int i = 0; i < n; i++) { p[i].x = x + S(pt[i].x * BIG * 20) / 24; p[i].y = y + S(pt[i].y * BIG * 20) / 24; }
+    Polyline(m, p, n);
+    RestoreDC(m, -1);
+    DeleteObject(k);
+}
+static int selected(int id) {
+    return id == (installing ? ID_INST : ID_DL) || id == (french ? ID_FR : ID_EN) || id == ID_SET0 + set;
+}
+static void draw_button(const DRAWITEMSTRUCT *d) {
+    int id = d->CtlID, sel = selected(id), off = d->itemState & ODS_DISABLED;
+    int over = !off && (hot == d->hwndItem || (d->itemState & ODS_SELECTED));
+    int side = id <= ID_EN, nav = id <= ID_INST;
+    COLORREF body, edge, ink;
+    if (side) { body = edge = sel || over ? NAVY2 : NAVY; ink = sel ? WHITE : off ? RGB(0x8F, 0xA5, 0xC2) : SKY; }
+    else if (id == ID_ALL || id == ID_NONE) { body = edge = over ? PALE : PAPER; ink = off ? GRAY : BLUE2; }
+    else if (id == ID_GO) { body = edge = over ? BLUE2 : BLUE; ink = WHITE; }
+    else if (off) { body = sel ? TRACK : PAPER; edge = LINE; ink = GRAY; }
+    else { body = sel ? PALE : over ? TRACK : WHITE; edge = sel ? BLUE : LINE; ink = sel ? BLUE2 : INK; }
+
+    RECT r = d->rcItem, t = r;
+    HDC m = big_begin(d->hDC, &r, side ? NAVY : PAPER);
+    box(m, &r, 0, 6, &body, edge, sel && !side ? 15 : 10);
+    if (nav) {
+        static const POINT arrow[] = {{12, 3}, {12, 15}}, head[] = {{7, 10}, {12, 15}, {17, 10}}, tray[] = {{4, 16}, {4, 20}, {20, 20}, {20, 16}};
+        static const POINT screen[] = {{3, 4}, {21, 4}, {21, 16}, {3, 16}, {3, 4}}, foot[] = {{8, 20}, {16, 20}}, tick[] = {{8, 10}, {11, 13}, {16, 7}};
+        int x = S(14 * BIG), y = ((r.bottom - r.top) * BIG - S(20 * BIG)) / 2;
+        if (id == ID_DL) { stroke(m, x, y, arrow, 2, ink, 18); stroke(m, x, y, head, 3, ink, 18); stroke(m, x, y, tray, 4, ink, 18); }
+        else { stroke(m, x, y, screen, 5, ink, 18); stroke(m, x, y, foot, 2, ink, 18); stroke(m, x, y, tick, 3, ink, 18); }
+        t.left += S(44);
+    }
+    if ((d->itemState & ODS_FOCUS) && !(d->itemState & ODS_NOFOCUSRECT)) box(m, &r, 2, 4, NULL, side || id == ID_GO ? WHITE : BLUE, 20);
+    big_end(d->hDC, &r, m);
+    wchar_t s[128];
+    GetWindowTextW(d->hwndItem, s, 128);
+    SelectObject(d->hDC, id == ID_GO || (sel && nav) ? boldfont : font);
+    SetBkMode(d->hDC, TRANSPARENT);
+    SetTextColor(d->hDC, ink);
+    DrawTextW(d->hDC, s, -1, &t, (nav ? DT_LEFT : DT_CENTER) | DT_VCENTER | DT_SINGLELINE | DT_END_ELLIPSIS | (d->itemState & ODS_NOACCEL ? DT_HIDEPREFIX : 0));
+}
+static void draw_bar(const DRAWITEMSTRUCT *d) {
+    static const COLORREF track = TRACK, blue = BLUE;
+    RECT r = d->rcItem, f = r;
+    HDC m = big_begin(d->hDC, &r, PAPER);
+    box(m, &r, 0, 3, &track, TRACK, 10);
+    if (barmax && barnow) {
+        f.right = f.left + max(S(6), MulDiv(r.right - r.left, barnow, barmax));
+        box(m, &f, 0, 3, &blue, BLUE, 10);
+    }
+    big_end(d->hDC, &r, m);
+}
+/* hover and hand cursor of the buttons */
+static LRESULT CALLBACK button_proc(HWND h, UINT m, WPARAM w, LPARAM l) {
+    if (m == WM_MOUSEMOVE && hot != h) {
+        TRACKMOUSEEVENT t = {sizeof t, TME_LEAVE, h, 0};
+        TrackMouseEvent(&t);
+        hot = h;
+        InvalidateRect(h, NULL, FALSE);
+    }
+    if (m == WM_MOUSELEAVE) { if (hot == h) hot = NULL; InvalidateRect(h, NULL, FALSE); }
+    if (m == WM_ERASEBKGND) return 1;
+    if (m == WM_SETCURSOR) { SetCursor(LoadCursorW(NULL, (LPCWSTR)IDC_HAND)); return 1; }
+    return CallWindowProcW(button_base, h, m, w, l);
+}
+/* flat header of the list; the header sends its notifications to the list */
+static LRESULT CALLBACK list_proc(HWND h, UINT m, WPARAM w, LPARAM l) {
+    NMCUSTOMDRAW *c = (NMCUSTOMDRAW *)l;
+    if (m == WM_NOTIFY && c->hdr.code == NM_CUSTOMDRAW && c->hdr.hwndFrom == ListView_GetHeader(h)) {
+        RECT r = c->rc;
+        if (c->dwDrawStage == CDDS_PREPAINT) { GetClientRect(c->hdr.hwndFrom, &r); fill(c->hdc, &r, WHITE); return CDRF_NOTIFYITEMDRAW; }
+        if (c->dwDrawStage == CDDS_ITEMPREPAINT) {
+            wchar_t s[64];
+            HDITEMW i = {HDI_TEXT};
+            i.pszText = s; i.cchTextMax = 64;
+            SendMessageW(c->hdr.hwndFrom, HDM_GETITEMW, c->dwItemSpec, (LPARAM)&i);
+            fill(c->hdc, &r, WHITE);
+            r.left += 6;
+            SetBkMode(c->hdc, TRANSPARENT);
+            SetTextColor(c->hdc, MUTED);
+            DrawTextW(c->hdc, s, -1, &r, DT_LEFT | DT_VCENTER | DT_SINGLELINE | DT_END_ELLIPSIS);
+            return CDRF_SKIPDEFAULT;
+        }
+    }
+    return CallWindowProcW(list_base, h, m, w, l);
+}
+/* check boxes: first image = empty, second = ticked. Their height is also the height of the rows. */
+static void list_images(HWND list) {
+    static const POINT tick[] = {{5, 11}, {9, 15}, {16, 6}};
+    static const COLORREF body[] = {WHITE, BLUE};
+    int w = S(28), h = S(30), b = S(18);
+    HDC dc = GetDC(list), one = CreateCompatibleDC(dc);
+    HBITMAP bmp = CreateCompatibleBitmap(dc, 2 * w, h);
+    HIMAGELIST boxes = ImageList_Create(w, h, ILC_COLOR24, 2, 0), rows = ImageList_Create(1, h, ILC_COLOR24, 1, 0);
+    HGDIOBJ old = SelectObject(one, bmp);
+    RECT all = {0, 0, 2 * w, h};
+    fill(one, &all, WHITE);
+    for (int i = 0; i < 2; i++) {
+        RECT r = {i * w + S(5), (h - b) / 2, i * w + S(5) + b, (h - b) / 2 + b};
+        HDC m = big_begin(one, &r, WHITE);
+        box(m, &r, 0, 3, &body[i], i ? BLUE : GRAY, 13);
+        if (i) stroke(m, 0, 0, tick, 3, WHITE, 20);
+        big_end(one, &r, m);
+    }
+    SelectObject(one, old);
+    ImageList_Add(boxes, bmp, NULL);
+    ImageList_Destroy(ListView_SetImageList(list, boxes, LVSIL_STATE));
+    ListView_SetImageList(list, rows, LVSIL_SMALL);
+    DeleteObject(bmp);
+    DeleteDC(one);
+    ReleaseDC(list, dc);
+}
+
 /* ---------- list ---------- */
 static void show_count(void) {
-    int n = 0, all = ListView_GetItemCount(ctl(ID_LIST)), set = (int)SendMessageW(ctl(ID_SYS), CB_GETCURSEL, 0, 0);
+    int n = 0;
     char s[128];
     for (int i = 0; i < nitems; i++) n += ticked[i] && in_set(&items[i], SETS[set]);
-    wsprintfA(s, L("%d mise(s) à jour cochée(s) sur %d", "%d of %d updates selected"), n, all);
+    wsprintfA(s, L("%d mise(s) à jour cochée(s) sur %d", "%d of %d updates selected"), n, ListView_GetItemCount(ctl(ID_LIST)));
     text(ID_COUNT, s);
 }
 static void fit_columns(void) {
     HWND list = ctl(ID_LIST);
     RECT r;
     GetClientRect(list, &r);
-    int rest = r.right - S(100) - S(150) - S(140);
-    ListView_SetColumnWidth(list, 0, S(100));
-    ListView_SetColumnWidth(list, 1, rest > S(160) ? rest : S(160));
-    ListView_SetColumnWidth(list, 2, S(150));
-    ListView_SetColumnWidth(list, 3, S(140));
+    int sys = SETS[set] ? 0 : S(150);               /* only useful when all systems are listed */
+    int rest = r.right - S(130) - sys - S(150);
+    ListView_SetColumnWidth(list, 0, S(130));
+    ListView_SetColumnWidth(list, 1, max(rest, S(160)));
+    ListView_SetColumnWidth(list, 2, sys);
+    ListView_SetColumnWidth(list, 3, S(150));
 }
 static void fill_list(void) {
     HWND list = ctl(ID_LIST);
-    int set = (int)SendMessageW(ctl(ID_SYS), CB_GETCURSEL, 0, 0), row = 0;
+    int row = 0;
     filling = 1;
     SendMessageW(list, WM_SETREDRAW, FALSE, 0);
     ListView_DeleteAllItems(list);
@@ -98,11 +281,9 @@ static void fill_list(void) {
     show_count();
 }
 static void tick_all(int on) {
-    HWND list = ctl(ID_LIST);
     filling = 1;
-    ListView_SetCheckState(list, -1, on);
+    ListView_SetCheckState(ctl(ID_LIST), -1, on);
     filling = 0;
-    int set = (int)SendMessageW(ctl(ID_SYS), CB_GETCURSEL, 0, 0);
     for (int i = 0; i < nitems; i++) if (in_set(&items[i], SETS[set])) ticked[i] = on;
     show_count();
 }
@@ -129,13 +310,26 @@ static void cell(LVITEMW *v) {
     }
     lstrcpynW(v->pszText, wide(t), v->cchTextMax);
 }
+static LRESULT draw_cell(NMLVCUSTOMDRAW *c) {
+    static const COLORREF ink[] = {INK, MUTED, BLUE2, GREEN, RED};   /* by status */
+    if (c->nmcd.dwDrawStage == CDDS_PREPAINT) return CDRF_NOTIFYITEMDRAW;
+    if (c->nmcd.dwDrawStage == CDDS_ITEMPREPAINT) return CDRF_NOTIFYSUBITEMDRAW;
+    if (c->nmcd.dwDrawStage == (CDDS_ITEMPREPAINT | CDDS_SUBITEM)) {
+        c->nmcd.uItemState &= ~CDIS_SELECTED;       /* the tick shows the choice; the current row only has a focus frame */
+        c->clrText = c->iSubItem == 3 ? ink[(int)status[c->nmcd.lItemlParam]] : c->iSubItem == 2 ? MUTED : INK;
+        c->clrTextBk = WHITE;
+    }
+    return CDRF_DODEFAULT;
+}
 static LRESULT notify(NMHDR *h) {
     if (h->idFrom != ID_LIST) return 0;
+    if (h->code == NM_CUSTOMDRAW) return draw_cell((NMLVCUSTOMDRAW *)h);
+    if (h->code == LVN_GETDISPINFOW) { LVITEMW *v = &((NMLVDISPINFOW *)h)->item; if (v->mask & LVIF_TEXT) cell(v); return 0; }
+    if (h->code != LVN_ITEMCHANGING && h->code != LVN_ITEMCHANGED) return 0;
     NMLISTVIEW *c = (NMLISTVIEW *)h;
     int tick = (c->uChanged & LVIF_STATE) && ((c->uNewState ^ c->uOldState) & LVIS_STATEIMAGEMASK);
-    if (h->code == LVN_GETDISPINFOW) { LVITEMW *v = &((NMLVDISPINFOW *)h)->item; if (v->mask & LVIF_TEXT) cell(v); }
-    else if (h->code == LVN_ITEMCHANGING) return busy && tick;   /* the choice is frozen while downloading */
-    else if (h->code == LVN_ITEMCHANGED && tick && !filling) {
+    if (h->code == LVN_ITEMCHANGING) return busy && tick;   /* the choice is frozen while downloading */
+    if (tick && !filling) {
         ticked[c->lParam] = ListView_GetCheckState(h->hwndFrom, c->iItem) != 0;
         show_count();
     }
@@ -144,24 +338,14 @@ static LRESULT notify(NMHDR *h) {
 
 /* ---------- state of the window ---------- */
 static void set_texts(void) {
-    static const char *const fr[] = {"Windows XP français", "Windows XP anglais", "Windows 7 32 bits", "Windows 7 64 bits", "Tout"};
-    static const char *const en[] = {"Windows XP French", "Windows XP English", "Windows 7 32-bit", "Windows 7 64-bit", "All"};
-    HWND sys = ctl(ID_SYS);
-    int set = (int)SendMessageW(sys, CB_GETCURSEL, 0, 0);
-    SendMessageW(sys, CB_RESETCONTENT, 0, 0);
-    for (int i = 0; i < NSETS; i++) SendMessageW(sys, CB_ADDSTRING, 0, (LPARAM)wide(L(fr, en)[i]));
-    SendMessageW(sys, CB_SETCURSEL, set < 0 ? 0 : set, 0);
-    text(ID_LANGLBL, L("Lan&gue :", "&Language:"));
+    static const char *const fr[] = {"XP français", "XP anglais", "Win 7 32 bits", "Win 7 64 bits", "Tout"};
+    static const char *const en[] = {"XP French", "XP English", "Win 7 32-bit", "Win 7 64-bit", "All"};
+    for (int i = 0; i < NSETS; i++) text(ID_SET0 + i, L(fr, en)[i]);
     text(ID_DL, L("&Télécharger", "&Download"));
-    text(ID_INST, L("&Installer sur ce poste", "&Install on this computer"));
-    text(ID_SYSLBL, L("&Système :", "&System:"));
+    text(ID_INST, L("&Installer", "&Install"));
     text(ID_ALL, L("Tout &cocher", "Select &all"));
     text(ID_NONE, L("Tout &décocher", "Select &none"));
     text(ID_STOP, L("&Arrêter", "Sto&p"));
-    text(ID_HELP, L("À lancer sur le poste à mettre à jour, depuis la clé USB. Sauvegardez d'abord ce poste.\n"
-                    "Aucune connexion Internet n'est utilisée. L'installation reprend seule après chaque redémarrage.",
-                    "Run this on the computer to update, from the USB drive. Back up the computer first.\n"
-                    "No Internet connection is used. The installation resumes by itself after each restart."));
     const char *col[] = {L("Numéro", "Number"), "Description", L("Système", "System"), L("État", "Status")};
     for (int i = 0; i < 4; i++) {
         LVCOLUMNW c = {LVCF_TEXT};
@@ -169,35 +353,50 @@ static void set_texts(void) {
         SendMessageW(ctl(ID_LIST), LVM_SETCOLUMNW, i, (LPARAM)&c);
     }
 }
+static void show_bar(int now) {
+    char s[16] = "";
+    barnow = now;
+    if (now) wsprintfA(s, "%d %%", MulDiv(100, now, barmax));
+    text(ID_PCT, s);
+    InvalidateRect(ctl(ID_BAR), NULL, FALSE);
+}
 static void refresh(void) {
-    static const int dl[] = {ID_SYSLBL, ID_SYS, ID_ALL, ID_NONE, ID_COUNT, ID_LIST}, in[] = {ID_HELP, ID_LOG};
-    for (int i = 0; i < 6; i++) ShowWindow(ctl(dl[i]), installing ? SW_HIDE : SW_SHOW);
-    for (int i = 0; i < 2; i++) ShowWindow(ctl(in[i]), installing ? SW_SHOW : SW_HIDE);
-    CheckRadioButton(gui, ID_DL, ID_INST, installing ? ID_INST : ID_DL);
+    text(ID_TITLE, installing ? L("Installer sur ce poste", "Install on this computer") : L("Télécharger les mises à jour", "Download the updates"));
+    text(ID_SUB, installing ? L("À lancer depuis la clé USB, sans connexion Internet. Sauvegardez d'abord ce poste.\nL'installation reprend seule après chaque redémarrage.",
+                                "Run this from the USB drive; no Internet connection is needed. Back up the computer first.\nThe installation resumes by itself after each restart.")
+                            : L("Choisissez le système à mettre à jour, puis les mises à jour à emporter.", "Choose the system to update, then the updates to take with you."));
     text(ID_GO, installing ? L("La&ncer l'installation", "Sta&rt installation") : L("Lancer le télécharge&ment", "Sta&rt download"));
-    static const int locked[] = {ID_DL, ID_INST, ID_SYS, ID_ALL, ID_NONE, ID_GO};
-    for (int i = 0; i < 6; i++) EnableWindow(ctl(locked[i]), !busy);
+    for (int id = ID_DL; id < ID_END; id++) {
+        if (id >= ID_SET0 && id <= ID_LIST) ShowWindow(ctl(id), installing ? SW_HIDE : SW_SHOW);
+        /* the choices are frozen while working, except the language */
+        if (id <= ID_INST || (id >= ID_SET0 && id <= ID_NONE)) EnableWindow(ctl(id), !busy);
+    }
+    ShowWindow(ctl(ID_LOG), installing ? SW_SHOW : SW_HIDE);
     EnableWindow(ctl(ID_STOP), busy);
+    ShowWindow(ctl(ID_STOP), busy ? SW_SHOW : SW_HIDE);
+    ShowWindow(ctl(ID_GO), busy ? SW_HIDE : SW_SHOW);
+    RedrawWindow(gui, NULL, NULL, RDW_INVALIDATE | RDW_ERASE | RDW_ALLCHILDREN);
 }
 static void ready_text(void) {
     text(ID_STATUS, installing ? L("Prêt à installer.", "Ready to install.") : L("Prêt à télécharger.", "Ready to download."));
-    SendMessageW(ctl(ID_BAR), PBM_SETPOS, 0, 0);
+    text(ID_LOG, L("Le détail de l'installation s'affichera ici.", "The details of the installation will appear here."));
+    show_bar(0);
 }
 static void start(void) {
-    int any = 0, set = (int)SendMessageW(ctl(ID_SYS), CB_GETCURSEL, 0, 0);
+    int any = 0;
     if (busy) return;
     if (!installing) {
         for (int i = 0; i < nitems; i++) any |= chosen[i] = ticked[i] && in_set(&items[i], SETS[set]);
         if (!any) { text(ID_STATUS, L("Cochez au moins une mise à jour à télécharger.", "Select at least one update to download.")); SetFocus(ctl(ID_LIST)); return; }
     }
-    SetWindowTextW(ctl(ID_LOG), L"");
-    SendMessageW(ctl(ID_BAR), PBM_SETPOS, 0, 0);
+    text(ID_LOG, "");
+    show_bar(0);
     stop = 0;
     busy = 1;
     HANDLE t = CreateThread(NULL, 0, worker, NULL, 0, NULL);
     if (t) CloseHandle(t); else { busy = 0; text(ID_STATUS, L("Mémoire insuffisante.", "Out of memory.")); }
     refresh();
-    if (busy) SetFocus(ctl(ID_STOP));
+    SetFocus(ctl(busy ? ID_STOP : ID_GO));
 }
 static void ask_stop(void) {
     stop = 1;
@@ -230,7 +429,7 @@ static void on_item(int i, int st, int pc) {
     if (st != status[i]) ListView_EnsureVisible(list, row, FALSE);
     status[i] = (char)st; percent[i] = (char)pc;
     ListView_RedrawItems(list, row, row);
-    if (st == ST_BUSY) SendMessageW(ctl(ID_BAR), PBM_SETPOS, barpos + pc, 0);
+    if (st == ST_BUSY) show_bar(barpos + pc);
 }
 static int elevate(void) {
     wchar_t self[MAX_PATH];
@@ -241,110 +440,136 @@ static int elevate(void) {
 }
 
 /* ---------- layout ---------- */
+#define SIDE 200                                       /* width of the sidebar */
 static void place(int id, int x, int y, int w, int h) { MoveWindow(ctl(id), x, y, w, h, TRUE); }
-static void layout(int w, int h) {
-    int m = S(16), iw = w - 2 * m, bottom = h - S(124);
-    place(ID_LANG, w - m - S(120), S(20), S(120), S(200));
-    place(ID_LANGLBL, w - m - S(120) - S(88), S(23), S(80), S(20));
-    place(ID_DL, m, S(80), S(180), S(34));
-    place(ID_INST, m + S(188), S(80), S(200), S(34));
-    place(ID_SYSLBL, m, S(133), S(66), S(20));
-    place(ID_SYS, m + S(70), S(130), S(180), S(240));
-    place(ID_ALL, m + S(262), S(128), S(106), S(28));
-    place(ID_NONE, m + S(376), S(128), S(106), S(28));
-    place(ID_COUNT, m + S(494), S(133), iw - S(494), S(20));
-    place(ID_LIST, m, S(168), iw, bottom - S(168));
-    place(ID_HELP, m, S(128), iw, S(40));
-    place(ID_LOG, m, S(176), iw, bottom - S(176));
-    place(ID_STATUS, m, h - S(112), iw, S(20));
-    place(ID_BAR, m, h - S(86), iw, S(14));
-    place(ID_GO, w - m - S(200), h - S(54), S(200), S(36));
-    place(ID_STOP, w - m - S(200) - S(118), h - S(54), S(110), S(36));
+static void layout(void) {
+    RECT r;
+    GetClientRect(gui, &r);
+    int h = r.bottom, x = S(SIDE + 24), w = r.right - x - S(24), pill = min(S(120), (w - 4 * S(8)) / NSETS);
+    int go = S(216), left = w - go - S(24);
+    place(ID_DL, S(12), S(88), S(SIDE - 24), S(42));
+    place(ID_INST, S(12), S(136), S(SIDE - 24), S(42));
+    place(ID_FR, S(12), h - S(48), S(84), S(32));
+    place(ID_EN, S(104), h - S(48), S(84), S(32));
+    place(ID_TITLE, x, S(18), w, S(32));
+    place(ID_SUB, x, S(54), w, S(40));
+    for (int i = 0; i < NSETS; i++) place(ID_SET0 + i, x + i * (pill + S(8)), S(88), pill, S(36));
+    place(ID_COUNT, x, S(143), w - S(248), S(20));
+    place(ID_ALL, x + w - S(240), S(136), S(116), S(32));
+    place(ID_NONE, x + w - S(116), S(136), S(116), S(32));
+    SetRect(&card, x, installing ? S(108) : S(176), x + w, h - S(86));
+    place(ID_LIST, card.left + S(5), card.top + S(5), w - S(10), card.bottom - card.top - S(10));
+    place(ID_LOG, card.left + S(12), card.top + S(10), w - S(17), card.bottom - card.top - S(20));
+    place(ID_STATUS, x, h - S(64), left - S(56), S(20));
+    place(ID_PCT, x + left - S(50), h - S(64), S(50), S(20));
+    place(ID_BAR, x, h - S(36), left, S(6));
+    place(ID_GO, x + w - go, h - S(64), go, S(42));
+    place(ID_STOP, x + w - go, h - S(64), go, S(42));
     fit_columns();
+    InvalidateRect(gui, NULL, TRUE);
 }
-static void add(const wchar_t *cls, DWORD style, DWORD ex, int id) {
-    HWND c = CreateWindowExW(ex, cls, L"", WS_CHILD | WS_VISIBLE | style, 0, 0, 10, 10, gui, (HMENU)(INT_PTR)id, GetModuleHandleW(NULL), NULL);
-    SendMessageW(c, WM_SETFONT, (WPARAM)font, FALSE);
+static HWND add(const wchar_t *cls, DWORD style, int id) {
+    HWND c = CreateWindowExW(0, cls, L"", WS_CHILD | WS_VISIBLE | style, 0, 0, 10, 10, gui, (HMENU)(INT_PTR)id, GetModuleHandleW(NULL), NULL);
+    SendMessageW(c, WM_SETFONT, (WPARAM)(id == ID_TITLE ? bigfont : font), FALSE);
+    return c;
 }
+static void button(int id) { button_base = (WNDPROC)SetWindowLongW(add(L"BUTTON", BS_OWNERDRAW | WS_TABSTOP, id), GWL_WNDPROC, (LONG)button_proc); }
 static void create_controls(void) {
-    /* creation order = tab order; a label comes right before its control, for screen readers */
-    add(L"STATIC", SS_RIGHT, 0, ID_LANGLBL);
-    add(L"COMBOBOX", CBS_DROPDOWNLIST | WS_TABSTOP | WS_VSCROLL, 0, ID_LANG);
-    add(L"BUTTON", BS_AUTORADIOBUTTON | BS_PUSHLIKE | WS_GROUP | WS_TABSTOP, 0, ID_DL);
-    add(L"BUTTON", BS_AUTORADIOBUTTON | BS_PUSHLIKE, 0, ID_INST);
-    add(L"STATIC", WS_GROUP, 0, ID_SYSLBL);
-    add(L"COMBOBOX", CBS_DROPDOWNLIST | WS_TABSTOP | WS_VSCROLL, 0, ID_SYS);
-    add(L"BUTTON", WS_TABSTOP, 0, ID_ALL);
-    add(L"BUTTON", WS_TABSTOP, 0, ID_NONE);
-    add(L"STATIC", SS_ENDELLIPSIS, 0, ID_COUNT);
-    add(WC_LISTVIEWW, LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_TABSTOP, WS_EX_CLIENTEDGE, ID_LIST);
-    add(L"STATIC", 0, 0, ID_HELP);
-    add(L"EDIT", ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL | WS_VSCROLL | WS_TABSTOP, WS_EX_CLIENTEDGE, ID_LOG);
-    add(L"STATIC", SS_ENDELLIPSIS | SS_NOPREFIX, 0, ID_STATUS);
-    add(PROGRESS_CLASSW, 0, 0, ID_BAR);
-    add(L"BUTTON", WS_TABSTOP, 0, ID_STOP);
-    add(L"BUTTON", BS_DEFPUSHBUTTON | WS_TABSTOP, 0, ID_GO);
+    /* creation order = tab order */
+    for (int id = ID_DL; id <= ID_EN; id++) button(id);
+    text(ID_FR, "Français");
+    text(ID_EN, "English");
+    add(L"STATIC", 0, ID_TITLE);
+    add(L"STATIC", 0, ID_SUB);
+    for (int id = ID_SET0; id <= ID_NONE; id++) button(id);
+    add(L"STATIC", SS_ENDELLIPSIS, ID_COUNT);          /* right before the list: screen readers use it as its name */
+    HWND list = add(WC_LISTVIEWW, LVS_REPORT | LVS_SINGLESEL | LVS_NOSORTHEADER | WS_TABSTOP, ID_LIST);
+    add(L"EDIT", ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL | WS_VSCROLL | WS_TABSTOP, ID_LOG);
+    add(L"STATIC", SS_ENDELLIPSIS | SS_NOPREFIX, ID_STATUS);
+    add(L"STATIC", SS_RIGHT, ID_PCT);
+    add(L"STATIC", SS_OWNERDRAW, ID_BAR);
+    button(ID_STOP);
+    button(ID_GO);
     SendMessageW(ctl(ID_LOG), EM_SETLIMITTEXT, 0, 0);
-    SendMessageW(ctl(ID_LANG), CB_ADDSTRING, 0, (LPARAM)wide("Français"));
-    SendMessageW(ctl(ID_LANG), CB_ADDSTRING, 0, (LPARAM)L"English");
-    SendMessageW(ctl(ID_LANG), CB_SETCURSEL, !french, 0);
-    ListView_SetExtendedListViewStyle(ctl(ID_LIST), LVS_EX_CHECKBOXES | LVS_EX_FULLROWSELECT | LVS_EX_DOUBLEBUFFER | LVS_EX_LABELTIP);
+    list_base = (WNDPROC)SetWindowLongW(list, GWL_WNDPROC, (LONG)list_proc);
+    ListView_SetExtendedListViewStyle(list, LVS_EX_CHECKBOXES | LVS_EX_FULLROWSELECT | LVS_EX_DOUBLEBUFFER | LVS_EX_LABELTIP);
+    list_images(list);
     for (int i = 0; i < 4; i++) {
         LVCOLUMNW c = {LVCF_WIDTH | LVCF_SUBITEM};
         c.cx = 100; c.iSubItem = i;
-        SendMessageW(ctl(ID_LIST), LVM_INSERTCOLUMNW, i, (LPARAM)&c);
+        SendMessageW(list, LVM_INSERTCOLUMNW, i, (LPARAM)&c);
     }
     memset(ticked, 1, sizeof ticked);   /* everything is selected, as on the command line */
+}
+static void label(HDC dc, const wchar_t *s, HFONT f, COLORREF c, int x, int y) {
+    SelectObject(dc, f);
+    SetTextColor(dc, c);
+    TextOutW(dc, x, y, s, lstrlenW(s));
 }
 static void paint(void) {
     PAINTSTRUCT p;
     HDC dc = BeginPaint(gui, &p);
-    RECT r, t;
+    HPEN line = CreatePen(PS_SOLID, 1, LINE);
+    RECT r;
+    SaveDC(dc);
     GetClientRect(gui, &r);
-    r.bottom = S(64);
-    FillRect(dc, &r, navy);
+    r.right = S(SIDE);
+    fill(dc, &r, NAVY);
+    DrawIconEx(dc, S(16), S(24), logo, S(40), S(40), 0, NULL, DI_NORMAL);
     SetBkMode(dc, TRANSPARENT);
-    SelectObject(dc, bigfont);
-    SetTextColor(dc, RGB(255, 255, 255));
-    SetRect(&t, S(16), S(8), r.right - S(240), S(38));
-    DrawTextW(dc, L"WsusOffline", -1, &t, DT_SINGLELINE | DT_VCENTER);
-    SelectObject(dc, font);
-    SetTextColor(dc, PALE);
-    SetRect(&t, S(16), S(38), r.right - S(240), S(58));
-    DrawTextW(dc, wide(L("Mises à jour hors ligne pour Windows XP et Windows 7", "Offline updates for Windows XP and Windows 7")), -1, &t, DT_SINGLELINE | DT_END_ELLIPSIS);
+    label(dc, L"WsusOffline", boldfont, WHITE, S(66), S(27));
+    label(dc, L"Windows XP, 7", font, SKY, S(66), S(45));
+    label(dc, wide(L("Langue", "Language")), font, SKY, S(16), r.bottom - S(72));
+    SelectObject(dc, line);
+    SelectObject(dc, white);
+    RoundRect(dc, card.left, card.top, card.right, card.bottom, S(12), S(12));
+    RestoreDC(dc, -1);
+    DeleteObject(line);
     EndPaint(gui, &p);
 }
 
 static LRESULT CALLBACK proc(HWND h, UINT m, WPARAM w, LPARAM l) {
+    int id = LOWORD(w);
     switch (m) {
-    case WM_SIZE: if (gui && w != SIZE_MINIMIZED) { layout(LOWORD(l), HIWORD(l)); InvalidateRect(h, NULL, TRUE); } return 0;
-    case WM_GETMINMAXINFO: ((MINMAXINFO *)l)->ptMinTrackSize.x = S(800); ((MINMAXINFO *)l)->ptMinTrackSize.y = S(460); return 0;
+    case WM_SIZE: if (gui && w != SIZE_MINIMIZED) layout(); return 0;
+    case WM_GETMINMAXINFO: ((MINMAXINFO *)l)->ptMinTrackSize.x = S(780); ((MINMAXINFO *)l)->ptMinTrackSize.y = S(480); return 0;
     case WM_PAINT: if (gui) { paint(); return 0; } break;
-    case WM_CTLCOLORSTATIC: {
-        int id = GetDlgCtrlID((HWND)l);
-        if (id == ID_LOG) break;
-        SetTextColor((HDC)w, id == ID_LANGLBL ? RGB(255, 255, 255) : INK);
-        SetBkColor((HDC)w, id == ID_LANGLBL ? NAVY : PAPER);
-        return (LRESULT)(id == ID_LANGLBL ? navy : paper);
+    case WM_DRAWITEM: {
+        const DRAWITEMSTRUCT *d = (DRAWITEMSTRUCT *)l;
+        SaveDC(d->hDC);
+        if (w == ID_BAR) draw_bar(d); else draw_button(d);
+        RestoreDC(d->hDC, -1);
+        return TRUE;
     }
-    case WM_CTLCOLORBTN: return (LRESULT)paper;
+    case WM_CTLCOLORSTATIC:
+        id = GetDlgCtrlID((HWND)l);
+        SetTextColor((HDC)w, id == ID_SUB || id == ID_COUNT || id == ID_PCT ? MUTED : INK);
+        SetBkColor((HDC)w, id == ID_LOG ? WHITE : PAPER);
+        return (LRESULT)(id == ID_LOG ? white : paper);
     case WM_NOTIFY: return notify((NMHDR *)l);
     case WM_COMMAND:
-        switch (LOWORD(w)) {
-        case ID_LANG:
-            if (HIWORD(w) != CBN_SELCHANGE) break;
-            set_language(SendMessageW((HWND)l, CB_GETCURSEL, 0, 0) == 0);
+        if (id >= ID_SET0 && id <= ID_SETN) {
+            if (busy || set == id - ID_SET0) return 0;
+            set = id - ID_SET0;
+            for (int i = 0; i < NSETS; i++) InvalidateRect(ctl(ID_SET0 + i), NULL, FALSE);
+            fill_list();
+            return 0;
+        }
+        switch (id) {
+        case IDOK:                                     /* Enter: the focused button, else the main one */
+            if (GetWindowLongW(GetFocus(), GWL_WNDPROC) == (LONG)button_proc) SendMessageW(GetFocus(), BM_CLICK, 0, 0);
+            else start();
+            break;
+        case ID_FR: case ID_EN:
+            if (french == (id == ID_FR)) break;
+            set_language(id == ID_FR);
             set_texts(); refresh(); show_count();
             if (!busy) ready_text();
-            InvalidateRect(h, NULL, TRUE);
-            InvalidateRect(ctl(ID_LIST), NULL, TRUE);
             break;
-        case ID_SYS: if (HIWORD(w) == CBN_SELCHANGE) fill_list(); break;
         case ID_DL: case ID_INST:
-            if (HIWORD(w) != BN_CLICKED || busy || installing == (LOWORD(w) == ID_INST)) break;
-            installing = LOWORD(w) == ID_INST;
-            SetWindowTextW(ctl(ID_LOG), L"");
-            refresh(); ready_text();
+            if (busy || installing == (id == ID_INST)) break;
+            installing = id == ID_INST;
+            refresh(); ready_text(); layout();
             break;
         case ID_ALL: tick_all(1); break;
         case ID_NONE: tick_all(0); break;
@@ -355,7 +580,7 @@ static LRESULT CALLBACK proc(HWND h, UINT m, WPARAM w, LPARAM l) {
     case WM_SAY: on_say((const char *)l); return 0;
     case WM_ASK: return MessageBoxW(h, wide((const char *)l), L"WsusOffline", MB_YESNO | MB_ICONQUESTION) == IDYES;
     case WM_ITEM: on_item((int)w, LOWORD(l), HIWORD(l)); return 0;
-    case WM_PROGRESS: SendMessageW(ctl(ID_BAR), PBM_SETRANGE32, 0, l * 100); SendMessageW(ctl(ID_BAR), PBM_SETPOS, barpos = (int)w * 100, 0); return 0;
+    case WM_PROGRESS: barmax = (int)l * 100; show_bar(barpos = (int)w * 100); return 0;
     case WM_ELEVATE: return elevate();
     case WM_DONE:
         busy = 0;
@@ -376,44 +601,52 @@ static LRESULT CALLBACK proc(HWND h, UINT m, WPARAM w, LPARAM l) {
     return DefWindowProcW(h, m, w, l);
 }
 
-int gui_run(int start_install) {
-    INITCOMMONCONTROLSEX ic = {sizeof ic, ICC_LISTVIEW_CLASSES | ICC_PROGRESS_CLASS | ICC_STANDARD_CLASSES};
+int gui_run(int start_install, int partial) {
+    INITCOMMONCONTROLSEX ic = {sizeof ic, ICC_LISTVIEW_CLASSES | ICC_STANDARD_CLASSES};
     NONCLIENTMETRICSW nm = {sizeof nm};
+    LOGFONTW *lf = &nm.lfMessageFont;                  /* Tahoma on XP, Segoe UI on 7 */
     WNDCLASSW wc = {0};
+    RECT area;
     BOOL (WINAPI *aware)(void) = (void *)GetProcAddress(GetModuleHandleW(L"user32"), "SetProcessDPIAware");  /* not on XP */
     if (aware) aware();
     InitCommonControlsEx(&ic);
     HDC dc = GetDC(NULL);
     dpi = GetDeviceCaps(dc, LOGPIXELSY);
     ReleaseDC(NULL, dc);
-    SystemParametersInfoW(SPI_GETNONCLIENTMETRICS, sizeof nm, &nm, 0);   /* Tahoma on XP, Segoe UI on 7 */
-    font = CreateFontIndirectW(&nm.lfMessageFont);
-    nm.lfMessageFont.lfHeight = -S(22);
-    nm.lfMessageFont.lfWeight = FW_BOLD;
-    bigfont = CreateFontIndirectW(&nm.lfMessageFont);
-    navy = CreateSolidBrush(NAVY);
+    SystemParametersInfoW(SPI_GETNONCLIENTMETRICS, sizeof nm, &nm, 0);
+    lf->lfHeight = min(lf->lfHeight, -S(13));          /* negative: the larger of the two */
+    font = CreateFontIndirectW(lf);
+    lf->lfWeight = FW_SEMIBOLD;
+    boldfont = CreateFontIndirectW(lf);
+    lf->lfHeight = -S(22);
+    bigfont = CreateFontIndirectW(lf);
     paper = CreateSolidBrush(PAPER);
+    white = CreateSolidBrush(WHITE);
     wc.lpfnWndProc = proc;
     wc.hInstance = GetModuleHandleW(NULL);
+    logo = LoadImageW(wc.hInstance, MAKEINTRESOURCEW(1), IMAGE_ICON, S(40), S(40), 0);
     wc.hCursor = LoadCursorW(NULL, (LPCWSTR)IDC_ARROW);
-    wc.hIcon = LoadIconW(NULL, (LPCWSTR)IDI_APPLICATION);
+    wc.hIcon = LoadIconW(wc.hInstance, MAKEINTRESOURCEW(1));
     wc.hbrBackground = paper;
     wc.lpszClassName = L"wsusoff";
     RegisterClassW(&wc);
-    HWND h = CreateWindowExW(0, L"wsusoff", L"WsusOffline", WS_OVERLAPPEDWINDOW | WS_CLIPCHILDREN, CW_USEDEFAULT, CW_USEDEFAULT, S(900), S(600), NULL, NULL, wc.hInstance, NULL);
+    /* a fresh Windows XP may only have an 800 x 600 screen */
+    SystemParametersInfoW(SPI_GETWORKAREA, 0, &area, 0);
+    int w = min(S(1000), area.right - area.left), ht = min(S(660), area.bottom - area.top);
+    HWND h = CreateWindowExW(0, L"wsusoff", L"WsusOffline", WS_OVERLAPPEDWINDOW | WS_CLIPCHILDREN,
+                             (area.left + area.right - w) / 2, (area.top + area.bottom - ht) / 2, w, ht, NULL, NULL, wc.hInstance, NULL);
     if (!h) return 1;
     gui = h;
     installing = start_install;
+    agreed = partial;
     create_controls();
     set_texts();
     fill_list();
     refresh();
     ready_text();
-    RECT r;
-    GetClientRect(h, &r);
-    layout(r.right, r.bottom);
+    layout();
     ShowWindow(h, SW_SHOWNORMAL);
-    SetFocus(ctl(installing ? ID_GO : ID_SYS));
+    SetFocus(ctl(ID_GO));
     if (start_install) start();
     MSG m;
     while (GetMessageW(&m, NULL, 0, 0) > 0)

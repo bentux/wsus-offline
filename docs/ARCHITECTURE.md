@@ -20,9 +20,9 @@ Microsoft Update Catalog
 | `src/gen_manifest.py` | Turns `manifest.csv` into a C string |
 | `src/core.c`, `core.h` | Rules without any Windows call, so they can be tested anywhere |
 | `src/main.c` | Command line, download, verification, installation, restart |
-| `src/gui.c` | The window, in plain Win32 controls so that it runs on Windows XP |
+| `src/gui.c` | The window: Win32 controls with their own drawing, so that it runs and looks the same from Windows XP to 7 |
 | `src/app.h` | What `main.c` and `gui.c` share |
-| `src/wsusoff.rc`, `.manifest` | Give the controls the look of the Windows theme |
+| `src/wsusoff.rc`, `.ico`, `.manifest` | Icon and version of the Windows controls |
 | `src/test_core.c` | Tests of `core.c` |
 
 ## Manifest format

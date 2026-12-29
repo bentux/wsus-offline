@@ -1,1 +1,2 @@
 1 24 "wsusoff.manifest"   /* modern look of the controls, Windows XP and later */
+1 ICON "wsusoff.ico"

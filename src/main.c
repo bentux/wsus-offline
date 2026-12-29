@@ -19,7 +19,7 @@ int nitems, french;
 char chosen[MAXITEMS];
 volatile LONG stop;
 static wchar_t inipath[MAX_PATH];
-static int partial_ok;   /* the user agreed to install although some updates were not downloaded */
+static int partial_ok;   /* the running installation goes on without some updates: the user agreed */
 static char manifest_buf[sizeof MANIFEST];
 
 /* ---------- output ---------- */
@@ -167,7 +167,7 @@ static int fetch(HINTERNET net, int item, const char *url, const wchar_t *dest, 
     while (ok && (ok = InternetReadFile(h, buf, sizeof buf, &n)) && n) {
         ok = !stop && WriteFile(f, buf, n, &w, NULL) && w == n && CryptHashData(s.h, buf, n, 0);
         got += n;
-        if (total) gui_item(item, ST_BUSY, (int)(got * 100 / total));
+        if (total) gui_item(item, ST_BUSY, got < total ? (int)(got * 100 / total) : 100);
     }
     CloseHandle(f);
     InternetCloseHandle(h);
@@ -286,7 +286,8 @@ static void ask_reboot(void) {
     if (ExitWindowsEx(EWX_REBOOT, SHTDN_REASON_MAJOR_OPERATINGSYSTEM | SHTDN_REASON_MINOR_UPGRADE | SHTDN_REASON_FLAG_PLANNED)) exit(0);
     say(1, L("Redémarrage impossible : redémarrez manuellement.\n", "Cannot restart: please restart manually.\n"));
 }
-void install(void) {
+/* agreed = the user already accepted, before a restart, to go on without the missing updates */
+void install(int agreed) {
     OSVERSIONINFOEXW v = {sizeof v};
     struct sys s;
     GetVersionExW((OSVERSIONINFOW *)&v);
@@ -323,18 +324,18 @@ void install(void) {
         say(1, L("Fichier absent ou modifié : %s\n", "Missing or altered file: %s\n"), file_name(it->url));
     }
     if (stop) { say(1, L("Installation arrêtée.\n", "Installation stopped.\n")); free(done); return; }
-    if (!todo && !bad && (!absent || partial_ok)) {
+    if (!todo && !bad && (!absent || agreed)) {
         say(1, absent ? L("Toutes les mises à jour téléchargées sont installées, %d n'ont pas été téléchargées.\n", "All the downloaded updates are installed, %d were not downloaded.\n")
                       : L("Ce poste est déjà à jour.\n", "This computer is already up to date.\n"), absent);
         free(done); return;
     }
     if (bad || !todo) { say(1, L("\n%d fichier(s) manquant(s) ou invalide(s) : relancez le téléchargement.\n", "\n%d missing or invalid file(s): run the download again.\n"), bad + absent); free(done); return; }
-    if (absent && !partial_ok) {
+    partial_ok = absent > 0;
+    if (absent && !agreed) {
         char q[512];
         snprintf(q, sizeof q, L("%d mise(s) à jour pour ce poste n'ont pas été téléchargées. Celles qui en dépendent peuvent échouer.\nInstaller quand même les %d présentes ?",
                                 "%d update(s) for this computer were not downloaded. Updates that depend on them may fail.\nInstall the %d available ones anyway?"), absent, todo);
         if (!ask(q)) { free(done); return; }
-        partial_ok = 1;
     }
 
     int reboot = 0, n = 0, fails = 0, na = 0;
@@ -370,14 +371,13 @@ void install(void) {
 
 int wmain(int argc, wchar_t **argv) {
     char only[16] = "";
-    int any = 0;
+    int any = 0, partial = argc > 2 && !_wcsicmp(argv[2], L"partial");
     setup_paths();
     load_language();
     load_manifest();
-    partial_ok = argc > 2 && !_wcsicmp(argv[2], L"partial");
     /* "gui-install" is how the window restarts itself, as administrator or after a reboot */
-    if (argc == 1 || !_wcsicmp(argv[1], L"gui-install")) { FreeConsole(); return gui_run(argc > 1); }
-    if (!_wcsicmp(argv[1], L"install") || !_wcsicmp(argv[1], L"installer")) install();
+    if (argc == 1 || !_wcsicmp(argv[1], L"gui-install")) { FreeConsole(); return gui_run(argc > 1, partial); }
+    if (!_wcsicmp(argv[1], L"install") || !_wcsicmp(argv[1], L"installer")) install(partial);
     else if (!_wcsicmp(argv[1], L"download") || !_wcsicmp(argv[1], L"telecharger")) {
         if (argc > 2) WideCharToMultiByte(CP_ACP, 0, argv[2], -1, only, sizeof only - 1, NULL, NULL);
         for (int i = 0; i < nitems; i++) any |= chosen[i] = in_set(&items[i], argc > 2 ? only : NULL);

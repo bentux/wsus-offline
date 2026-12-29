@@ -16,12 +16,12 @@ void say(int log, const char *fmt, ...);
 void item_path(wchar_t *out, const struct item *it);
 void set_language(int fr);
 void download(void);
-void install(void);
+void install(int agreed);
 
 /* gui.c. Called from the worker thread; they do nothing on the command line. */
 enum { ST_NONE, ST_PRESENT, ST_BUSY, ST_OK, ST_FAIL };
 extern HWND gui;                   /* NULL on the command line */
-int gui_run(int start_install);
+int gui_run(int start_install, int partial);
 void gui_say(const char *s);
 int gui_ask(const char *question);
 void gui_item(int item, int status, int percent);
