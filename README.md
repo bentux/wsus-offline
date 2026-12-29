@@ -35,3 +35,7 @@ The French commands `telecharger` and `installer` work too.
 
 - [Code documentation](docs/ARCHITECTURE.md)
 - [Release notes](CHANGELOG.md)
+
+## License
+
+[MIT](LICENSE). It covers this tool, not the Microsoft updates it downloads.
