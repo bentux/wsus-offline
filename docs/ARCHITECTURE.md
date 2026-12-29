@@ -19,7 +19,10 @@ Microsoft Update Catalog
 | `manifest.csv` | Full list: `win7.csv` followed by `xp.csv` |
 | `src/gen_manifest.py` | Turns `manifest.csv` into a C string |
 | `src/core.c`, `core.h` | Rules without any Windows call, so they can be tested anywhere |
-| `src/main.c` | Menu, download, verification, installation, restart |
+| `src/main.c` | Command line, download, verification, installation, restart |
+| `src/gui.c` | The window, in plain Win32 controls so that it runs on Windows XP |
+| `src/app.h` | What `main.c` and `gui.c` share |
+| `src/wsusoff.rc`, `.manifest` | Give the controls the look of the Windows theme |
 | `src/test_core.c` | Tests of `core.c` |
 
 ## Manifest format
@@ -38,7 +41,13 @@ The list has 356 entries: 167 for French XP, 167 for English XP, 11 for Windows 
 
 ## Messages
 
-Each message is written in both languages with `L("French", "English")` in `main.c`. The Windows display language decides which one is shown: French, or English for any other language. The folder names `mises-a-jour` and `journal` are the same in both, so that existing USB drives keep working.
+Each message is written in both languages with `L("French", "English")`. The language chosen in the window (`journal\wsusoff.ini`) decides which one is shown, on the command line too. Without a choice, it is French on a French Windows and English on any other. The folder names `mises-a-jour` and `journal` are the same in both, so that existing USB drives keep working.
+
+## Window
+
+Without arguments, the tool detaches from its console and opens the window. The work runs in one worker thread, which calls the same `download` and `install` functions as the command line. The worker reports through the `gui_*` functions, which send messages to the window's thread. The Stop button sets `stop`: a download stops at once, an installation stops after the current update.
+
+The hidden arguments `gui-install` (open the window and start installing) and `partial` (the user agreed to install without the missing updates) are used by the tool to restart itself, as administrator or after a reboot.
 
 ## Download
 
@@ -49,7 +58,7 @@ Each message is written in both languages with `L("French", "English")` in `main
 ## Installation
 
 1. The tool checks the Windows version, the installed language for XP, and the administrator rights.
-2. It verifies every file it needs **before** starting. If one is missing, nothing is installed.
+2. It verifies every file it needs **before** starting. If one is altered, or a Service Pack is missing, nothing is installed. If other files are missing, because they were not selected for download, it asks before going on.
 3. Each file is verified again and locked right before it runs, so that it cannot be replaced in between.
 4. `.msu` files go through `wusa.exe`, and the other files are run directly in silent mode.
 5. If an update requires it, the tool registers itself in the `RunOnce` registry key, then offers to restart.
