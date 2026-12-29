@@ -1,13 +1,13 @@
 # Release notes
 
-## 1.2.0 (unreleased)
+## 1.2.0 (2026-12-29)
 
 - New window, opened when the tool is run without arguments. It replaces the text menu; the commands `download` and `install` still work.
 - The updates to download can be chosen one by one.
 - The display language can be chosen: French or English.
 - When some updates were not downloaded, the tool asks whether to install the others instead of refusing. A missing Service Pack still stops the installation.
 
-## 1.1.0 (unreleased)
+## 1.1.0 (not published, included in 1.2.0)
 
 - English Windows XP (32-bit) is supported: 167 files, in their own folder `mises-a-jour\XP-EN-x86`. French downloads stay where they are.
 - The tool speaks English when Windows is not in French.

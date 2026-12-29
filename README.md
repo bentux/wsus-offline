@@ -8,7 +8,7 @@ The tool speaks French on a French Windows, and English on any other. You can ch
 
 1. Copy `wsusoff.exe` to a USB drive.
 2. On a connected computer, run it. In **Download**, choose the system and untick the updates you do not want, then start.
-3. On the computer to update, run it from the USB drive and choose **Install on this computer**. Windows 7 asks for administrator rights.
+3. On the computer to update, run it from the USB drive and choose **Install**. Windows 7 asks for administrator rights.
    If some updates were not downloaded, the tool asks before installing the others. A missing Service Pack stops the installation.
 4. If a Service Pack fails, the tool stops: fix the cause, then run it again.
 5. Accept the restarts it offers and leave the USB drive plugged in: the installation resumes when you log on.
