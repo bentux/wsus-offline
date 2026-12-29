@@ -1,83 +1,87 @@
-# Documentation du code de WsusOffline
+# WsusOffline code documentation
 
-Le projet a deux parties : des scripts Python qui préparent la liste des mises à jour, et un programme C qui les télécharge et les installe. La liste est intégrée à l'exécutable à la compilation.
+The project has two parts: Python scripts that prepare the list of updates, and a C program that downloads and installs them. The list is built into the executable at compile time.
 
 ```
-Catalogue Microsoft Update
+Microsoft Update Catalog
    │  cat.py
    ├── build7.py  → win7.csv ┐
    └── buildxp.py → xp.csv   ┴→ manifest.csv → gen_manifest.py → manifest.h → wsusoff.exe
 ```
 
-## Fichiers
+## Files
 
-| Fichier | Rôle |
+| File | Role |
 |---|---|
-| `cat.py` | Recherche dans le catalogue Microsoft et récupère les adresses et empreintes |
-| `build7.py` | Produit la liste Windows 7, à partir de 11 mises à jour choisies |
-| `buildxp.py` | Produit la liste Windows XP, à partir de `data/xp_detail.json` |
-| `manifest.csv` | Liste complète : `win7.csv` suivi de `xp.csv` |
-| `src/gen_manifest.py` | Convertit `manifest.csv` en chaîne C |
-| `src/core.c`, `core.h` | Règles sans appel Windows, donc testables partout |
-| `src/main.c` | Menu, téléchargement, vérification, installation, redémarrage |
-| `src/test_core.c` | Tests de `core.c` |
+| `cat.py` | Searches the Microsoft catalog and gets the addresses and hashes |
+| `build7.py` | Produces the Windows 7 list, from 11 chosen updates |
+| `buildxp.py` | Produces the French and English Windows XP lists, from `data/xp_detail.json` |
+| `manifest.csv` | Full list: `win7.csv` followed by `xp.csv` |
+| `src/gen_manifest.py` | Turns `manifest.csv` into a C string |
+| `src/core.c`, `core.h` | Rules without any Windows call, so they can be tested anywhere |
+| `src/main.c` | Menu, download, verification, installation, restart |
+| `src/test_core.c` | Tests of `core.c` |
 
-## Format du manifeste
+## Manifest format
 
-Une ligne par fichier, 7 champs séparés par `;`. Les lignes qui commencent par `#` sont ignorées.
+One line per file, 7 fields separated by `;`. Lines starting with `#` are ignored.
 
 ```
-os;arch;ordre;kb;url;sha1;description
+os;arch;order;kb;url;sha1;description
 ```
 
-- `os` vaut `XP` ou `7`, et `arch` vaut `x86` ou `x64`.
-- `ordre` fixe l'ordre d'installation, en commençant par les Service Packs.
-- `sha1` contient 40 caractères hexadécimaux. Une ligne invalide est ignorée.
+- `os` is `XP` (French), `XP-EN` (English) or `7`, and `arch` is `x86` or `x64`. Windows XP updates only install on a system in their own language; Windows 7 updates work with every language.
+- `order` sets the installation order, starting with the Service Packs.
+- `sha1` holds 40 hexadecimal characters. An invalid line is ignored.
 
-La liste contient 189 entrées : 167 pour XP, 11 pour Windows 7 32 bits et 11 pour Windows 7 64 bits. Le programme en accepte 512 au maximum (`items` dans `main.c`).
+The list has 356 entries: 167 for French XP, 167 for English XP, 11 for Windows 7 32-bit and 11 for Windows 7 64-bit. The program accepts 512 at most (`items` in `main.c`).
 
-## Téléchargement
+## Messages
 
-1. Un fichier déjà présent avec la bonne empreinte n'est pas repris.
-2. Le téléchargement se fait dans un fichier `.part`, renommé seulement si l'empreinte SHA-1 est correcte.
-3. Si HTTPS échoue, l'outil réessaie en HTTP, car Windows XP ne gère pas le HTTPS moderne. La vérification de l'empreinte protège alors le contenu.
+Each message is written in both languages with `L("French", "English")` in `main.c`. The Windows display language decides which one is shown: French, or English for any other language. The folder names `mises-a-jour` and `journal` are the same in both, so that existing USB drives keep working.
+
+## Download
+
+1. A file already present with the right hash is not downloaded again.
+2. The download goes to a `.part` file, renamed only if the SHA-1 hash is right.
+3. If HTTPS fails, the tool tries again over HTTP, because Windows XP cannot do modern HTTPS. The hash check then protects the content.
 
 ## Installation
 
-1. L'outil contrôle la version de Windows, la langue pour XP et les droits administrateur.
-2. Il vérifie tous les fichiers nécessaires **avant** de commencer. S'il en manque un, rien n'est installé.
-3. Chaque fichier est revérifié et verrouillé juste avant son lancement, pour qu'il ne puisse pas être remplacé entre-temps.
-4. Les `.msu` passent par `wusa.exe`, et les autres fichiers sont lancés directement en mode silencieux.
-5. Si une mise à jour l'exige, l'outil s'inscrit dans la clé de registre `RunOnce`, puis propose de redémarrer.
+1. The tool checks the Windows version, the installed language for XP, and the administrator rights.
+2. It verifies every file it needs **before** starting. If one is missing, nothing is installed.
+3. Each file is verified again and locked right before it runs, so that it cannot be replaced in between.
+4. `.msu` files go through `wusa.exe`, and the other files are run directly in silent mode.
+5. If an update requires it, the tool registers itself in the `RunOnce` registry key, then offers to restart.
 
-| Code de l'installeur | Résultat |
+| Installer code | Result |
 |---|---|
-| `0` | Installée |
-| `3010`, `1641` | Installée, redémarrage requis |
-| `0x240006` | Déjà présente |
-| `0x80240017` | Non applicable pour l'instant : proposée de nouveau au prochain lancement |
-| Autre | Échec, noté dans le journal ; l'installation continue, sauf après un Service Pack |
+| `0` | Installed |
+| `3010`, `1641` | Installed, restart required |
+| `0x240006` | Already installed |
+| `0x80240017` | Not applicable for now: offered again on the next run |
+| Other | Failure, written to the log; the installation goes on, except after a Service Pack |
 
-`needs_reboot_now` liste les mises à jour après lesquelles il faut redémarrer avant de continuer : Service Packs, certaines piles de maintenance, prise en charge de SHA-2, cumul de 2016 et .NET 4.8.
+`needs_reboot_now` lists the updates that need a restart before going on: Service Packs, some servicing stacks, SHA-2 support, the 2016 rollup and .NET 4.8.
 
-### Suivi par poste
+### History of each computer
 
-- `journal\<poste>.log` : messages horodatés.
-- `journal\<poste>.fait` : fichiers installés ou déjà présents, non relancés ensuite. Supprimez-le pour tout rejouer. Les fichiers `.ok` de la version 1.0.0 sont ignorés, car ils pouvaient contenir des mises à jour non installées.
+- `journal\<computer>.log`: messages with their time.
+- `journal\<computer>.fait` ("done"): files installed or already present, not run again. Delete it to replay everything. The `.ok` files of version 1.0.0 are ignored, because they could list updates that were not installed.
 
-## Compiler
+## Build
 
-Il faut `gcc`, `python3` et `i686-w64-mingw32-gcc`, par exemple sous Linux ou WSL.
+You need `gcc`, `python3` and `i686-w64-mingw32-gcc`, for example on Linux or WSL.
 
 ```sh
 sh src/build.sh
 ```
 
-Le script lance les tests, puis crée `src/wsusoff.exe`.
+The script runs the tests, then creates `src/wsusoff.exe`.
 
-## Mettre à jour la liste
+## Update the list
 
-Depuis la racine du projet, avec un accès à Internet :
+From the root of the project, with Internet access:
 
 ```sh
 python3 build7.py > win7.csv
@@ -85,12 +89,12 @@ python3 buildxp.py > xp.csv
 cat win7.csv xp.csv > manifest.csv
 ```
 
-Le script qui a produit `data/xp_detail.json` n'est pas dans le dépôt.
+The script that produced `data/xp_detail.json` is not in the repository.
 
-Relisez les différences avant de compiler : les empreintes du manifeste décident de ce que l'outil acceptera d'exécuter.
+Review the differences before building: the hashes in the manifest decide what the tool will agree to run.
 
-## Limites connues
+## Known limits
 
-- SHA-1 est l'empreinte fournie par le catalogue. Elle détecte une altération, mais elle est moins robuste que SHA-256.
-- Si la clé change de lettre après un redémarrage, la reprise automatique échoue : relancez l'outil à la main.
-- Les tests couvrent `core.c`, pas le téléchargement ni l'installation réelle.
+- SHA-1 is the hash the catalog provides. It detects a corrupted or altered file, but it is weaker than SHA-256.
+- If the USB drive changes letter after a restart, the installation does not resume by itself: run the tool again by hand.
+- The tests cover `core.c`, not the download or the real installation.

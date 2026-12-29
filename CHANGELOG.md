@@ -1,27 +1,35 @@
-# Notes de version
+# Release notes
 
-## 1.0.1 (28/12/2026)
+## 1.1.0 (unreleased)
 
-- Correction : une mise à jour refusée comme « non applicable » n'est plus notée comme traitée. La version 1.0.0 pouvait annoncer « déjà à jour » alors qu'il en manquait.
-- Le suivi des postes repart de zéro : les mises à jour déjà installées peuvent être relancées une fois.
-- L'installation s'arrête si un Service Pack échoue.
-- Un nom de système inconnu en ligne de commande affiche les valeurs possibles.
-- La compilation et `buildxp.py` fonctionnent depuis le dépôt, sans copie manuelle.
+- English Windows XP (32-bit) is supported: 167 files, in their own folder `mises-a-jour\XP-EN-x86`. French downloads stay where they are.
+- The tool speaks English when Windows is not in French.
+- New commands `download` and `install`. `telecharger` and `installer` still work.
+- The descriptions of the Windows 7 updates are now in English for everyone.
+- The documentation is now in English.
 
-## 1.0.0 (19/12/2026)
+## 1.0.1 (2026-12-28)
 
-Première version de WsusOffline, pour mettre à jour des postes Windows XP et Windows 7 sans Internet.
+- Fix: an update refused as "not applicable" is no longer recorded as done. Version 1.0.0 could report "already up to date" when some updates were missing.
+- The history of each computer starts from zero: updates already installed may be run again once.
+- The installation stops if a Service Pack fails.
+- An unknown system name on the command line shows the possible values.
+- The build and `buildxp.py` work from the repository, without copying files by hand.
 
-### Fonctions
+## 1.0.0 (2026-12-19)
 
-- Téléchargement depuis les serveurs de Microsoft, avec contrôle de l'empreinte SHA-1.
-- 189 fichiers au catalogue : 167 pour Windows XP français 32 bits, 11 pour Windows 7 32 bits et 11 pour Windows 7 64 bits.
-- Installation silencieuse dans le bon ordre, avec reprise après redémarrage.
-- Journal et suivi séparés pour chaque poste.
+First version of WsusOffline, to update Windows XP and Windows 7 computers without Internet access.
 
-### À savoir
+### Features
 
-- Les mises à jour ne sont pas incluses : prévoyez environ 4 Go pour l'ensemble.
-- L'installation demande les droits administrateur. Sauvegardez le poste avant de commencer.
-- L'exécutable n'est pas signé : Windows ou un antivirus peut afficher un avertissement.
-- Windows XP et Windows 7 ne reçoivent plus de correctifs publics : gardez ces postes de préférence hors d'Internet.
+- Downloads from Microsoft servers, with a SHA-1 check.
+- 189 files in the list: 167 for French Windows XP 32-bit, 11 for Windows 7 32-bit and 11 for Windows 7 64-bit.
+- Silent installation in the right order, resuming after each restart.
+- Separate log and history for each computer.
+
+### Good to know
+
+- The updates are not included: allow about 4 GB for everything.
+- The installation needs administrator rights. Back up the computer before you start.
+- The executable is not signed: Windows or an antivirus may show a warning.
+- Windows XP and Windows 7 no longer receive public fixes: keep these computers off the Internet if you can.

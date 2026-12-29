@@ -4,7 +4,7 @@
 #include <stddef.h>
 
 struct item { char *os, *arch, *kb, *url, *sha1, *desc; int order; };
-struct sys  { int xp;      /* 1 = Windows XP, 0 = Windows 7 */
+struct sys  { const char *os; /* "XP" (French), "XP-EN" or "7", as in the manifest */
               int x64;     /* 64-bit Windows */
               int sp; };   /* installed service pack */
 
@@ -20,6 +20,6 @@ int is_service_pack(const struct item *it);             /* later updates depend 
 int needs_reboot_now(const struct item *it);            /* reboot must happen before the next item */
 int in_list(const char *list, const char *name);        /* name is a whole line of list */
 int safe_name(const char *name);                        /* no path separators or "..": safe to join to a folder */
-const char *set_dir(const struct item *it, char out[16]); /* "XP-x86", "7-x64"...: folder for this item */
-int in_set(const struct item *it, const char *only);     /* only = NULL, "XP", "7" or a set_dir name */
+const char *set_dir(const struct item *it, char out[16]); /* "XP-x86", "XP-EN-x86", "7-x64"...: folder for this item */
+int in_set(const struct item *it, const char *only);     /* only = NULL, "XP", "XP-EN", "7" or a set_dir name */
 #endif

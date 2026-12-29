@@ -17,11 +17,14 @@ int main(void) {
     char badsha[] = "XP;x86;10;KB1;https://h/a.exe;zz;d";
     assert(!parse_line(badsha, &t));
 
-    struct sys xp0 = {1, 0, 0}, xp2 = {1, 0, 2}, xp3 = {1, 0, 3}, w7x64 = {0, 1, 0}, w7sp1 = {0, 0, 1};
+    struct sys xp0 = {"XP", 0, 0}, xp2 = {"XP", 0, 2}, xp3 = {"XP", 0, 3}, en2 = {"XP-EN", 0, 2}, w7x64 = {"7", 1, 0}, w7sp1 = {"7", 0, 1};
     char l2[] = "XP;x86;5;KB835935;https://h/xpsp2_da.exe;da94a031147ebd6f8d02eadb7972801843a533bb;SP2";
     struct item sp2 = mk(l2);
     assert(wanted(&sp2, &xp0) && !wanted(&sp2, &xp2));
     assert(wanted(&sp3, &xp2) && !wanted(&sp3, &xp3));
+    char l6[] = "XP-EN;x86;10;KB936929;https://h/windowsxp-kb936929-sp3-x86-enu_c8.exe;c81472f7eeea2eca421e116cd4c03e2300ebfde4;SP3";
+    struct item sp3en = mk(l6);
+    assert(wanted(&sp3en, &en2) && !wanted(&sp3en, &xp2) && !wanted(&sp3, &en2));   /* never mix languages */
     char l3[] = "7;x64;10;KB976932;https://h/windows6.1-kb976932-x64_74.exe;74865ef2562006e51d7f9333b4a8d45b7a749dab;SP1";
     struct item w7sp = mk(l3);
     assert(wanted(&w7sp, &w7x64) && !wanted(&w7sp, &w7sp1) && !wanted(&w7sp, &xp0));
@@ -61,6 +64,7 @@ int main(void) {
     assert(!strcmp(set_dir(&sp3, d), "XP-x86") && !strcmp(set_dir(&w7sp, d), "7-x64"));
     assert(in_set(&sp3, NULL) && in_set(&sp3, "xp") && in_set(&sp3, "XP-x86"));
     assert(!in_set(&sp3, "7") && in_set(&w7sp, "7") && in_set(&w7sp, "7-x64") && !in_set(&w7sp, "7-x86"));
+    assert(!strcmp(set_dir(&sp3en, d), "XP-EN-x86") && in_set(&sp3en, "xp-en") && !in_set(&sp3en, "XP") && !in_set(&sp3, "XP-EN"));
     puts("OK");
     return 0;
 }

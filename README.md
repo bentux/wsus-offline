@@ -1,32 +1,37 @@
 # WsusOffline
 
-Outil en un seul fichier qui télécharge les mises à jour de Windows XP (français, 32 bits) et de Windows 7 (32 et 64 bits), puis les installe sur un poste sans Internet.
+A single-file tool that downloads the updates for Windows XP (French or English, 32-bit) and Windows 7 (any language, 32-bit and 64-bit), then installs them on a computer without Internet access.
 
-## Utilisation
+The tool speaks French on a French Windows, and English on any other.
 
-1. Copiez `wsusoff.exe` sur une clé USB.
-2. Sur un poste connecté, lancez-le et choisissez **1. Télécharger**, puis le système voulu.
-3. Sur le poste à mettre à jour, lancez-le depuis la clé en administrateur et choisissez **2. Installer**.
-4. Si un Service Pack échoue, l'outil s'arrête : corrigez la cause, puis relancez-le.
-5. Acceptez les redémarrages proposés et laissez la clé branchée : l'installation reprend à l'ouverture de session.
+## Usage
 
-Télécharger l'ensemble demande environ 4 Go. Les fichiers sont rangés à côté de l'outil, dans `mises-a-jour\`, et le suivi de chaque poste dans `journal\`.
+1. Copy `wsusoff.exe` to a USB drive.
+2. On a connected computer, run it and choose **1. Download**, then the system you want.
+3. On the computer to update, run it from the USB drive as administrator and choose **2. Install**.
+4. If a Service Pack fails, the tool stops: fix the cause, then run it again.
+5. Accept the restarts it offers and leave the USB drive plugged in: the installation resumes when you log on.
 
-### En ligne de commande
+Downloading everything takes about 5 GB. The files are stored next to the tool, in `mises-a-jour\` (updates), and the history of each computer in `journal\`.
+
+### Command line
 
 ```
-wsusoff telecharger            tout télécharger
-wsusoff telecharger 7-x64      XP, 7, 7-x86 ou 7-x64
-wsusoff installer              installer sur ce poste
+wsusoff download               download everything
+wsusoff download 7-x64         XP (French), XP-EN (English), 7, 7-x86 or 7-x64
+wsusoff install                install on this computer
 ```
 
-## À savoir
+The French commands `telecharger` and `installer` work too.
 
-- Windows XP et Windows 7 ne reçoivent plus de correctifs publics. Même à jour, ces postes restent vulnérables : gardez-les de préférence hors d'Internet.
-- Sauvegardez le poste avant l'installation.
-- Un Windows XP dans une autre langue que le français est refusé.
+## Good to know
+
+- Windows XP and Windows 7 no longer receive public security fixes. Even fully updated, these computers remain vulnerable: keep them off the Internet if you can.
+- Back up the computer before installing.
+- Windows XP in a language other than French or English is refused. Windows XP 64-bit is not supported.
+- The updates come from the Microsoft Update Catalog and are not included here. This project is not affiliated with Microsoft.
 
 ## Documentation
 
-- [Documentation du code](docs/ARCHITECTURE.md)
-- [Notes de version](CHANGELOG.md)
+- [Code documentation](docs/ARCHITECTURE.md)
+- [Release notes](CHANGELOG.md)

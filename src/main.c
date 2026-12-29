@@ -1,4 +1,4 @@
-/* wsusoff: download Windows XP (French) and Windows 7 updates from the Microsoft Update
+/* wsusoff: download Windows XP (French, English) and Windows 7 updates from the Microsoft Update
    Catalog, then install them offline. One exe, runs on XP RTM through Windows 7. */
 #define WINVER 0x0501
 #define _WIN32_WINNT 0x0501
@@ -15,6 +15,8 @@
 static wchar_t base[MAX_PATH], filesdir[MAX_PATH], logdir[MAX_PATH], logpath[MAX_PATH], donepath[MAX_PATH];
 static struct item items[512];
 static int nitems;
+static int french;   /* messages follow the Windows display language: French, or English for any other */
+#define L(fr, en) (french ? (fr) : (en))
 static char manifest_buf[sizeof MANIFEST];
 
 /* ---------- output ---------- */
@@ -48,7 +50,7 @@ static int read_choice(void) {
     return c;
 }
 static void pause_exit(int code) {
-    say(0, "\nAppuyez sur Entrée pour fermer.\n");
+    say(0, L("\nAppuyez sur Entrée pour fermer.\n", "\nPress Enter to close.\n"));
     getchar();
     exit(code);
 }
@@ -153,7 +155,7 @@ static int fetch(HINTERNET net, const char *url, const wchar_t *dest, const char
 static void download(const char *only) {
     HINTERNET net = InternetOpenW(L"wsusoff", INTERNET_OPEN_TYPE_PRECONFIG, NULL, NULL, 0);
     int ok = 0, fail = 0;
-    if (!net) { say(1, "Impossible d'initialiser l'accès Internet.\n"); return; }
+    if (!net) { say(1, L("Impossible d'initialiser l'accès Internet.\n", "Cannot initialize Internet access.\n")); return; }
     for (int i = 0; i < nitems; i++) {
         struct item *it = &items[i];
         if (!in_set(it, only)) continue;
@@ -161,17 +163,17 @@ static void download(const char *only) {
         wchar_t dest[MAX_PATH];
         item_path(dest, it);
         if (file_ok(dest, it->sha1)) { ok++; continue; }
-        say(0, "[%s %s] %s : téléchargement de %s\n", it->os, it->arch, it->kb, name);
+        say(0, L("[%s %s] %s : téléchargement de %s\n", "[%s %s] %s: downloading %s\n"), it->os, it->arch, it->kb, name);
         /* Windows XP cannot do modern HTTPS: retry the same Microsoft server over HTTP.
            Integrity comes from the SHA-1 check, not from the transport. */
         char http[1024];
         snprintf(http, sizeof http, "http://%s", strstr(it->url, "://") ? strstr(it->url, "://") + 3 : it->url);
         if (fetch(net, it->url, dest, it->sha1) || fetch(net, http, dest, it->sha1)) ok++;
-        else { fail++; say(1, "  ÉCHEC : %s (réseau ou empreinte incorrecte)\n", name); }
+        else { fail++; say(1, L("  ÉCHEC : %s (réseau ou empreinte incorrecte)\n", "  FAILED: %s (network error or wrong hash)\n"), name); }
     }
     InternetCloseHandle(net);
-    if (!ok && !fail) { say(0, "Système inconnu : %s. Utilisez XP, 7, 7-x86 ou 7-x64.\n", only); return; }
-    say(1, "\nTéléchargement terminé : %d fichier(s) prêt(s), %d échec(s).\n", ok, fail);
+    if (!ok && !fail) { say(0, L("Système inconnu : %s. Utilisez XP, XP-EN, 7, 7-x86 ou 7-x64.\n", "Unknown system: %s. Use XP, XP-EN, 7, 7-x86 or 7-x64.\n"), only); return; }
+    say(1, L("\nTéléchargement terminé : %d fichier(s) prêt(s), %d échec(s).\n", "\nDownload finished: %d file(s) ready, %d failure(s).\n"), ok, fail);
 }
 
 /* ---------- install ---------- */
@@ -180,7 +182,7 @@ static char *read_done(void) {
     DWORD size = f == INVALID_HANDLE_VALUE ? 0 : GetFileSize(f, NULL), n = 0;
     if (size == INVALID_FILE_SIZE) size = 0;   /* unreadable: treat as empty, items are re-run and report "already installed" */
     char *s = calloc(1, size + 1);
-    if (!s) { say(1, "Mémoire insuffisante.\n"); pause_exit(1); }
+    if (!s) { say(1, L("Mémoire insuffisante.\n", "Out of memory.\n")); pause_exit(1); }
     if (f != INVALID_HANDLE_VALUE) { ReadFile(f, s, size, &n, NULL); CloseHandle(f); }
     s[n] = 0;
     return s;
@@ -236,10 +238,12 @@ static void ask_reboot(void) {
         RegSetValueExW(k, L"wsusoff", 0, REG_SZ, (BYTE *)val, (DWORD)(wcslen(val) + 1) * sizeof(wchar_t));
         RegCloseKey(k);
     }
-    say(1, "\nUn redémarrage est nécessaire. L'installation reprendra seule après l'ouverture de session\n"
-           "(gardez la clé USB branchée sur le même lecteur).\nRedémarrer maintenant ? (O/N) ");
+    say(1, L("\nUn redémarrage est nécessaire. L'installation reprendra seule après l'ouverture de session\n"
+             "(gardez la clé USB branchée sur le même lecteur).\nRedémarrer maintenant ? (O/N) ",
+             "\nA restart is required. The installation will resume by itself after you log on\n"
+             "(keep the USB drive plugged in, with the same drive letter).\nRestart now? (Y/N) "));
     int c = read_choice();
-    if (c != 'o' && c != 'O') pause_exit(0);
+    if (!c || !strchr(L("oO", "yY"), c)) pause_exit(0);
     if (OpenProcessToken(GetCurrentProcess(), TOKEN_ADJUST_PRIVILEGES | TOKEN_QUERY, &tok)) {
         TOKEN_PRIVILEGES tp = {1};
         LookupPrivilegeValueW(NULL, L"SeShutdownPrivilege", &tp.Privileges[0].Luid);
@@ -248,24 +252,27 @@ static void ask_reboot(void) {
         CloseHandle(tok);
     }
     if (!ExitWindowsEx(EWX_REBOOT, SHTDN_REASON_MAJOR_OPERATINGSYSTEM | SHTDN_REASON_MINOR_UPGRADE | SHTDN_REASON_FLAG_PLANNED))
-        say(1, "Redémarrage impossible : redémarrez manuellement.\n");
+        say(1, L("Redémarrage impossible : redémarrez manuellement.\n", "Cannot restart: please restart manually.\n"));
     exit(0);
 }
 static void install(void) {
     OSVERSIONINFOEXW v = {sizeof v};
     struct sys s;
     GetVersionExW((OSVERSIONINFOW *)&v);
-    if (v.dwMajorVersion == 5 && v.dwMinorVersion == 1) s.xp = 1;
-    else if (v.dwMajorVersion == 6 && v.dwMinorVersion == 1) s.xp = 0;
-    else { say(1, "Système non pris en charge (version %lu.%lu) : seuls Windows XP et Windows 7 le sont.\n", v.dwMajorVersion, v.dwMinorVersion); return; }
+    if (v.dwMajorVersion == 5 && v.dwMinorVersion == 1) {
+        int lang = PRIMARYLANGID(GetSystemDefaultUILanguage());
+        s.os = lang == LANG_FRENCH ? "XP" : lang == LANG_ENGLISH ? "XP-EN" : NULL;
+    }
+    else if (v.dwMajorVersion == 6 && v.dwMinorVersion == 1) s.os = "7";
+    else { say(1, L("Système non pris en charge (version %lu.%lu) : seuls Windows XP et Windows 7 le sont.\n", "Unsupported system (version %lu.%lu): only Windows XP and Windows 7 are supported.\n"), v.dwMajorVersion, v.dwMinorVersion); return; }
     s.x64 = is_wow64();
     s.sp = v.wServicePackMajor;
-    say(1, "Système détecté : Windows %s %s, Service Pack %d\n", s.xp ? "XP" : "7", s.x64 ? "64 bits" : "32 bits", s.sp);
-    if (s.xp && PRIMARYLANGID(GetSystemDefaultUILanguage()) != LANG_FRENCH) {
-        say(1, "Ce Windows XP n'est pas en français : les mises à jour XP fournies sont françaises et ne s'installeraient pas.\n");
+    say(1, L("Système détecté : Windows %s %s bits, Service Pack %d\n", "Detected system: Windows %s %s-bit, Service Pack %d\n"), v.dwMajorVersion == 5 ? "XP" : "7", s.x64 ? "64" : "32", s.sp);
+    if (!s.os) {
+        say(1, L("Ce Windows XP n'est pas en français : les mises à jour XP fournies sont françaises et ne s'installeraient pas.\n", "This Windows XP is neither French nor English: the XP updates provided would not install.\n"));
         return;
     }
-    if (!is_admin()) { say(1, "Droits administrateur requis : clic droit sur l'outil, puis « Exécuter en tant qu'administrateur ».\n"); return; }
+    if (!is_admin()) { say(1, L("Droits administrateur requis : clic droit sur l'outil, puis « Exécuter en tant qu'administrateur ».\n", "Administrator rights required: right-click the tool, then \"Run as administrator\".\n")); return; }
 
     /* check every file first: a missing or altered file must not leave a half-updated system */
     int todo = 0, bad = 0;
@@ -276,10 +283,10 @@ static void install(void) {
         wchar_t p[MAX_PATH];
         item_path(p, it);
         todo++;
-        if (!file_ok(p, it->sha1)) { bad++; say(1, "Fichier absent ou modifié : %s\n", file_name(it->url)); }
+        if (!file_ok(p, it->sha1)) { bad++; say(1, L("Fichier absent ou modifié : %s\n", "Missing or altered file: %s\n"), file_name(it->url)); }
     }
-    if (bad) { say(1, "\n%d fichier(s) manquant(s) ou invalide(s) : relancez le téléchargement.\n", bad); free(done); return; }
-    if (!todo) { say(1, "Ce poste est déjà à jour.\n"); free(done); return; }
+    if (bad) { say(1, L("\n%d fichier(s) manquant(s) ou invalide(s) : relancez le téléchargement.\n", "\n%d missing or invalid file(s): run the download again.\n"), bad); free(done); return; }
+    if (!todo) { say(1, L("Ce poste est déjà à jour.\n", "This computer is already up to date.\n")); free(done); return; }
 
     int reboot = 0, n = 0, fails = 0, na = 0;
     for (int i = 0; i < nitems; i++) {
@@ -290,49 +297,57 @@ static void install(void) {
         item_path(p, it);
         say(1, "[%d/%d] %s - %s ... ", ++n, todo, it->kb, it->desc);
         HANDLE lock = open_verified(p, it->sha1);   /* re-check right before running, and keep it locked */
-        if (lock == INVALID_HANDLE_VALUE) { say(1, "fichier modifié depuis la vérification, arrêt.\n"); break; }
+        if (lock == INVALID_HANDLE_VALUE) { say(1, L("fichier modifié depuis la vérification, arrêt.\n", "file changed since it was checked, stopping.\n")); break; }
         unsigned long code = install_one(it, p);
         CloseHandle(lock);
         int kind = result_kind(code);
         switch (kind) {
-        case R_OK: say(1, "installée\n"); mark_done(name); break;
-        case R_SKIP: say(1, "déjà présente\n"); mark_done(name); break;
-        case R_NA: na++; say(1, "non applicable pour l'instant\n"); break;
-        case R_REBOOT: say(1, "installée, redémarrage requis\n"); mark_done(name); reboot = 1; break;
-        default: fails++; say(1, "échec ou non applicable (code 0x%08lX)\n", code); break;
+        case R_OK: say(1, L("installée\n", "installed\n")); mark_done(name); break;
+        case R_SKIP: say(1, L("déjà présente\n", "already installed\n")); mark_done(name); break;
+        case R_NA: na++; say(1, L("non applicable pour l'instant\n", "not applicable for now\n")); break;
+        case R_REBOOT: say(1, L("installée, redémarrage requis\n", "installed, restart required\n")); mark_done(name); reboot = 1; break;
+        default: fails++; say(1, L("échec ou non applicable (code 0x%08lX)\n", "failed or not applicable (code 0x%08lX)\n"), code); break;
         }
-        if (kind == R_FAIL && is_service_pack(it)) { say(1, "Le Service Pack est indispensable aux mises à jour suivantes, arrêt.\n"); break; }
+        if (kind == R_FAIL && is_service_pack(it)) { say(1, L("Le Service Pack est indispensable aux mises à jour suivantes, arrêt.\n", "The next updates need this Service Pack, stopping.\n")); break; }
         if (reboot && needs_reboot_now(it)) { free(done); ask_reboot(); }
     }
     free(done);
-    say(1, "\nInstallation terminée : %d échec(s), %d non applicable(s) (détail dans le dossier journal).\n", fails, na);
+    say(1, L("\nInstallation terminée : %d échec(s), %d non applicable(s) (détail dans le dossier journal).\n", "\nInstallation finished: %d failure(s), %d not applicable (details in the journal folder).\n"), fails, na);
     if (reboot) ask_reboot();
 }
 
 int wmain(int argc, wchar_t **argv) {
     char mode = 0, only[16] = "";
+    french = PRIMARYLANGID(GetUserDefaultUILanguage()) == LANG_FRENCH;
     setup_paths();
     load_manifest();
     if (argc > 1) {
-        mode = !_wcsicmp(argv[1], L"installer") ? 'i' : !_wcsicmp(argv[1], L"telecharger") ? 't' : 0;
+        mode = !_wcsicmp(argv[1], L"install") || !_wcsicmp(argv[1], L"installer") ? 'i'
+             : !_wcsicmp(argv[1], L"download") || !_wcsicmp(argv[1], L"telecharger") ? 't' : 0;
         if (argc > 2) WideCharToMultiByte(CP_ACP, 0, argv[2], -1, only, sizeof only - 1, NULL, NULL);
     }
     if (!mode) {
-        say(0, "Mises à jour hors ligne Windows XP / Windows 7 (%d fichiers au catalogue)\n\n"
-               "  1. Télécharger les mises à jour (poste connecté à Internet)\n"
-               "  2. Installer les mises à jour sur ce poste\n\nVotre choix : ", nitems);
+        say(0, L("Mises à jour hors ligne Windows XP / Windows 7 (%d fichiers au catalogue)\n\n"
+                 "  1. Télécharger les mises à jour (poste connecté à Internet)\n"
+                 "  2. Installer les mises à jour sur ce poste\n\nVotre choix : ",
+                 "Offline updates for Windows XP / Windows 7 (%d files in the catalog)\n\n"
+                 "  1. Download the updates (computer connected to the Internet)\n"
+                 "  2. Install the updates on this computer\n\nYour choice: "), nitems);
         int c = read_choice();
         mode = c == '1' ? 't' : c == '2' ? 'i' : 0;
         if (mode == 't') {
-            say(0, "\nQuelles mises à jour télécharger ?\n  1. Windows XP\n  2. Windows 7 32 bits\n"
-                   "  3. Windows 7 64 bits\n  4. Tout\n\nVotre choix : ");
+            say(0, L("\nQuelles mises à jour télécharger ?\n  1. Windows XP français\n  2. Windows XP anglais\n"
+                     "  3. Windows 7 32 bits\n  4. Windows 7 64 bits\n  5. Tout\n\nVotre choix : ",
+                     "\nWhich updates do you want to download?\n  1. Windows XP French\n  2. Windows XP English\n"
+                     "  3. Windows 7 32-bit\n  4. Windows 7 64-bit\n  5. All\n\nYour choice: "));
             c = read_choice();
-            strcpy(only, c == '1' ? "XP-x86" : c == '2' ? "7-x86" : c == '3' ? "7-x64" : "");
+            strcpy(only, c == '1' ? "XP-x86" : c == '2' ? "XP-EN-x86" : c == '3' ? "7-x86" : c == '4' ? "7-x64" : "");
         }
     }
     if (mode == 't') download(*only ? only : NULL);
     else if (mode == 'i') install();
-    else say(0, "Usage : wsusoff [telecharger [XP|7|7-x86|7-x64] | installer]\n");
+    else say(0, L("Usage : wsusoff [telecharger [XP|XP-EN|7|7-x86|7-x64] | installer]\n",
+                  "Usage: wsusoff [download [XP|XP-EN|7|7-x86|7-x64] | install]\n"));
     pause_exit(0);
     return 0;
 }

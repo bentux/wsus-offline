@@ -27,7 +27,7 @@ int parse_line(char *line, struct item *it) {
 }
 
 int wanted(const struct item *it, const struct sys *s) {
-    if (strcmp(it->os, s->xp ? "XP" : "7")) return 0;
+    if (strcmp(it->os, s->os)) return 0;
     if (strcmp(it->arch, s->x64 ? "x64" : "x86")) return 0;
     if (!strcmp(it->kb, "KB835935")) return s->sp < 2;  /* XP SP2 */
     if (!strcmp(it->kb, "KB936929")) return s->sp < 3;  /* XP SP3 */

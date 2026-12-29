@@ -1,6 +1,7 @@
-# Mises à jour Windows téléchargées (~3,9 Go)
+# Downloaded Windows updates
 mises-a-jour/
 
-# Journaux locaux et binaire compilé
+# Local logs and compiled files
 journal/
 *.exe
+__pycache__/
